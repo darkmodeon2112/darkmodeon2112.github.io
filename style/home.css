@@ -238,6 +238,11 @@
   border-color: var(--color-accent-border);
   background: var(--amber-soft-bg);
 }
+.haunt--static { color: var(--color-accent); cursor: default; user-select: text; -webkit-user-select: text; }
+.haunt--static:hover {
+  border-color: var(--color-rule);
+  background: color-mix(in srgb, var(--paper-tint) 50%, var(--paper-raised));
+}
 .haunt__handle, .haunt__go { color: var(--color-ink-soft); font-size: .71rem; }
 .haunt__text { display: flex; align-items: baseline; gap: .3rem; }
 
