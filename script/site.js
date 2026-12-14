@@ -312,9 +312,23 @@
     var el = document.getElementById(id);
     if (!el) return;
     e.preventDefault();
+    if (el.tagName === 'DETAILS') el.open = true;
     el.scrollIntoView({ block: 'start' });
     try { history.replaceState(null, '', '#' + id); } catch (error) {}
   });
+
+  // Mở sẵn hộp đóng/mở (ví dụ #lienhe) khi trang được mở bằng liên kết có neo.
+  function openFoldFromHash() {
+    var id = (location.hash || '').slice(1);
+    if (!id) return;
+    var el = document.getElementById(id);
+    if (el && el.tagName === 'DETAILS' && !el.open) {
+      el.open = true;
+      el.scrollIntoView({ block: 'start' });
+    }
+  }
+  openFoldFromHash();
+  window.addEventListener('hashchange', openFoldFromHash);
 
   // ===== TRÌNH PHÁT NHẠC NỀN =====
   (function () {
