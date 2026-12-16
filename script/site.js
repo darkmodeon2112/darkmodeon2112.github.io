@@ -9,30 +9,48 @@
   var closeMusicMenu = null;
   window.RUII9326 = window.RUII9326 || {};
 
-  // ===== CẤU HÌNH DANH SÁCH NHẠC THEO KHU VỰC =====
+  // ===== CẤU HÌNH DANH SÁCH NHẠC =====
+  // Phân loại nhạc. Muốn thêm loại mới: khai báo ở đây rồi gắn collection cho bài hát.
+  var MUSIC_COLLECTIONS = {
+    'lyra-prequel-ost': {
+      tagVi: 'OST · Tiền truyện Lyra',
+      tagEn: 'OST · Lyra Prequel',
+      album: 'The Journey of Lyra (Original Soundtrack)'
+    }
+  };
+
+  function makeTrack(id, title, duration, collection) {
+    return { id: id, title: title, author: 'ruii9326', duration: duration, file: 'audio/' + id + '.mp3', collection: collection || null };
+  }
+
+  var OST = 'lyra-prequel-ost';
+  var T = {
+    valoria: makeTrack('gate-of-valoria', 'Gate of Valoria', '2:15', OST),
+    aurora: makeTrack('aurora-over-the-city', 'Aurora Over the City', '3:39', OST),
+    horizon: makeTrack('beyond-the-pale-horizon', 'Beyond the Pale Horizon', '3:52', OST),
+    blade: makeTrack('blade-of-the-fallen-star', 'Blade of the Fallen Star', '3:30', OST),
+    opus: makeTrack('opus-of-the-ancients', 'Opus of the Ancients', '2:04', OST),
+    cham: makeTrack('echoes-of-the-cham', 'Echoes of the Cham', '3:32', OST),
+    // Nhạc của các trang đọc: không thuộc OST tiền truyện.
+    opera: makeTrack('midnight-at-the-opera', 'Midnight at the Opera', '2:53'),
+    table: makeTrack('evening-at-the-table', 'Evening at the Table', '2:08')
+  };
+
   var MUSIC_GROUPS = {
     home: {
       labelVi: 'Trang chủ',
       labelEn: 'Home',
-      tracks: [
-        { id: 'subzero-overture', title: 'Subzero Overture', author: 'ruii9326', duration: '2:15', file: 'audio/subzero-overture.mp3' },
-        { id: 'aurora-over-the-city', title: 'Aurora Over the City', author: 'ruii9326', duration: '3:39', file: 'audio/aurora-over-the-city.mp3' }
-      ]
+      tracks: [T.valoria, T.aurora, T.horizon, T.blade, T.opus, T.cham, T.opera, T.table]
     },
     'nine-continents': {
       labelVi: 'Chín Đại Lục',
       labelEn: 'Nine Continents',
-      tracks: [
-        { id: 'echoes-of-the-cham', title: 'Echoes of the Cham', author: 'ruii9326', duration: '3:32', file: 'audio/echoes-of-the-cham.mp3' }
-      ]
+      tracks: [T.cham, T.valoria, T.aurora, T.horizon, T.blade, T.opus, T.opera, T.table]
     },
     stories: {
       labelVi: 'Truyện ngắn',
       labelEn: 'Short Stories',
-      tracks: [
-        { id: 'midnight-at-the-opera', title: 'Midnight at the Opera', author: 'ruii9326', duration: '2:53', file: 'audio/midnight-at-the-opera.mp3' },
-        { id: 'evening-at-the-table', title: 'Evening at the Table', author: 'ruii9326', duration: '2:08', file: 'audio/evening-at-the-table.mp3' }
-      ]
+      tracks: [T.opera, T.table]
     }
   };
 
@@ -59,6 +77,12 @@
   var musicLabelVi = page.musicLabelVi || musicGroup.labelVi;
   var musicLabelEn = page.musicLabelEn || musicGroup.labelEn;
   var audioBase = resolveAudioBase();
+
+  function collectionTag(track) {
+    var c = MUSIC_COLLECTIONS[track.collection];
+    if (!c) return '';
+    return '<span class="music-track__tag" data-i18n data-vi="' + c.tagVi + '" data-en="' + c.tagEn + '">' + c.tagVi + '</span>';
+  }
 
   // Gắn trình phát nhạc vào thanh công cụ trước khi áp dụng ngôn ngữ.
   (function mountMusicDock() {
@@ -113,7 +137,10 @@
                   '</span>' +
                   '<span class="music-track__info">' +
                     '<span class="music-track__title">' + t.title + '</span>' +
-                    '<span class="music-track__author">' + (t.author || 'ruii9326') + '</span>' +
+                    '<span class="music-track__meta">' +
+                      '<span class="music-track__author">' + (t.author || 'ruii9326') + '</span>' +
+                      collectionTag(t) +
+                    '</span>' +
                   '</span>' +
                   '<span class="music-track__dur">' + t.duration + '</span>' +
                 '</button>' +
@@ -468,7 +495,8 @@
       try {
         if (typeof window.MediaMetadata === 'function' && lastMediaTrackId !== track.id) {
           lastMediaTrackId = track.id;
-          var albumTitle = page.musicAlbum || (musicGroupKey === 'nine-continents'
+          var collection = MUSIC_COLLECTIONS[track.collection];
+          var albumTitle = (collection && collection.album) || page.musicAlbum || (musicGroupKey === 'nine-continents'
             ? 'The World of Nine Continents'
             : (musicGroupKey === 'stories' ? 'ruii9326 - Truyện ngắn' : 'ruii9326'));
           navigator.mediaSession.metadata = new window.MediaMetadata({
@@ -514,6 +542,11 @@
       dock.classList.add('open');
       fab.setAttribute('aria-expanded', 'true');
       updateProgress();
+      // Cuộn danh sách tới bài đang chọn.
+      var current = trackBtns[currentIdx];
+      if (current && listEl) {
+        listEl.scrollTop += current.getBoundingClientRect().top - listEl.getBoundingClientRect().top - (listEl.clientHeight - current.offsetHeight) / 2;
+      }
     }
     closeMusicMenu = closeMusic;
     window.RUII9326.closeMusicMenu = closeMusic;
