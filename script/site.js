@@ -37,15 +37,11 @@
   };
 
   var MUSIC_GROUPS = {
-    home: {
-      labelVi: 'Trang chủ',
-      labelEn: 'Home',
+    // Trang chủ và trang Chín Đại Lục dùng chung một bảng nhạc.
+    main: {
+      labelVi: 'Tuyển tập',
+      labelEn: 'Collection',
       tracks: [T.valoria, T.aurora, T.horizon, T.blade, T.opus, T.cham, T.opera, T.table]
-    },
-    'nine-continents': {
-      labelVi: 'Chín Đại Lục',
-      labelEn: 'Nine Continents',
-      tracks: [T.cham, T.valoria, T.aurora, T.horizon, T.blade, T.opus, T.opera, T.table]
     },
     stories: {
       labelVi: 'Truyện ngắn',
@@ -58,8 +54,7 @@
     if (page.musicGroup && MUSIC_GROUPS[page.musicGroup]) return page.musicGroup;
     var p = (window.location.pathname || '').toLowerCase();
     if (p.indexOf('/truyen-ngan/') !== -1 || p.indexOf('/stories/') !== -1) return 'stories';
-    if (p.indexOf('/theworldofninecontinents') !== -1) return 'nine-continents';
-    return 'home';
+    return 'main';
   }
 
   function resolveAudioBase() {
@@ -73,7 +68,7 @@
   }
 
   var musicGroupKey = resolveMusicGroupKey();
-  var musicGroup = MUSIC_GROUPS[musicGroupKey] || MUSIC_GROUPS.home;
+  var musicGroup = MUSIC_GROUPS[musicGroupKey] || MUSIC_GROUPS.main;
   var musicLabelVi = page.musicLabelVi || musicGroup.labelVi;
   var musicLabelEn = page.musicLabelEn || musicGroup.labelEn;
   var audioBase = resolveAudioBase();
@@ -496,9 +491,7 @@
         if (typeof window.MediaMetadata === 'function' && lastMediaTrackId !== track.id) {
           lastMediaTrackId = track.id;
           var collection = MUSIC_COLLECTIONS[track.collection];
-          var albumTitle = (collection && collection.album) || page.musicAlbum || (musicGroupKey === 'nine-continents'
-            ? 'The World of Nine Continents'
-            : (musicGroupKey === 'stories' ? 'ruii9326 - Truyện ngắn' : 'ruii9326'));
+          var albumTitle = (collection && collection.album) || page.musicAlbum || (musicGroupKey === 'stories' ? 'ruii9326 - Truyện ngắn' : 'ruii9326');
           navigator.mediaSession.metadata = new window.MediaMetadata({
             title: track.title,
             artist: track.author || 'ruii9326',
@@ -824,6 +817,26 @@
       } else {
         syncUI();
       }
+    });
+
+    // Quay lại bằng nút Back (trang lấy từ bộ nhớ đệm): đọc lại trạng thái mới nhất từ trang vừa rời.
+    window.addEventListener('pageshow', function (event) {
+      if (!event.persisted) return;
+      var idx = currentIdx;
+      var time = 0;
+      try {
+        enabled = localStorage.getItem(KEY_ENABLED) !== 'off';
+        repeatOne = localStorage.getItem(KEY_REPEAT) === 'one';
+        var vol = parseFloat(localStorage.getItem(KEY_VOL));
+        if (!isNaN(vol) && vol >= 0 && vol <= 1) targetVol = vol;
+        var id = localStorage.getItem(KEY_TRACK);
+        musicGroup.tracks.forEach(function (t, i) { if (t.id === id) idx = i; });
+        var saved = JSON.parse(sessionStorage.getItem(KEY_POS) || 'null');
+        if (saved && saved.group === musicGroupKey && saved.id === musicGroup.tracks[idx].id) time = saved.time;
+      } catch (e) {}
+      loadTrack(idx, enabled, time);
+      if (!enabled) audio.pause();
+      updateProgress();
     });
 
     fab.addEventListener('click', function (e) {
