@@ -43,7 +43,7 @@
     main: {
       labelVi: 'Tuyển tập',
       labelEn: 'Collection',
-      tracks: [T.valoria, T.aurora, T.horizon, T.blade, T.opus, T.cham, T.zero, T.elegy, T.opera, T.table]
+      tracks: [T.blade, T.elegy, T.cham, T.opus, T.valoria, T.zero, T.horizon, T.aurora, T.opera, T.table]
     },
     stories: {
       labelVi: 'Truyện ngắn',
