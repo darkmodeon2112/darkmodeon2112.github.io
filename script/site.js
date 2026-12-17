@@ -30,10 +30,10 @@
     horizon: makeTrack('beyond-the-pale-horizon', 'Beyond the Pale Horizon', '3:52', OST),
     blade: makeTrack('blade-of-the-fallen-star', 'Blade of the Fallen Star', '3:30', OST),
     opus: makeTrack('opus-of-the-ancients', 'Opus of the Ancients', '2:04', OST),
-    cham: makeTrack('echoes-of-the-cham', 'Echoes of the Cham', '3:32', OST),
+    cham: makeTrack('winds-of-vijaya', 'Winds of Vijaya', '3:32', OST),
     // Nhạc của các trang đọc: không thuộc OST tiền truyện.
-    opera: makeTrack('midnight-at-the-opera', 'Midnight at the Opera', '2:53'),
-    table: makeTrack('evening-at-the-table', 'Evening at the Table', '2:08')
+    opera: makeTrack('lanterns-in-the-deep-night', 'Lanterns in the Deep Night', '2:53'),
+    table: makeTrack('the-chroniclers-quill', 'The Chronicler’s Quill', '2:08')
   };
 
   var MUSIC_GROUPS = {
