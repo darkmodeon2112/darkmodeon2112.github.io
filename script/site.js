@@ -31,6 +31,8 @@
     blade: makeTrack('blade-of-the-fallen-star', 'Blade of the Fallen Star', '3:30', OST),
     opus: makeTrack('opus-of-the-ancients', 'Opus of the Ancients', '2:04', OST),
     cham: makeTrack('winds-of-vijaya', 'Winds of Vijaya', '3:32', OST),
+    zero: makeTrack('zero-horizon', 'Zero Horizon', '2:13', OST),
+    elegy: makeTrack('elegy-of-the-last-century', 'Elegy of the Last Century', '2:43', OST),
     // Nhạc của các trang đọc: không thuộc OST tiền truyện.
     opera: makeTrack('lanterns-in-the-deep-night', 'Lanterns in the Deep Night', '2:53'),
     table: makeTrack('the-chroniclers-quill', 'The Chronicler’s Quill', '2:08')
@@ -41,7 +43,7 @@
     main: {
       labelVi: 'Tuyển tập',
       labelEn: 'Collection',
-      tracks: [T.valoria, T.aurora, T.horizon, T.blade, T.opus, T.cham, T.opera, T.table]
+      tracks: [T.valoria, T.aurora, T.horizon, T.blade, T.opus, T.cham, T.zero, T.elegy, T.opera, T.table]
     },
     stories: {
       labelVi: 'Truyện ngắn',
