@@ -23,7 +23,7 @@
 <link rel="stylesheet" href="style/fonts.css?v=20261206-4">
 <link rel="stylesheet" href="tokens.css?v=20261206-10">
 <link rel="stylesheet" href="style/site.css?v=20261217-2">
-<link rel="stylesheet" href="style/home.css?v=20261214-5">
+<link rel="stylesheet" href="style/home.css?v=20261218-1">
 <link rel="stylesheet" href="style/ornament.css?v=20261208-1">
 </head>
 <body class="page-home">
@@ -33,10 +33,7 @@
 <header class="mast">
   <div class="mast-dock" id="settingsMenu">
     <div class="mast-pill">
-      <button class="mast-contents" type="button" id="tocToggleBtn" aria-expanded="false" aria-controls="tocDrawer">
-        <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.35" aria-hidden="true"><path d="M3 5h14M3 10h11M3 15h8"/></svg>
-        <span data-i18n data-vi="Mục lục" data-en="Contents">Mục lục</span>
-      </button>
+      <span class="mast-contents-spacer" aria-hidden="true"></span>
       <a class="mast-name" href="./"><span class="mast-monogram" aria-hidden="true">r.</span>ruii9326</a>
       <div class="mast-tools" id="mastTools">
         <button class="menu-toggle" type="button" id="settingsMenuToggle" aria-label="Hiển thị" data-aria-vi="Hiển thị" data-aria-en="Display" aria-expanded="false" aria-controls="settingsPopover">
@@ -79,66 +76,6 @@
     </div>
   </div>
 </header>
-
-<div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
-<aside class="toc-drawer" id="tocDrawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" aria-hidden="true">
-  <div class="toc-drawer__head">
-    <div>
-      <p class="toc-drawer__eyebrow" data-i18n data-vi="ruii9326 · Trang chủ" data-en="ruii9326 · Home">ruii9326 · Trang chủ</p>
-      <h2 class="toc-drawer__title" id="drawerTitle" data-i18n data-vi="Mục lục" data-en="Contents">Mục lục</h2>
-    </div>
-    <button class="drawer-close-btn" type="button" id="tocCloseBtn" aria-label="Đóng mục lục" data-aria-vi="Đóng mục lục" data-aria-en="Close contents">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
-    </button>
-  </div>
-  <div class="toc-drawer__lore">
-    <p class="toc-drawer__section-label" data-i18n data-vi="Tủ sách của ruii9326" data-en="Bookshelf of ruii9326">Tủ sách của ruii9326</p>
-    <div class="lore-tags--compact">
-      <a class="lore-tag" href="theworldofninecontinents/" data-i18n data-vi="Hồ sơ Chín Đại Lục" data-en="Nine Continents lore">Hồ sơ Chín Đại Lục</a>
-      <a class="lore-tag" href="theworldofninecontinents/stories/lyra/" data-i18n data-vi="Hành Trình Của Lyra" data-en="The Journey of Lyra">Hành Trình Của Lyra</a>
-      <a class="lore-tag" href="truyen-ngan/ky-nguyen-silicon/" data-i18n data-vi="Kỷ Nguyên Silicon" data-en="The Silicon Age">Kỷ Nguyên Silicon</a>
-      <a class="lore-tag" href="truyen-ngan/nhung-hon-dao-bang-muc-in/" data-i18n data-vi="Những hòn đảo bằng mực in" data-en="Islands Made of Ink">Những hòn đảo bằng mực in</a>
-      <a class="lore-tag" href="truyen-ngan/tat-ca-chung-ta-deu-dang-tien-ve-phia-cai-chet-tat-yeu/" data-i18n data-vi="Tất cả chúng ta đều đang tiến về phía cái chết tất yếu" data-en="We Are All Moving Toward Inevitable Death">Tất cả chúng ta đều đang tiến về phía cái chết tất yếu</a>
-      <a class="lore-tag" href="truyen-ngan/ngon-hai-dang-cuoi-cung/" data-i18n data-vi="Ngọn hải đăng cuối cùng" data-en="The Last Lighthouse">Ngọn hải đăng cuối cùng</a>
-    </div>
-  </div>
-  <div class="toc-drawer__list-wrap">
-    <ol class="drawer-chapters">
-      <li>
-        <a class="drawer-chapter-btn" href="#lienhe">
-          <span class="drawer-chapter-btn__num" aria-hidden="true">I.</span>
-          <span class="drawer-chapter-btn__name" data-i18n data-vi="Liên hệ" data-en="Get in touch">Liên hệ</span>
-        </a>
-      </li>
-      <li>
-        <a class="drawer-chapter-btn" href="#tacpham">
-          <span class="drawer-chapter-btn__num" aria-hidden="true">II.</span>
-          <span class="drawer-chapter-btn__name" data-i18n data-vi="Tác phẩm &amp; Thế giới" data-en="Works &amp; Worlds">Tác phẩm &amp; Thế giới</span>
-        </a>
-      </li>
-      <li>
-        <a class="drawer-chapter-btn" href="#truyenngan">
-          <span class="drawer-chapter-btn__num" aria-hidden="true">III.</span>
-          <span class="drawer-chapter-btn__name" data-i18n data-vi="Truyện ngắn" data-en="Short Stories">Truyện ngắn</span>
-        </a>
-      </li>
-      <li>
-        <a class="drawer-chapter-btn" href="#tacgia">
-          <span class="drawer-chapter-btn__num" aria-hidden="true">IV.</span>
-          <span class="drawer-chapter-btn__name" data-i18n data-vi="Về tác giả" data-en="The author">Về tác giả</span>
-        </a>
-      </li>
-      <li>
-        <a class="drawer-chapter-btn" href="#nhatky">
-          <span class="drawer-chapter-btn__num" aria-hidden="true">V.</span>
-          <span class="drawer-chapter-btn__name" data-i18n data-vi="Nhật ký sáng tác" data-en="Writing log">Nhật ký sáng tác</span>
-        </a>
-      </li>
-    </ol>
-  </div>
-  <p class="toc-drawer__motto" data-i18n data-vi="Ghi lại những thế giới đang thành hình và từng mảnh vỡ ký ức, trước khi dòng chảy thời gian kịp cuốn chúng tan vào quên lãng." data-en="Setting down worlds taking shape and fragments of memory before the current of time sweeps them into oblivion.">Ghi lại những thế giới đang thành hình và từng mảnh vỡ ký ức, trước khi dòng chảy thời gian kịp cuốn chúng tan vào quên lãng.</p>
-</aside>
-
 <main id="main" tabindex="-1">
 
   <section class="hero" aria-labelledby="pageTitle">
@@ -151,20 +88,16 @@
       <p class="eyebrow" data-i18n data-vi="Người chép sử · Giả tưởng" data-en="Chronicler · Fiction">Người chép sử · Giả tưởng</p>
       <h1 id="pageTitle"><span class="hero__greeting" data-i18n data-vi="Chào người lữ hành, mình là" data-en="Greetings, traveler, I’m">Chào người lữ hành, mình là</span> ruii9326<span class="hero__period">.</span></h1>
       <p class="hero__role" data-i18n data-vi="Người chép biên niên sử The World of Nine Continents và những khúc trầm kiếp người" data-en="Chronicler of The World of Nine Continents and quiet elegies of mortal lives">Người chép biên niên sử The World of Nine Continents và những khúc trầm kiếp người</p>
-      <p class="hero__lead" data-i18n data-vi="Giữa dòng chảy mênh mông của thời gian, ký ức nào rồi cũng có ngày hóa thành tro bụi. Mình cầm bút để giữ lại những lục địa chưa từng có trên bản đồ nhân gian, nơi ánh sáng của thần thoại giao hòa cùng nhịp đập mong manh của kiếp người." data-en="Amid the vast current of time, every memory is bound one day to turn to ash. I take up the pen to preserve continents never drawn on mortal maps, where the light of myth meets the fragile pulse of human life.">Giữa dòng chảy mênh mông của thời gian, ký ức nào rồi cũng có ngày hóa thành tro bụi. Mình cầm bút để giữ lại những lục địa chưa từng có trên bản đồ nhân gian, nơi ánh sáng của thần thoại giao hòa cùng nhịp đập mong manh của kiếp người.</p>
       <div class="book-ornament" aria-hidden="true"><span></span></div>
       <div class="panel-grid contact-hero">
-        <details class="now-card now-card--contact contact-fold" id="lienhe">
-          <summary class="contact-fold__summary">
+        <section class="now-card now-card--contact contact-fold contact-fold--open" id="lienhe" aria-labelledby="contactTitle">
+          <div class="contact-fold__summary contact-fold__summary--static">
             <span class="contact-fold__icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
             </span>
-            <h2 class="contact-fold__title" data-i18n data-vi="Mình ở đây" data-en="I’m here">Mình ở đây</h2>
+            <h2 class="contact-fold__title" id="contactTitle" data-i18n data-vi="Mình ở đây" data-en="I’m here">Mình ở đây</h2>
             <span class="contact-fold__hint" data-i18n data-vi="Liên hệ" data-en="Contact">Liên hệ</span>
-            <span class="contact-fold__chevron" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
-            </span>
-          </summary>
+          </div>
           <div class="contact-fold__body">
               <p class="now-card__blurb" data-i18n data-vi="Giữa muôn vàn thanh âm hối hả ngoài kia, nếu một trang viết nơi đây vô tình chạm tới miền ký ức của bạn, hay chỉ đơn giản là một lời chào của người lữ hành ngang qua, mình luôn lặng lẽ lắng nghe nơi hòm thư dưới đây." data-en="Amid the countless hurried voices outside, if a page here happens to touch a corner of your memory, or if you simply wish to leave a passing traveler's greeting, I am always quietly listening at the mailbox below.">Giữa muôn vàn thanh âm hối hả ngoài kia, nếu một trang viết nơi đây vô tình chạm tới miền ký ức của bạn, hay chỉ đơn giản là một lời chào của người lữ hành ngang qua, mình luôn lặng lẽ lắng nghe nơi hòm thư dưới đây.</p>
               <div class="contact-row">
@@ -212,233 +145,88 @@
               </div>
       
           </div>
-        </details>
+        </section>
       </div>
-      <a class="book-link" href="#tacpham"><span data-i18n data-vi="Mở từng trang tác phẩm" data-en="Open the pages">Mở từng trang tác phẩm</span><span aria-hidden="true">↓</span></a>
     </div>
   </section>
 
-  <section class="section" id="tacpham" aria-labelledby="worksHeading">
+  <section class="section hub" id="trangcon" aria-labelledby="hubHeading">
     <div class="section-head">
-      <p class="eyebrow" data-i18n data-vi="Sáng tác" data-en="Creative works">Sáng tác</p>
-      <h2 id="worksHeading" data-i18n data-vi="Tác phẩm &amp; Thế giới" data-en="Works &amp; Worlds">Tác phẩm &amp; Thế giới</h2>
-      <p data-i18n data-vi="Từ biên niên sử của một hành tinh cách biệt hoàn toàn với Trái Đất, khúc dạo đầu mười tám chương nơi thời gian ngưng đọng, cho đến những truyện ngắn soi vào kiếp nhân sinh hữu hạn. Mỗi trang viết là một ngọn đèn nhỏ giữa đêm sâu." data-en="From the chronicles of a world utterly apart from Earth and an eighteen-chapter overture where time stands still, to short stories gazing into finite human lives. Each written page is a small lantern lit against the deep night.">Từ biên niên sử của một hành tinh cách biệt hoàn toàn với Trái Đất, khúc dạo đầu mười tám chương nơi thời gian ngưng đọng, cho đến những truyện ngắn soi vào kiếp nhân sinh hữu hạn. Mỗi trang viết là một ngọn đèn nhỏ giữa đêm sâu.</p>
+      <p class="eyebrow" data-i18n data-vi="Lối vào" data-en="Entrances">Lối vào</p>
+      <h2 id="hubHeading" data-i18n data-vi="Chọn một cánh cửa" data-en="Choose a door">Chọn một cánh cửa</h2>
     </div>
-
     <div class="works-stack">
       <a class="split-row__link" href="theworldofninecontinents/">
         <div class="split-row split-row--featured">
-          <div class="featured-grid">
-            <div class="split-row__body">
-              <div class="split-row__top">
-                <span class="split-row__tag tag-writing" data-i18n data-vi="Tiểu thuyết dài kỳ · Đang chuẩn bị" data-en="Long-form novel · In preparation">Tiểu thuyết dài kỳ · Đang chuẩn bị</span>
-              </div>
-              <h3 class="featured-title">The World of Nine Continents</h3>
-              <p class="split-row__meta" data-i18n data-vi="Biên niên sử giả tưởng dài kỳ" data-en="Long-form fantasy chronicle">Biên niên sử giả tưởng dài kỳ</p>
-              <p class="split-row__blurb" data-i18n data-vi="Trên một hành tinh cách biệt với Trái Đất, con người không mang sẵn phép màu trong huyết quản. Mọi quyền năng đều phải vay mượn từ hơi thở của đất, nước, gió và cỏ cây xung quanh." data-en="On a planet apart from Earth, humanity carries no innate magic in its blood. Every power must be borrowed from the breath of the surrounding earth, water, wind, and living flora.">Trên một hành tinh cách biệt với Trái Đất, con người không mang sẵn phép màu trong huyết quản. Mọi quyền năng đều phải vay mượn từ hơi thở của đất, nước, gió và cỏ cây xung quanh.</p>
-              <p class="split-row__blurb" data-i18n data-vi="Đó là lời nhắc lặng lẽ mà nghiêm khắc: không một sinh linh nào có thể đứng tách rời khỏi thế giới đã cưu mang mình." data-en="It stands as a quiet yet unyielding reminder: no living soul can ever stand apart from the world that cradled it.">Đó là lời nhắc lặng lẽ mà nghiêm khắc: không một sinh linh nào có thể đứng tách rời khỏi thế giới đã cưu mang mình.</p>
-            </div>
-
-            <div class="world-stats" aria-label="Quy mô thế giới" data-aria-vi="Quy mô thế giới" data-aria-en="World scale">
-              <div class="stat-tile">
-                <span class="stat-tile__num">9</span>
-                <span class="stat-tile__label" data-i18n data-vi="Đại lục" data-en="Continents">Đại lục</span>
-              </div>
-              <div class="stat-tile">
-                <span class="stat-tile__num">7</span>
-                <span class="stat-tile__label" data-i18n data-vi="Chủng tộc" data-en="Races">Chủng tộc</span>
-              </div>
-              <div class="stat-tile">
-                <span class="stat-tile__num">17</span>
-                <span class="stat-tile__label" data-i18n data-vi="Vương quốc" data-en="Kingdoms">Vương quốc</span>
-              </div>
-              <div class="stat-tile">
-                <span class="stat-tile__num">2.550M&nbsp;<small>km²</small></span>
-                <span class="stat-tile__label" data-i18n data-vi="Quy mô hành tinh" data-en="Planetary scale">Quy mô hành tinh</span>
-              </div>
-              <p class="world-stats__note" data-i18n data-vi="Bản đồ địa lý, biên niên sử Thánh Lịch, đức tin, quy luật mana và tiền truyện 18 chương đã thành hình trọn vẹn." data-en="Geographic charts, the Sacred Calendar chronicle, faiths, the laws of mana, and the 18-chapter prequel stand fully formed.">Bản đồ địa lý, biên niên sử Thánh Lịch, đức tin, quy luật mana và tiền truyện 18 chương đã thành hình trọn vẹn.</p>
-            </div>
-          </div>
-          <span class="split-row__cta">
-            <span data-i18n data-vi="Mở biên niên sử thế giới" data-en="Open the world chronicle">Mở biên niên sử thế giới</span>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          </span>
-        </div>
-      </a>
-
-      <a class="split-row__link" href="theworldofninecontinents/stories/lyra/">
-        <div class="split-row prequel-home">
           <div class="split-row__body">
             <div class="split-row__top">
-              <span class="split-row__tag tag-writing" data-i18n data-vi="Tiền truyện · 18 chương · Đọc ngay" data-en="Prequel · 18 chapters · Read now">Tiền truyện · 18 chương · Đọc ngay</span>
+              <span class="split-row__tag tag-writing" data-i18n data-vi="Tiểu thuyết dài kỳ · Đang chuẩn bị" data-en="Long-form novel · In preparation">Tiểu thuyết dài kỳ · Đang chuẩn bị</span>
             </div>
-            <h3 class="split-row__title" data-i18n data-vi="Hành Trình Của Lyra: Dấu Chân Nơi Thời Gian Dừng Lại" data-en="The Journey of Lyra: Footsteps Where Time Stood Still">Hành Trình Của Lyra: Dấu Chân Nơi Thời Gian Dừng Lại</h3>
-            <p class="split-row__meta" data-i18n data-vi="The World of Nine Continents - Thời Đại Hải Trình, đại lục Ecumenia" data-en="The World of Nine Continents - Age of Great Voyages, Ecumenia">The World of Nine Continents - Thời Đại Hải Trình, đại lục Ecumenia</p>
-            <p class="split-row__blurb" data-i18n data-vi="Khúc dạo đầu trầm lắng của thế giới Nine Continents. Theo chân cô gái mồ côi Lyra và chú cún nhỏ Pippi rời ngôi làng Oakhaven yên ả, lần theo dấu tích một cổ vật Redivia bị phong ấn." data-en="A quiet overture to the Nine Continents. Follow orphan girl Lyra and her little pup Pippi as they leave peaceful Oakhaven village to trace the marks of a sealed Redivia relic.">Khúc dạo đầu trầm lắng của thế giới Nine Continents. Theo chân cô gái mồ côi Lyra và chú cún nhỏ Pippi rời ngôi làng Oakhaven yên ả, lần theo dấu tích một cổ vật Redivia bị phong ấn.</p>
-            <p class="split-row__blurb" data-i18n data-vi="Ở nơi thời gian tưởng chừng ngưng đọng ấy, ký ức và những chọn lựa từ thuở xa xưa vẫn còn âm thầm vang vọng." data-en="In that place where time seems frozen still, old memories and choices from long ago continue to echo in silence.">Ở nơi thời gian tưởng chừng ngưng đọng ấy, ký ức và những chọn lựa từ thuở xa xưa vẫn còn âm thầm vang vọng.</p>
+            <h3 class="featured-title">The World of Nine Continents</h3>
+            <p class="split-row__blurb" data-i18n data-vi="Trên một hành tinh cách biệt với Trái Đất, con người không mang sẵn phép màu trong huyết quản. Mọi quyền năng đều phải vay mượn từ hơi thở của đất, nước, gió và cỏ cây xung quanh." data-en="On a planet apart from Earth, humanity carries no innate magic in its blood. Every power must be borrowed from the breath of the surrounding earth, water, wind, and living flora.">Trên một hành tinh cách biệt với Trái Đất, con người không mang sẵn phép màu trong huyết quản. Mọi quyền năng đều phải vay mượn từ hơi thở của đất, nước, gió và cỏ cây xung quanh.</p>
           </div>
           <span class="split-row__foot">
             <span class="split-row__cta">
-              <span data-i18n data-vi="Đọc tiền truyện" data-en="Read prequel">Đọc tiền truyện</span>
+              <span data-i18n data-vi="Mở biên niên sử thế giới" data-en="Open the world chronicle">Mở biên niên sử thế giới</span>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
             </span>
-            <span class="work-date" data-i18n data-vi="Đặt bút &lt;time datetime=&quot;2026-05-07&quot;&gt;07.05.2026&lt;/time&gt; · Hoàn thành &lt;time datetime=&quot;2026-11-26&quot;&gt;26.11.2026&lt;/time&gt;" data-en="Begun &lt;time datetime=&quot;2026-05-07&quot;&gt;May 7, 2026&lt;/time&gt; · Completed &lt;time datetime=&quot;2026-11-26&quot;&gt;Nov 26, 2026&lt;/time&gt;">Đặt bút <time datetime="2026-05-07">07.05.2026</time> · Hoàn thành <time datetime="2026-11-26">26.11.2026</time></span>
           </span>
         </div>
       </a>
 
-      <details class="stories-panel" id="truyenngan" open>
-        <summary class="stories-head">
-          <span class="stories-head__left">
-            <span class="stories-head__text">
-              <span class="stories-head__title-row">
-                <span class="split-row__title" data-i18n data-vi="Truyện ngắn" data-en="Short Stories">Truyện ngắn</span>
-                <span class="split-row__tag tag-story" data-i18n data-vi="Đọc ngay · 4 tác phẩm" data-en="Read now · 4 stories">Đọc ngay · 4 tác phẩm</span>
-              </span>
+      <a class="split-row__link" href="hanh-trinh-cua-lyra/">
+        <div class="split-row prequel-home">
+          <div class="split-row__body">
+            <div class="split-row__top">
+              <span class="split-row__tag tag-writing" data-i18n data-vi="Tiền truyện · 18 chương" data-en="Prequel · 18 chapters">Tiền truyện · 18 chương</span>
+            </div>
+            <h3 class="split-row__title" data-i18n data-vi="Hành Trình Của Lyra: Dấu Chân Nơi Thời Gian Dừng Lại" data-en="The Journey of Lyra: Footsteps Where Time Stood Still">Hành Trình Của Lyra: Dấu Chân Nơi Thời Gian Dừng Lại</h3>
+            <p class="split-row__blurb" data-i18n data-vi="Khúc dạo đầu trầm lắng của thế giới Nine Continents, theo chân cô gái mồ côi Lyra và chú cún nhỏ Pippi." data-en="A quiet overture to the Nine Continents, following the orphan girl Lyra and her little pup Pippi.">Khúc dạo đầu trầm lắng của thế giới Nine Continents, theo chân cô gái mồ côi Lyra và chú cún nhỏ Pippi.</p>
+          </div>
+          <span class="split-row__foot">
+            <span class="split-row__cta">
+              <span data-i18n data-vi="Xem giới thiệu tiền truyện" data-en="About the prequel">Xem giới thiệu tiền truyện</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
             </span>
           </span>
-          <span class="stories-head__chev" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+        </div>
+      </a>
+
+      <a class="split-row__link" href="truyen-ngan/">
+        <div class="split-row ">
+          <div class="split-row__body">
+            <div class="split-row__top">
+              <span class="split-row__tag tag-story" data-i18n data-vi="4 tác phẩm" data-en="4 stories">4 tác phẩm</span>
+            </div>
+            <h3 class="split-row__title" data-i18n data-vi="Truyện ngắn" data-en="Short Stories">Truyện ngắn</h3>
+            <p class="split-row__blurb" data-i18n data-vi="Những lát cắt thầm lặng về gia đình, ly biệt, nỗi bàng hoàng trước vô thường và vẻ đẹp mong manh của sự hiện hữu." data-en="Quiet slices of family, parting, the shock of impermanence, and the fragile beauty of simply being.">Những lát cắt thầm lặng về gia đình, ly biệt, nỗi bàng hoàng trước vô thường và vẻ đẹp mong manh của sự hiện hữu.</p>
+          </div>
+          <span class="split-row__foot">
+            <span class="split-row__cta">
+              <span data-i18n data-vi="Xem danh sách truyện" data-en="Browse the stories">Xem danh sách truyện</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </span>
           </span>
-        </summary>
-
-        <div class="story-list">
-          <a class="story-item" href="truyen-ngan/ky-nguyen-silicon/">
-            <div>
-              <div class="story-item__top">
-                <span class="story-item__title" data-i18n data-vi="Kỷ Nguyên Silicon" data-en="The Silicon Age">Kỷ Nguyên Silicon</span>
-                <span class="split-row__tag tag-story" data-i18n data-vi="6 phần" data-en="6 parts">6 phần</span>
-              </div>
-              <span class="story-item__blurb" data-i18n data-vi="Khởi phát từ một khung chat trắng trơn, cuộc chạy đua trí tuệ nhân tạo trong bốn năm đã cuốn phăng hàng nghìn tỷ đô la và làm rung chuyển an ninh năng lượng toàn cầu. Từ những phiến silicon ở Đài Loan, những dây chuyền robot đến các phiên tòa bản quyền và lò phản ứng hạt nhân, nhân loại đứng trước câu hỏi lớn nhất của thế kỷ: liệu ta còn cầm lái tương lai, hay đang trao chiếc chìa khóa cho một dạng trí tuệ mới." data-en="Sparked by a blank chat window, the AI race has swept across trillions of dollars in four years and shaken global energy security. From silicon wafers in Taiwan and robotic assembly lines to copyright courts and nuclear reactors, humanity faces the century's defining question: whether we still steer our future, or are handing the keys to a new intelligence.">Khởi phát từ một khung chat trắng trơn, cuộc chạy đua trí tuệ nhân tạo trong bốn năm đã cuốn phăng hàng nghìn tỷ đô la và làm rung chuyển an ninh năng lượng toàn cầu. Từ những phiến silicon ở Đài Loan, những dây chuyền robot đến các phiên tòa bản quyền và lò phản ứng hạt nhân, nhân loại đứng trước câu hỏi lớn nhất của thế kỷ: liệu ta còn cầm lái tương lai, hay đang trao chiếc chìa khóa cho một dạng trí tuệ mới.</span>
-            </div>
-            <span class="story-item__foot">
-              <span class="story-item__cta">
-                <span data-i18n data-vi="Đọc truyện" data-en="Read story">Đọc truyện</span>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-              </span>
-              <span class="work-date" data-i18n data-vi="Hoàn thành &lt;time datetime=&quot;2026-12-07&quot;&gt;07.12.2026&lt;/time&gt; · Tái bản &lt;time datetime=&quot;2026-12-10&quot;&gt;10.12.2026&lt;/time&gt;" data-en="Completed &lt;time datetime=&quot;2026-12-07&quot;&gt;Dec 7, 2026&lt;/time&gt; · Revised &lt;time datetime=&quot;2026-12-10&quot;&gt;Dec 10, 2026&lt;/time&gt;">Hoàn thành <time datetime="2026-12-07">07.12.2026</time> · Tái bản <time datetime="2026-12-10">10.12.2026</time></span>
-            </span>
-          </a>
-
-          <a class="story-item" href="truyen-ngan/nhung-hon-dao-bang-muc-in/">
-            <div>
-              <div class="story-item__top">
-                <span class="story-item__title" data-i18n data-vi="Những hòn đảo bằng mực in" data-en="Islands Made of Ink">Những hòn đảo bằng mực in</span>
-                <span class="split-row__tag tag-story" data-i18n data-vi="5 phần" data-en="5 parts">5 phần</span>
-              </div>
-              <span class="story-item__blurb" data-i18n data-vi="Suốt nhiều thế kỷ, nhân loại đã miệt mài vẽ lên những tấm hải đồ các vùng đất chưa từng tồn tại, từ Sandy Island đến Hy-Brasil, Đất Sannikov hay Isla Bermeja. Ngay cả khi vệ tinh hiện đại trục xuất hết những bóng ma ấy khỏi mặt giấy, hải đồ xưa vẫn còn đó như cuốn nhật ký ghi lại khát vọng mãi dõi mắt vào màn sương phía trước của con người." data-en="For centuries, humanity drew lands onto sea charts that never existed, from Sandy Island to Hy-Brasil, Sannikov Land, and Isla Bermeja. Even after modern satellites banished those phantoms from the page, old charts endure as diaries of our heartbreaking habit of gazing into the mist for a green shore.">Suốt nhiều thế kỷ, nhân loại đã miệt mài vẽ lên những tấm hải đồ các vùng đất chưa từng tồn tại, từ Sandy Island đến Hy-Brasil, Đất Sannikov hay Isla Bermeja. Ngay cả khi vệ tinh hiện đại trục xuất hết những bóng ma ấy khỏi mặt giấy, hải đồ xưa vẫn còn đó như cuốn nhật ký ghi lại khát vọng mãi dõi mắt vào màn sương phía trước của con người.</span>
-            </div>
-            <span class="story-item__foot">
-              <span class="story-item__cta">
-                <span data-i18n data-vi="Đọc truyện" data-en="Read story">Đọc truyện</span>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-              </span>
-              <span class="work-date" data-i18n data-vi="Hoàn thành &lt;time datetime=&quot;2026-12-04&quot;&gt;04.12.2026&lt;/time&gt; · Tái bản &lt;time datetime=&quot;2026-12-10&quot;&gt;10.12.2026&lt;/time&gt;" data-en="Completed &lt;time datetime=&quot;2026-12-04&quot;&gt;Dec 4, 2026&lt;/time&gt; · Revised &lt;time datetime=&quot;2026-12-10&quot;&gt;Dec 10, 2026&lt;/time&gt;">Hoàn thành <time datetime="2026-12-04">04.12.2026</time> · Tái bản <time datetime="2026-12-10">10.12.2026</time></span>
-            </span>
-          </a>
-
-          <a class="story-item" href="truyen-ngan/tat-ca-chung-ta-deu-dang-tien-ve-phia-cai-chet-tat-yeu/">
-            <div>
-              <div class="story-item__top">
-                <span class="story-item__title" data-i18n data-vi="Tất cả chúng ta đều đang tiến về phía cái chết tất yếu" data-en="We Are All Moving Toward Inevitable Death">Tất cả chúng ta đều đang tiến về phía cái chết tất yếu</span>
-                <span class="split-row__tag tag-story" data-i18n data-vi="15 phần" data-en="15 parts">15 phần</span>
-              </div>
-              <span class="story-item__blurb" data-i18n data-vi="Mười lăm mảnh vỡ phận người trên một chuyến tàu đêm chưa từng rời bến. Giữa hành lang tĩnh mịch, những cuộc đời hữu hạn soi bóng vào nhau để chợt nhận ra: chính vì không có hành trình nào kéo dài mãi mãi, từng nhịp thở đang thức mới bỗng hóa thiêng liêng." data-en="Fifteen fragments of mortal lives aboard a night train that has never left its station. Along the silent corridor, finite souls mirror one another and discover that because no journey lasts forever, every waking breath becomes sacred.">Mười lăm mảnh vỡ phận người trên một chuyến tàu đêm chưa từng rời bến. Giữa hành lang tĩnh mịch, những cuộc đời hữu hạn soi bóng vào nhau để chợt nhận ra: chính vì không có hành trình nào kéo dài mãi mãi, từng nhịp thở đang thức mới bỗng hóa thiêng liêng.</span>
-            </div>
-            <span class="story-item__foot">
-              <span class="story-item__cta">
-                <span data-i18n data-vi="Đọc truyện" data-en="Read story">Đọc truyện</span>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-              </span>
-              <time class="work-date" datetime="2026-04-13" data-i18n data-vi="13.04.2026" data-en="Apr 13, 2026">13.04.2026</time>
-            </span>
-          </a>
-
-          <a class="story-item" href="truyen-ngan/ngon-hai-dang-cuoi-cung/">
-            <div>
-              <div class="story-item__top">
-                <span class="story-item__title" data-i18n data-vi="Ngọn hải đăng cuối cùng" data-en="The Last Lighthouse">Ngọn hải đăng cuối cùng</span>
-                <span class="split-row__tag tag-story" data-i18n data-vi="9 phần" data-en="9 parts">9 phần</span>
-              </div>
-              <span class="story-item__blurb" data-i18n data-vi="Bốn mươi hai bậc đá ong ở Mũi Đá Dựng, người con trở về cùng bản vẽ giải tỏa, và cơn bão số Chín đang gầm gào ngoài khơi. Giữa đêm giông tố, một ngọn đèn cũ thắp lại cuộc đối thoại lặng lẽ giữa ký ức cha ông và dòng chảy khắc nghiệt của thời gian." data-en="Forty-two laterite steps at Mui Da Dung, a returning son carrying demolition blueprints, and Typhoon Nine roaring offshore. Amid the storm-torn night, an old lamp kindles a quiet dialogue between ancestral memory and the relentless current of time.">Bốn mươi hai bậc đá ong ở Mũi Đá Dựng, người con trở về cùng bản vẽ giải tỏa, và cơn bão số Chín đang gầm gào ngoài khơi. Giữa đêm giông tố, một ngọn đèn cũ thắp lại cuộc đối thoại lặng lẽ giữa ký ức cha ông và dòng chảy khắc nghiệt của thời gian.</span>
-            </div>
-            <span class="story-item__foot">
-              <span class="story-item__cta">
-                <span data-i18n data-vi="Đọc truyện" data-en="Read story">Đọc truyện</span>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-              </span>
-              <time class="work-date" datetime="2025-01-19" data-i18n data-vi="19.01.2025" data-en="Jan 19, 2025">19.01.2025</time>
-            </span>
-          </a>
         </div>
-      </details>
-    </div>
-  </section>
+      </a>
 
-  <section class="section" id="tacgia" aria-labelledby="aboutHeading">
-    <div class="about">
-      <div class="about__head">
-        <p class="eyebrow" data-i18n data-vi="Giới thiệu" data-en="About">Giới thiệu</p>
-        <h2 id="aboutHeading" data-i18n data-vi="Tác giả" data-en="The author">Tác giả</h2>
-        <p class="about__identity" data-i18n data-vi="Nguyễn Duy Anh · Viết từ TP. Hồ Chí Minh" data-en="Nguyen Duy Anh · Ho Chi Minh City">Nguyễn Duy Anh · Viết từ TP. Hồ Chí Minh</p>
-        <blockquote class="about__quote" data-i18n data-vi="“Ý thức con người vốn mong manh như sương khói trước bình minh; mình viết để những ánh chớp tư tưởng kịp hóa thành con chữ, neo lại giữa dòng chảy thời gian trước khi tan biến.”" data-en="“Human consciousness is as fragile as mist before dawn; I write so that fleeting sparks of thought may crystallize into words, anchored against the current of time before they fade.”">“Ý thức con người vốn mong manh như sương khói trước bình minh; mình viết để những ánh chớp tư tưởng kịp hóa thành con chữ, neo lại giữa dòng chảy thời gian trước khi tan biến.”</blockquote>
-      </div>
-
-      <div class="about__text">
-        <p class="about__para" data-i18n data-vi="Mình là &lt;strong&gt;Nguyễn Duy Anh&lt;/strong&gt; (bút danh &lt;strong&gt;ruii9326&lt;/strong&gt;). Với mình, một thế giới giả tưởng phải có nhịp thở như một sinh thể có linh hồn: mang trong mình địa mạch, lịch sử, luật lệ tự nhiên và những giới hạn khắc nghiệt. Chỉ khi ấy, mỗi bước chân, niềm vui hay nỗi sợ của nhân vật mới mang sức nặng của một số phận thật sự." data-en="I am &lt;strong&gt;Nguyen Duy Anh&lt;/strong&gt; (pen name &lt;strong&gt;ruii9326&lt;/strong&gt;). To me, a fictional world must breathe like a living being with a soul - shaped by ley lines, history, natural laws, and unforgiving limits. Only then does every footstep, joy, or fear of its characters carry the true weight of destiny.">Mình là <strong>Nguyễn Duy Anh</strong> (bút danh <strong>ruii9326</strong>). Với mình, một thế giới giả tưởng phải có nhịp thở như một sinh thể có linh hồn: mang trong mình địa mạch, lịch sử, luật lệ tự nhiên và những giới hạn khắc nghiệt. Chỉ khi ấy, mỗi bước chân, niềm vui hay nỗi sợ của nhân vật mới mang sức nặng của một số phận thật sự.</p>
-
-        <ul class="about__pillars">
-          <li class="pillar">
-            <span class="pillar__title" data-i18n data-vi="Dự án dài kỳ Nine Continents" data-en="The Nine Continents project">Dự án dài kỳ Nine Continents</span>
-            <p class="pillar__desc" data-i18n data-vi="Trong &lt;a href=&quot;theworldofninecontinents/&quot;&gt;The World of Nine Continents&lt;/a&gt;, câu chuyện đan dệt nhiều dòng nhận thức và số phận qua những lục địa tách biệt - từ một cậu bé bình thường nơi thành tự do cho đến những va chạm âm ỉ giữa các vương quốc, giáo lý và giới hạn của tự nhiên." data-en="In &lt;a href=&quot;theworldofninecontinents/&quot;&gt;The World of Nine Continents&lt;/a&gt;, the narrative weaves parallel currents of consciousness and fate across distant realms - from an ordinary boy in a free city to smoldering collisions among kingdoms, doctrines, and nature's own limits.">Trong <a href="theworldofninecontinents/">The World of Nine Continents</a>, câu chuyện đan dệt nhiều dòng nhận thức và số phận qua những lục địa tách biệt - từ một cậu bé bình thường nơi thành tự do cho đến những va chạm âm ỉ giữa các vương quốc, giáo lý và giới hạn của tự nhiên.</p>
-          </li>
-          <li class="pillar">
-            <span class="pillar__title" data-i18n data-vi="Những truyện ngắn độc lập" data-en="Standalone short stories">Những truyện ngắn độc lập</span>
-            <p class="pillar__desc" data-i18n data-vi="Rời khỏi những sử thi xa xôi, mình tìm về với truyện ngắn như tìm về nhịp đập trần thế. Đó là những lát cắt thầm lặng về gia đình, ly biệt, nỗi bàng hoàng trước vô thường và vẻ đẹp mong manh của chính sự hiện hữu." data-en="Stepping away from distant epics, I return to short stories as if returning to the pulse of the mortal world. They are quiet fragments of family, parting, the ache before impermanence, and the fragile beauty of mere existence.">Rời khỏi những sử thi xa xôi, mình tìm về với truyện ngắn như tìm về nhịp đập trần thế. Đó là những lát cắt thầm lặng về gia đình, ly biệt, nỗi bàng hoàng trước vô thường và vẻ đẹp mong manh của chính sự hiện hữu.</p>
-          </li>
-          <li class="pillar">
-            <span class="pillar__title" data-i18n data-vi="Truyện, bối cảnh và âm nhạc" data-en="Stories, lore, and music">Truyện, bối cảnh và âm nhạc</span>
-            <p class="pillar__desc" data-i18n data-vi="Từ từng dòng biên niên sử, trang truyện cho đến những giai điệu trầm lắng vang lên khe khẽ trên trang web này, tất cả đều được mình tự tay gom góp, dệt nối và trau chuốt qua từng đêm tĩnh lặng." data-en="From every line of chronicle and story page to the quiet melodies drifting softly through this site, everything here is gathered, woven, and refined by my own hands through still nights.">Từ từng dòng biên niên sử, trang truyện cho đến những giai điệu trầm lắng vang lên khe khẽ trên trang web này, tất cả đều được mình tự tay gom góp, dệt nối và trau chuốt qua từng đêm tĩnh lặng.</p>
-          </li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="capnhat" aria-label="Nhật ký sáng tác" data-aria-vi="Nhật ký sáng tác" data-aria-en="Writing log">
-    <div class="panel-grid">
-      <div class="now-card" id="nhatky">
-        <div>
-          <p class="eyebrow" data-i18n data-vi="Tiến độ" data-en="Progress">Tiến độ</p>
-          <h2 class="now-card__title" data-i18n data-vi="Nhật ký sáng tác" data-en="Writing log">Nhật ký sáng tác</h2>
+      <a class="split-row__link" href="tac-gia/">
+        <div class="split-row ">
+          <div class="split-row__body">
+            <div class="split-row__top">
+              <span class="split-row__tag tag-story" data-i18n data-vi="Về mình" data-en="About me">Về mình</span>
+            </div>
+            <h3 class="split-row__title" data-i18n data-vi="Tác giả" data-en="The author">Tác giả</h3>
+            <p class="split-row__blurb" data-i18n data-vi="Nguyễn Duy Anh, bút danh ruii9326: vài dòng về cách mình nhìn thế giới giả tưởng, cùng nhật ký sáng tác." data-en="Nguyen Duy Anh, pen name ruii9326: a few lines on how I see fantasy worlds, along with my writing log.">Nguyễn Duy Anh, bút danh ruii9326: vài dòng về cách mình nhìn thế giới giả tưởng, cùng nhật ký sáng tác.</p>
+          </div>
+          <span class="split-row__foot">
+            <span class="split-row__cta">
+              <span data-i18n data-vi="Đọc tiểu sử" data-en="Read the bio">Đọc tiểu sử</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </span>
+          </span>
         </div>
-        <ul class="log-list">
-          <li class="log-item log-item--active">
-            <div class="log-content">
-              <span class="log-stage" data-i18n data-vi="Mới đăng · 26.11.2026" data-en="Latest · Nov 26, 2026">Mới đăng · 26.11.2026</span>
-              <span class="log-text" data-i18n data-vi="Thắp lên tập tiền truyện 18 chương &lt;a class=&quot;log-link&quot; href=&quot;theworldofninecontinents/stories/lyra/&quot;&gt;Hành Trình Của Lyra: Dấu Chân Nơi Thời Gian Dừng Lại&lt;/a&gt; (đặt bút từ &lt;time datetime=&quot;2026-05-07&quot;&gt;07.05.2026&lt;/time&gt;), lấy bối cảnh Thời Đại Hải Trình của The World of Nine Continents." data-en="Lit the 18-chapter prequel &lt;a class=&quot;log-link&quot; href=&quot;theworldofninecontinents/stories/lyra/&quot;&gt;The Journey of Lyra: Footsteps Where Time Stood Still&lt;/a&gt; (begun &lt;time datetime=&quot;2026-05-07&quot;&gt;May 7, 2026&lt;/time&gt;), set in the Age of Great Voyages of The World of Nine Continents.">Thắp lên tập tiền truyện 18 chương <a class="log-link" href="theworldofninecontinents/stories/lyra/">Hành Trình Của Lyra: Dấu Chân Nơi Thời Gian Dừng Lại</a> (đặt bút từ <time datetime="2026-05-07">07.05.2026</time>), lấy bối cảnh Thời Đại Hải Trình của The World of Nine Continents.</span>
-            </div>
-          </li>
-          <li class="log-item">
-            <div class="log-content">
-              <span class="log-stage" data-i18n data-vi="Hiện tại" data-en="Now">Hiện tại</span>
-              <span class="log-text" data-i18n data-vi="Đang phác họa từng gương mặt và số phận của dàn nhân vật chính, trước khi đặt nét mực đầu tiên cho chính truyện The World of Nine Continents." data-en="Shaping the faces and destinies of the main cast before setting down the first ink of the main novel The World of Nine Continents.">Đang phác họa từng gương mặt và số phận của dàn nhân vật chính, trước khi đặt nét mực đầu tiên cho chính truyện The World of Nine Continents.</span>
-            </div>
-          </li>
-          <li class="log-item">
-            <div class="log-content">
-              <span class="log-stage" data-i18n data-vi="Đã ghi chép" data-en="Notes ready">Đã ghi chép</span>
-              <span class="log-text" data-i18n data-vi="Hoàn tất bộ khung nền của thế giới: chín đại lục, bảy chủng tộc, mười bảy vương quốc, quy luật ma pháp, đức tin và biên niên sử Thánh Lịch." data-en="Completed the foundational frame of the world: nine continents, seven races, seventeen kingdoms, the laws of magic, faiths, and the Sacred Calendar chronicle.">Hoàn tất bộ khung nền của thế giới: chín đại lục, bảy chủng tộc, mười bảy vương quốc, quy luật ma pháp, đức tin và biên niên sử Thánh Lịch.</span>
-            </div>
-          </li>
-          <li class="log-item">
-            <div class="log-content">
-              <span class="log-stage" data-i18n data-vi="Khởi điểm" data-en="Origin">Khởi điểm</span>
-              <span class="log-text" data-i18n data-vi="Khởi nguồn ý tưởng cho trường thiên giả tưởng The World of Nine Continents - một cõi thế giới biệt lập ngoài vũ trụ Trái Đất." data-en="Conceived the long-form fantasy epic The World of Nine Continents - an autonomous realm set apart from Earth's universe.">Khởi nguồn ý tưởng cho trường thiên giả tưởng The World of Nine Continents - một cõi thế giới biệt lập ngoài vũ trụ Trái Đất.</span>
-            </div>
-          </li>
-        </ul>
-      </div>
+      </a>
     </div>
   </section>
 
@@ -479,7 +267,6 @@
     audioBase: ''
   };
 </script>
-<script src="script/backnav.js?v=20261214-1"></script>
 <script src="script/site.js?v=20261217-4"></script>
 </body>
 </html>

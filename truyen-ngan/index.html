@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<script src="../script/appearance.js?v=20261208-1"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Truyện ngắn - ruii9326</title>
+<meta name="description" content="Bốn truyện ngắn của ruii9326 về ký ức, gia đình, ly biệt và phận người hữu hạn.">
+<link rel="canonical" href="https://ruii9326.github.io/truyen-ngan/">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ruii9326">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:title" content="Truyện ngắn - ruii9326">
+<meta property="og:description" content="Bốn truyện ngắn của ruii9326 về ký ức, gia đình, ly biệt và phận người hữu hạn.">
+<meta property="og:url" content="https://ruii9326.github.io/truyen-ngan/">
+<meta property="og:image" content="https://ruii9326.github.io/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../style/fonts.css?v=20261206-4">
+<link rel="stylesheet" href="../tokens.css?v=20261206-10">
+<link rel="stylesheet" href="../style/site.css?v=20261217-2">
+<link rel="stylesheet" href="../style/home.css?v=20261218-1">
+<link rel="stylesheet" href="../style/ornament.css?v=20261208-1">
+</head>
+<body class="page-sub page-stories">
+
+<a class="skip-link" href="#main" data-i18n data-vi="Đến nội dung" data-en="Skip to content">Đến nội dung</a>
+
+<header class="mast">
+  <div class="mast-dock" id="settingsMenu">
+    <div class="mast-pill mast-pill--sub">
+      <div class="mast-lead">
+        <span class="mast-contents-spacer" aria-hidden="true"></span>
+        <a class="mast-back" id="mastBack" href="../" data-default="home" aria-label="Quay lại Trang chủ ruii9326" data-aria-vi="Quay lại Trang chủ ruii9326" data-aria-en="Back to ruii9326 home">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.5 4.5 7 10l5.5 5.5"/></svg>
+          <span class="mast-back__label" data-back-label data-i18n data-vi="Trang chủ" data-en="Home">Trang chủ</span>
+        </a>
+      </div>
+      <p class="mast-name" data-i18n data-vi="Truyện ngắn" data-en="Short Stories">Truyện ngắn</p>
+      <div class="mast-tools" id="mastTools">
+        <button class="menu-toggle" type="button" id="settingsMenuToggle" aria-label="Hiển thị" data-aria-vi="Hiển thị" data-aria-en="Display" aria-expanded="false" aria-controls="settingsPopover">
+          <span class="type-mark" aria-hidden="true">Aa</span><span data-i18n data-vi="Hiển thị" data-en="Display">Hiển thị</span>
+        </button>
+      </div>
+    </div>
+    <div class="settings-popover" id="settingsPopover">
+      <div class="settings-group">
+        <p class="settings-group-label" id="paperLabel" data-i18n data-vi="Chế độ nền" data-en="Page color">Chế độ nền</p>
+        <div class="theme-switcher" id="themeSwitcher" role="group" aria-labelledby="paperLabel">
+          <button class="theme-btn active" type="button" data-theme-choice="light" aria-pressed="true">
+            <span class="paper-swatch" aria-hidden="true"></span><span data-i18n data-vi="Sáng" data-en="Light">Sáng</span>
+          </button>
+          <button class="theme-btn" type="button" data-theme-choice="sepia" aria-pressed="false">
+            <span class="paper-swatch" aria-hidden="true"></span><span data-i18n data-vi="Sepia" data-en="Sepia">Sepia</span>
+          </button>
+          <button class="theme-btn" type="button" data-theme-choice="dark" aria-pressed="false">
+            <span class="paper-swatch" aria-hidden="true"></span><span data-i18n data-vi="Tối" data-en="Dark">Tối</span>
+          </button>
+        </div>
+      </div>
+      <div class="settings-divider" role="separator"></div>
+      <div class="settings-group">
+        <p class="settings-group-label" id="fontSizeLabel" data-i18n data-vi="Cỡ chữ" data-en="Text size">Cỡ chữ</p>
+        <div class="font-control" role="group" aria-labelledby="fontSizeLabel">
+          <button class="font-step" type="button" id="fontDecBtn" aria-label="Giảm cỡ chữ" data-aria-vi="Giảm cỡ chữ" data-aria-en="Decrease text size">A−</button>
+          <span class="font-control__val" id="fontSizeVal" aria-live="polite" aria-atomic="true">18px</span>
+          <button class="font-step" type="button" id="fontIncBtn" aria-label="Tăng cỡ chữ" data-aria-vi="Tăng cỡ chữ" data-aria-en="Increase text size">A+</button>
+        </div>
+      </div>
+      <div class="settings-divider" role="separator"></div>
+      <div class="settings-group">
+        <p class="settings-group-label" data-i18n data-vi="Ngôn ngữ" data-en="Language">Ngôn ngữ</p>
+        <div class="language-switcher" id="languageSwitcher" role="group" aria-label="Ngôn ngữ / Language">
+          <button class="lang-btn active" type="button" data-lang="vi" aria-pressed="true">VI</button>
+          <button class="lang-btn" type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+
+  <section class="sub-hero" aria-labelledby="pageTitle">
+    <p class="eyebrow" data-i18n data-vi="Sáng tác" data-en="Creative works">Sáng tác</p>
+    <h1 id="pageTitle" data-i18n data-vi="Truyện ngắn" data-en="Short Stories">Truyện ngắn</h1>
+    <p class="sub-hero__tagline" data-i18n data-vi="Rời khỏi những sử thi xa xôi, mình tìm về với truyện ngắn như tìm về nhịp đập trần thế. Đó là những lát cắt thầm lặng về gia đình, ly biệt, nỗi bàng hoàng trước vô thường và vẻ đẹp mong manh của chính sự hiện hữu." data-en="Stepping away from distant epics, I return to short stories as if returning to the pulse of the mortal world. They are quiet fragments of family, parting, the ache before impermanence, and the fragile beauty of mere existence.">Rời khỏi những sử thi xa xôi, mình tìm về với truyện ngắn như tìm về nhịp đập trần thế. Đó là những lát cắt thầm lặng về gia đình, ly biệt, nỗi bàng hoàng trước vô thường và vẻ đẹp mong manh của chính sự hiện hữu.</p>
+    <div class="book-ornament" aria-hidden="true"><span></span></div>
+  </section>
+
+  <section class="section" id="danhsach" aria-labelledby="listHeading">
+    <div class="section-head">
+      <p class="eyebrow" data-i18n data-vi="Đọc ngay · 4 tác phẩm" data-en="Read now · 4 stories">Đọc ngay · 4 tác phẩm</p>
+      <h2 id="listHeading" data-i18n data-vi="Danh sách tác phẩm" data-en="The stories">Danh sách tác phẩm</h2>
+    </div>
+    <div class="story-list">
+          <a class="story-item" href="ky-nguyen-silicon/">
+            <div>
+              <div class="story-item__top">
+                <span class="story-item__title" data-i18n data-vi="Kỷ Nguyên Silicon" data-en="The Silicon Age">Kỷ Nguyên Silicon</span>
+                <span class="split-row__tag tag-story" data-i18n data-vi="6 phần" data-en="6 parts">6 phần</span>
+              </div>
+              <span class="story-item__blurb" data-i18n data-vi="Khởi phát từ một khung chat trắng trơn, cuộc chạy đua trí tuệ nhân tạo trong bốn năm đã cuốn phăng hàng nghìn tỷ đô la và làm rung chuyển an ninh năng lượng toàn cầu. Từ những phiến silicon ở Đài Loan, những dây chuyền robot đến các phiên tòa bản quyền và lò phản ứng hạt nhân, nhân loại đứng trước câu hỏi lớn nhất của thế kỷ: liệu ta còn cầm lái tương lai, hay đang trao chiếc chìa khóa cho một dạng trí tuệ mới." data-en="Sparked by a blank chat window, the AI race has swept across trillions of dollars in four years and shaken global energy security. From silicon wafers in Taiwan and robotic assembly lines to copyright courts and nuclear reactors, humanity faces the century's defining question: whether we still steer our future, or are handing the keys to a new intelligence.">Khởi phát từ một khung chat trắng trơn, cuộc chạy đua trí tuệ nhân tạo trong bốn năm đã cuốn phăng hàng nghìn tỷ đô la và làm rung chuyển an ninh năng lượng toàn cầu. Từ những phiến silicon ở Đài Loan, những dây chuyền robot đến các phiên tòa bản quyền và lò phản ứng hạt nhân, nhân loại đứng trước câu hỏi lớn nhất của thế kỷ: liệu ta còn cầm lái tương lai, hay đang trao chiếc chìa khóa cho một dạng trí tuệ mới.</span>
+            </div>
+            <span class="story-item__foot">
+              <span class="story-item__cta">
+                <span data-i18n data-vi="Đọc truyện" data-en="Read story">Đọc truyện</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </span>
+              <span class="work-date" data-i18n data-vi="Hoàn thành &lt;time datetime=&quot;2026-12-07&quot;&gt;07.12.2026&lt;/time&gt; · Tái bản &lt;time datetime=&quot;2026-12-10&quot;&gt;10.12.2026&lt;/time&gt;" data-en="Completed &lt;time datetime=&quot;2026-12-07&quot;&gt;Dec 7, 2026&lt;/time&gt; · Revised &lt;time datetime=&quot;2026-12-10&quot;&gt;Dec 10, 2026&lt;/time&gt;">Hoàn thành <time datetime="2026-12-07">07.12.2026</time> · Tái bản <time datetime="2026-12-10">10.12.2026</time></span>
+            </span>
+          </a>
+
+          <a class="story-item" href="nhung-hon-dao-bang-muc-in/">
+            <div>
+              <div class="story-item__top">
+                <span class="story-item__title" data-i18n data-vi="Những hòn đảo bằng mực in" data-en="Islands Made of Ink">Những hòn đảo bằng mực in</span>
+                <span class="split-row__tag tag-story" data-i18n data-vi="5 phần" data-en="5 parts">5 phần</span>
+              </div>
+              <span class="story-item__blurb" data-i18n data-vi="Suốt nhiều thế kỷ, nhân loại đã miệt mài vẽ lên những tấm hải đồ các vùng đất chưa từng tồn tại, từ Sandy Island đến Hy-Brasil, Đất Sannikov hay Isla Bermeja. Ngay cả khi vệ tinh hiện đại trục xuất hết những bóng ma ấy khỏi mặt giấy, hải đồ xưa vẫn còn đó như cuốn nhật ký ghi lại khát vọng mãi dõi mắt vào màn sương phía trước của con người." data-en="For centuries, humanity drew lands onto sea charts that never existed, from Sandy Island to Hy-Brasil, Sannikov Land, and Isla Bermeja. Even after modern satellites banished those phantoms from the page, old charts endure as diaries of our heartbreaking habit of gazing into the mist for a green shore.">Suốt nhiều thế kỷ, nhân loại đã miệt mài vẽ lên những tấm hải đồ các vùng đất chưa từng tồn tại, từ Sandy Island đến Hy-Brasil, Đất Sannikov hay Isla Bermeja. Ngay cả khi vệ tinh hiện đại trục xuất hết những bóng ma ấy khỏi mặt giấy, hải đồ xưa vẫn còn đó như cuốn nhật ký ghi lại khát vọng mãi dõi mắt vào màn sương phía trước của con người.</span>
+            </div>
+            <span class="story-item__foot">
+              <span class="story-item__cta">
+                <span data-i18n data-vi="Đọc truyện" data-en="Read story">Đọc truyện</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </span>
+              <span class="work-date" data-i18n data-vi="Hoàn thành &lt;time datetime=&quot;2026-12-04&quot;&gt;04.12.2026&lt;/time&gt; · Tái bản &lt;time datetime=&quot;2026-12-10&quot;&gt;10.12.2026&lt;/time&gt;" data-en="Completed &lt;time datetime=&quot;2026-12-04&quot;&gt;Dec 4, 2026&lt;/time&gt; · Revised &lt;time datetime=&quot;2026-12-10&quot;&gt;Dec 10, 2026&lt;/time&gt;">Hoàn thành <time datetime="2026-12-04">04.12.2026</time> · Tái bản <time datetime="2026-12-10">10.12.2026</time></span>
+            </span>
+          </a>
+
+          <a class="story-item" href="tat-ca-chung-ta-deu-dang-tien-ve-phia-cai-chet-tat-yeu/">
+            <div>
+              <div class="story-item__top">
+                <span class="story-item__title" data-i18n data-vi="Tất cả chúng ta đều đang tiến về phía cái chết tất yếu" data-en="We Are All Moving Toward Inevitable Death">Tất cả chúng ta đều đang tiến về phía cái chết tất yếu</span>
+                <span class="split-row__tag tag-story" data-i18n data-vi="15 phần" data-en="15 parts">15 phần</span>
+              </div>
+              <span class="story-item__blurb" data-i18n data-vi="Mười lăm mảnh vỡ phận người trên một chuyến tàu đêm chưa từng rời bến. Giữa hành lang tĩnh mịch, những cuộc đời hữu hạn soi bóng vào nhau để chợt nhận ra: chính vì không có hành trình nào kéo dài mãi mãi, từng nhịp thở đang thức mới bỗng hóa thiêng liêng." data-en="Fifteen fragments of mortal lives aboard a night train that has never left its station. Along the silent corridor, finite souls mirror one another and discover that because no journey lasts forever, every waking breath becomes sacred.">Mười lăm mảnh vỡ phận người trên một chuyến tàu đêm chưa từng rời bến. Giữa hành lang tĩnh mịch, những cuộc đời hữu hạn soi bóng vào nhau để chợt nhận ra: chính vì không có hành trình nào kéo dài mãi mãi, từng nhịp thở đang thức mới bỗng hóa thiêng liêng.</span>
+            </div>
+            <span class="story-item__foot">
+              <span class="story-item__cta">
+                <span data-i18n data-vi="Đọc truyện" data-en="Read story">Đọc truyện</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </span>
+              <time class="work-date" datetime="2026-04-13" data-i18n data-vi="13.04.2026" data-en="Apr 13, 2026">13.04.2026</time>
+            </span>
+          </a>
+
+          <a class="story-item" href="ngon-hai-dang-cuoi-cung/">
+            <div>
+              <div class="story-item__top">
+                <span class="story-item__title" data-i18n data-vi="Ngọn hải đăng cuối cùng" data-en="The Last Lighthouse">Ngọn hải đăng cuối cùng</span>
+                <span class="split-row__tag tag-story" data-i18n data-vi="9 phần" data-en="9 parts">9 phần</span>
+              </div>
+              <span class="story-item__blurb" data-i18n data-vi="Bốn mươi hai bậc đá ong ở Mũi Đá Dựng, người con trở về cùng bản vẽ giải tỏa, và cơn bão số Chín đang gầm gào ngoài khơi. Giữa đêm giông tố, một ngọn đèn cũ thắp lại cuộc đối thoại lặng lẽ giữa ký ức cha ông và dòng chảy khắc nghiệt của thời gian." data-en="Forty-two laterite steps at Mui Da Dung, a returning son carrying demolition blueprints, and Typhoon Nine roaring offshore. Amid the storm-torn night, an old lamp kindles a quiet dialogue between ancestral memory and the relentless current of time.">Bốn mươi hai bậc đá ong ở Mũi Đá Dựng, người con trở về cùng bản vẽ giải tỏa, và cơn bão số Chín đang gầm gào ngoài khơi. Giữa đêm giông tố, một ngọn đèn cũ thắp lại cuộc đối thoại lặng lẽ giữa ký ức cha ông và dòng chảy khắc nghiệt của thời gian.</span>
+            </div>
+            <span class="story-item__foot">
+              <span class="story-item__cta">
+                <span data-i18n data-vi="Đọc truyện" data-en="Read story">Đọc truyện</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </span>
+              <time class="work-date" datetime="2025-01-19" data-i18n data-vi="19.01.2025" data-en="Jan 19, 2025">19.01.2025</time>
+            </span>
+          </a>
+        </div>
+  </section>
+
+  <footer class="foot-letter">
+    <p class="foot-letter__close">
+      <span data-i18n data-vi="Cảm ơn bạn, người lữ hành đã chia sẻ một khoảnh khắc hữu hạn của đời mình để đi đến tận những dòng chữ cuối cùng này." data-en="Thank you, traveler, for sharing a finite moment of your life to journey all the way to these final lines.">Cảm ơn bạn, người lữ hành đã chia sẻ một khoảnh khắc hữu hạn của đời mình để đi đến tận những dòng chữ cuối cùng này.</span>
+      <span class="foot-letter__sign">- ruii9326</span>
+    </p>
+
+    <div class="foot-letter__row">
+      <a href="https://youtube.com/@ruii9326" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+        <svg class="icon-yt" viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd" clip-rule="evenodd"><path d="M5 6.5H19A4 4 0 0 1 23 10.5V13.5A4 4 0 0 1 19 17.5H5A4 4 0 0 1 1 13.5V10.5A4 4 0 0 1 5 6.5ZM10 9.7L10 14.3L16 12Z"/></svg>
+      </a>
+      <span class="sep">·</span>
+      <a href="https://x.com/ruii9326" target="_blank" rel="noopener noreferrer" aria-label="X">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-7.6 8.7L23 22h-6.8l-5.3-6.9L4.8 22H1.7l8.1-9.3L1 2h7l4.8 6.3L18.9 2Zm-1.2 18h1.9L7.4 4H5.4l12.3 16Z"/></svg>
+      </a>
+      <span class="sep">·</span>
+      <a href="https://facebook.com/ruii9326" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.4h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0 0 22 12Z"/></svg>
+      </a>
+    </div>
+
+    <div class="foot-letter__copyright" data-i18n data-vi="© 2026 Nguyễn Duy Anh (bút danh: ruii9326). Bản quyền tác phẩm và âm nhạc thuộc về tác giả." data-en="© 2026 Nguyen Duy Anh (pen name: ruii9326). All literary works and music copyright belong to the author.">
+      © 2026 Nguyễn Duy Anh (bút danh: ruii9326). Bản quyền tác phẩm và âm nhạc thuộc về tác giả.
+    </div>
+  </footer>
+
+</main>
+
+<script>
+  window.RUII9326_PAGE = {
+    titleVi: 'Truyện ngắn - ruii9326',
+    titleEn: 'Short Stories - ruii9326',
+    descVi: 'Bốn truyện ngắn của ruii9326 về ký ức, gia đình, ly biệt và phận người hữu hạn.',
+    descEn: 'Four short stories by ruii9326 on memory, family, parting, and finite human lives.',
+    musicGroup: 'stories',
+    audioBase: '../'
+  };
+</script>
+<script src="../script/backnav.js?v=20261218-1"></script>
+<script src="../script/site.js?v=20261217-4"></script>
+</body>
+</html>

@@ -39,9 +39,9 @@
         <span data-i18n data-vi="Mục lục" data-en="Contents">Mục lục</span>
         <span class="reader-toc-badge" id="topbarChapterBadge">1/15</span>
       </button>
-      <a class="topbar-home" id="mastBack" href="../../#truyenngan" data-default="home" aria-label="Quay lại Trang chủ ruii9326" data-aria-vi="Quay lại Trang chủ ruii9326" data-aria-en="Back to ruii9326 home">
+      <a class="topbar-home" id="mastBack" href="../" data-default="home" aria-label="Quay lại Danh sách truyện ngắn" data-aria-vi="Quay lại Danh sách truyện ngắn" data-aria-en="Back to Short Stories">
         <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.5 4.5 7 10l5.5 5.5"/></svg>
-        <span class="topbar-home__label" data-back-label data-i18n data-vi="Trang chủ" data-en="Home">Trang chủ</span>
+        <span class="topbar-home__label" data-back-label data-i18n data-vi="Truyện ngắn" data-en="Short Stories">Truyện ngắn</span>
       </a>
     </div>
 
@@ -120,10 +120,6 @@
   <div class="toc-drawer__list-wrap">
     <p class="toc-drawer__section-label" id="drawerCountLabel">15 phần</p>
     <ol class="drawer-chapters" id="drawerChapterList"></ol>
-    <div class="lore-tags--compact">
-      <a class="lore-tag" href="../../#truyenngan" data-i18n data-vi="Tất cả truyện ngắn" data-en="All Short Stories">Tất cả truyện ngắn</a>
-      <a class="lore-tag" href="../ngon-hai-dang-cuoi-cung/" data-i18n data-vi="Đọc Ngọn hải đăng cuối cùng" data-en="Read The Last Lighthouse">Đọc Ngọn hải đăng cuối cùng</a>
-    </div>
   </div>
   <p class="toc-drawer__motto" data-i18n data-vi="Gom nhặt từng ánh lửa mong manh của kiếp người dọc theo chiều dài đêm tối." data-en="Gathering the fragile embers of human lives along the length of the dark.">Gom nhặt từng ánh lửa mong manh của kiếp người dọc theo chiều dài đêm tối.</p>
 </aside>
@@ -195,7 +191,7 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
         <span>Phần trước</span>
       </button>
-      <a class="reader-btn reader-btn--ghost" href="../../#truyenngan" data-i18n data-vi="Về danh sách truyện" data-en="All Short Stories">Về danh sách truyện</a>
+      <a class="reader-btn reader-btn--ghost" href="../" data-i18n data-vi="Về danh sách truyện" data-en="All Short Stories">Về danh sách truyện</a>
       <button class="reader-btn reader-btn--primary" type="button" data-action="next">
         <span>Phần sau</span>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
@@ -203,24 +199,6 @@
     </nav>
   </article>
 
-  <aside class="story-next" aria-label="Đọc tiếp" data-aria-vi="Đọc tiếp" data-aria-en="Read next">
-    <p class="story-next__label" data-i18n data-vi="Đọc tiếp truyện ngắn khác" data-en="Read another short story">Đọc tiếp truyện ngắn khác</p>
-    <a class="split-row__link" href="../ngon-hai-dang-cuoi-cung/">
-      <div class="split-row">
-        <div class="split-row__body">
-          <h3 class="split-row__title" data-i18n data-vi="Ngọn hải đăng cuối cùng" data-en="The Last Lighthouse">Ngọn hải đăng cuối cùng</h3>
-          <p class="split-row__blurb" data-i18n data-vi="Gần nửa thế kỷ ông Tư lần bước trên bốn mươi hai bậc đá ong thắp sáng Mũi Đá Dựng, cho đến đêm cơn bão số Chín gào thét ập vào bờ." data-en="For nearly half a century, Old Tu climbed forty-two laterite steps to keep Mui Da Dung lit, until the night Typhoon Nine roared ashore.">Gần nửa thế kỷ ông Tư lần bước trên bốn mươi hai bậc đá ong thắp sáng Mũi Đá Dựng, cho đến đêm cơn bão số Chín gào thét ập vào bờ.</p>
-          <span class="split-row__foot">
-            <span class="split-row__cta">
-              <span data-i18n data-vi="Đọc truyện này" data-en="Read this story">Đọc truyện này</span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-            </span>
-            <time class="work-date" datetime="2025-01-19" data-i18n data-vi="19.01.2025" data-en="Jan 19, 2025">19.01.2025</time>
-          </span>
-        </div>
-      </div>
-    </a>
-  </aside>
 </main>
 
 <footer class="reader-footer">
@@ -233,7 +211,7 @@
     storyId: 'tat-ca-chung-ta',
     mdUrl: './tat-ca-chung-ta-deu-dang-tien-ve-phia-cai-chet-tat-yeu.md?v=20261208-1',
     offlineUrl: './tat-ca-chung-ta-deu-dang-tien-ve-phia-cai-chet-tat-yeu-offline.js?v=20261208-1',
-    homeUrl: '../../#truyenngan',
+    homeUrl: '../',
     defaultTitle: 'Tất cả chúng ta đều đang tiến về phía cái chết tất yếu',
     defaultTitleEn: 'We Are All Moving Toward Inevitable Death',
     unitLabelVi: 'Phần',
@@ -254,7 +232,7 @@
     readerManaged: true
   };
 </script>
-<script src="../../script/backnav.js?v=20261214-1"></script>
+<script src="../../script/backnav.js?v=20261218-1"></script>
 <script src="../../script/site.js?v=20261217-4"></script>
 <script src="../../script/reader.js?v=20261208-3"></script>
 </body>
