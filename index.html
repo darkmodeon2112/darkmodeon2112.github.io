@@ -22,9 +22,10 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="style/fonts.css?v=20261206-4">
 <link rel="stylesheet" href="tokens.css?v=20261206-10">
-<link rel="stylesheet" href="style/site.css?v=20261217-2">
-<link rel="stylesheet" href="style/home.css?v=20261218-2">
+<link rel="stylesheet" href="style/site.css?v=20261218-3">
+<link rel="stylesheet" href="style/home.css?v=20261218-3">
 <link rel="stylesheet" href="style/ornament.css?v=20261208-1">
+<link rel="stylesheet" href="style/map.css?v=20261218-1">
 </head>
 <body class="page-home">
 
@@ -33,11 +34,11 @@
 <header class="mast">
   <div class="mast-dock" id="settingsMenu">
     <div class="mast-pill">
-      <button class="mast-contents" type="button" id="tocToggleBtn" aria-expanded="false" aria-controls="tocDrawer">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h6v4H4zM14 10h6v4h-6zM14 16h6v4h-6zM7 8v10h7M7 12h7"/></svg>
-          <span data-i18n data-vi="Bản đồ" data-en="Map">Bản đồ</span>
-        </button>
       <a class="mast-name" href="./"><span class="mast-monogram" aria-hidden="true">r.</span>ruii9326</a>
+      <button class="map-btn" type="button" id="mapToggleBtn" aria-expanded="false" aria-controls="mapDrawer" aria-haspopup="dialog">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.2"/><path class="map-needle" d="M16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88z"/></svg>
+        <span data-i18n data-vi="La bàn" data-en="Compass">La bàn</span>
+      </button>
       <div class="mast-tools" id="mastTools">
         <button class="menu-toggle" type="button" id="settingsMenuToggle" aria-label="Hiển thị" data-aria-vi="Hiển thị" data-aria-en="Display" aria-expanded="false" aria-controls="settingsPopover">
           <span class="type-mark" aria-hidden="true">Aa</span><span data-i18n data-vi="Hiển thị" data-en="Display">Hiển thị</span>
@@ -79,47 +80,6 @@
     </div>
   </div>
 </header>
-
-<div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
-<aside class="toc-drawer" id="tocDrawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" aria-hidden="true">
-  <div class="toc-drawer__head">
-    <div>
-      <p class="toc-drawer__eyebrow" data-i18n data-vi="ruii9326 · Bản đồ" data-en="ruii9326 · Map">ruii9326 · Bản đồ</p>
-      <h2 class="toc-drawer__title" id="drawerTitle" data-i18n data-vi="Bản đồ trang" data-en="Site map">Bản đồ trang</h2>
-    </div>
-    <button class="drawer-close-btn" type="button" id="tocCloseBtn" aria-label="Đóng bản đồ" data-aria-vi="Đóng bản đồ" data-aria-en="Close map">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
-    </button>
-  </div>
-  <div class="toc-drawer__list-wrap">
-    <p class="map-hint" data-i18n data-vi="Bấm vào một thư mục để tới trang chủ con. Các trang đọc (nét đứt) chỉ mở ra từ trang chủ con của chính nó." data-en="Tap a folder to visit its page. The reading pages (dashed) only open from the page they belong to.">Bấm vào một thư mục để tới trang chủ con. Các trang đọc (nét đứt) chỉ mở ra từ trang chủ con của chính nó.</p>
-    <ul class="map-tree">
-      <li>
-        <a class="map-node" href="./" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg><span data-i18n data-vi="Trang chủ" data-en="Home">Trang chủ</span></a>
-        <ul>
-          <li><a class="map-node" href="theworldofninecontinents/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg><span data-i18n data-vi="The World of Nine Continents" data-en="The World of Nine Continents">The World of Nine Continents</span></a></li>
-          <li>
-            <a class="map-node" href="hanh-trinh-cua-lyra/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg><span data-i18n data-vi="Hành Trình Của Lyra" data-en="The Journey of Lyra">Hành Trình Của Lyra</span></a>
-            <ul>
-              <li><span class="map-node map-node--locked" aria-disabled="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg><span data-i18n data-vi="Đọc tiền truyện · 18 chương" data-en="Read the prequel · 18 chapters">Đọc tiền truyện · 18 chương</span></span></li>
-            </ul>
-          </li>
-          <li>
-            <a class="map-node" href="truyen-ngan/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg><span data-i18n data-vi="Truyện ngắn" data-en="Short Stories">Truyện ngắn</span></a>
-            <ul>
-            <li><span class="map-node map-node--locked" aria-disabled="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg><span data-i18n data-vi="Kỷ Nguyên Silicon" data-en="The Silicon Age">Kỷ Nguyên Silicon</span></span></li>
-            <li><span class="map-node map-node--locked" aria-disabled="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg><span data-i18n data-vi="Những hòn đảo bằng mực in" data-en="Islands Made of Ink">Những hòn đảo bằng mực in</span></span></li>
-            <li><span class="map-node map-node--locked" aria-disabled="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg><span data-i18n data-vi="Tất cả chúng ta đều đang tiến về phía cái chết tất yếu" data-en="We Are All Moving Toward Inevitable Death">Tất cả chúng ta đều đang tiến về phía cái chết tất yếu</span></span></li>
-            <li><span class="map-node map-node--locked" aria-disabled="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg><span data-i18n data-vi="Ngọn hải đăng cuối cùng" data-en="The Last Lighthouse">Ngọn hải đăng cuối cùng</span></span></li>
-            </ul>
-          </li>
-          <li><a class="map-node" href="tac-gia/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg><span data-i18n data-vi="Tác giả" data-en="The author">Tác giả</span></a></li>
-        </ul>
-      </li>
-    </ul>
-  </div>
-  <p class="toc-drawer__motto" data-i18n data-vi="Mỗi thư mục là một cánh cửa; còn những trang đọc chỉ mở ra từ cánh cửa của chính nó." data-en="Every folder is a door; the reading pages open only from the door they belong to.">Mỗi thư mục là một cánh cửa; còn những trang đọc chỉ mở ra từ cánh cửa của chính nó.</p>
-</aside>
 
 <main id="main" tabindex="-1">
 
@@ -302,6 +262,7 @@
     audioBase: ''
   };
 </script>
+<script src="script/map.js?v=20261218-1"></script>
 <script src="script/site.js?v=20261217-4"></script>
 </body>
 </html>

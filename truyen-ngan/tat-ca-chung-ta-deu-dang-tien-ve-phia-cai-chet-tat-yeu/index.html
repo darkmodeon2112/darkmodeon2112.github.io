@@ -22,8 +22,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="../../style/fonts.css?v=20261206-4">
 <link rel="stylesheet" href="../../tokens.css?v=20261206-10">
-<link rel="stylesheet" href="../../style/reader.css?v=20261211-1">
+<link rel="stylesheet" href="../../style/reader.css?v=20261218-1">
 <link rel="stylesheet" href="../../style/ornament.css?v=20261208-1">
+<link rel="stylesheet" href="../../style/map.css?v=20261218-1">
 </head>
 <body>
 
@@ -33,19 +34,15 @@
 
 <header class="reader-topbar" id="readerTopbar">
   <div class="reader-topbar__inner">
-    <div class="topbar-lead">
-      <button class="reader-btn reader-btn--ghost" type="button" id="tocToggleBtn" aria-expanded="false" aria-controls="tocDrawer">
+    <button class="reader-btn reader-btn--ghost" type="button" id="tocToggleBtn" aria-label="Mục lục" data-aria-vi="Mục lục" data-aria-en="Contents" aria-expanded="false" aria-controls="tocDrawer">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
         <span data-i18n data-vi="Mục lục" data-en="Contents">Mục lục</span>
         <span class="reader-toc-badge" id="topbarChapterBadge">1/15</span>
       </button>
-      <a class="topbar-home" id="mastBack" href="../" data-default="home" aria-label="Quay lại Danh sách truyện ngắn" data-aria-vi="Quay lại Danh sách truyện ngắn" data-aria-en="Back to Short Stories">
-        <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.5 4.5 7 10l5.5 5.5"/></svg>
-        <span class="topbar-home__label" data-back-label data-i18n data-vi="Truyện ngắn" data-en="Short Stories">Truyện ngắn</span>
-      </a>
-    </div>
-
-    <p class="topbar-title" data-i18n data-vi="Tất cả chúng ta đều đang tiến về phía cái chết tất yếu" data-en="We Are All Moving Toward Inevitable Death">Tất cả chúng ta đều đang tiến về phía cái chết tất yếu</p>
+    <button class="map-btn" type="button" id="mapToggleBtn" aria-expanded="false" aria-controls="mapDrawer" aria-haspopup="dialog">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.2"/><path class="map-needle" d="M16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88z"/></svg>
+      <span data-i18n data-vi="La bàn" data-en="Compass">La bàn</span>
+    </button>
 
     <div class="reader-topbar__actions" id="mastTools">
       <div class="display-menu-wrap" id="displayMenuWrap">
@@ -232,7 +229,7 @@
     readerManaged: true
   };
 </script>
-<script src="../../script/backnav.js?v=20261218-1"></script>
+<script src="../../script/map.js?v=20261218-1"></script>
 <script src="../../script/site.js?v=20261217-4"></script>
 <script src="../../script/reader.js?v=20261208-3"></script>
 </body>

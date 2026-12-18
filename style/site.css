@@ -67,7 +67,18 @@ p { overflow-wrap: break-word; }
   min-height: 3.55rem;
   margin-inline: auto;
 }
-.mast-pill { flex: 1; min-width: 0; display: flex; align-items: center; justify-content: space-between; gap: .5rem; }
+/* Thanh trên chia ba: tên trang bên trái, La bàn khoá cứng ở chính giữa, công cụ bên phải. */
+.mast-pill {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(max-content, 1fr);
+  align-items: center;
+  gap: .4rem;
+}
+.mast-pill > :first-child { grid-column: 1; justify-self: start; min-width: 0; max-width: 100%; }
+.mast-pill > .map-btn { grid-column: 2; justify-self: center; }
+.mast-pill > .mast-tools { grid-column: 3; justify-self: end; margin-inline-start: 0; }
 .mast-name {
   display: inline-flex;
   align-items: center;
@@ -108,39 +119,6 @@ p { overflow-wrap: break-word; }
 }
 .mast-line a:hover { color: var(--color-accent); text-decoration: underline; }
 
-/* Cụm bên trái: Mục lục luôn đứng đầu, nút quay lại nằm ngay sau. */
-.mast-lead { display: flex; align-items: center; gap: .15rem; flex: 0 1 auto; min-width: 0; }
-.mast-back {
-  position: relative;
-  display: inline-flex;
-  align-items: center;
-  gap: .3rem;
-  flex: 0 1 auto;
-  min-width: 0;
-  max-width: 11rem;
-  min-height: 2.2rem;
-  margin-inline-start: .3rem;
-  padding-inline: .8rem .65rem;
-  border: 1px solid transparent;
-  border-radius: var(--radius-pill);
-  color: var(--color-ink-soft);
-  font: 600 .77rem/1.2 var(--font-body);
-  text-decoration: none;
-  transition: color var(--dur-short) ease, background-color var(--dur-short) ease, border-color var(--dur-short) ease;
-}
-.mast-back::before {
-  content: "";
-  position: absolute;
-  inset-block: .55rem;
-  inset-inline-start: 0;
-  width: 1px;
-  background: var(--color-rule);
-}
-.mast-back svg { width: .95rem; height: .95rem; flex: none; color: var(--color-accent); transition: transform var(--dur-short) ease; }
-.mast-back__label { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.mast-back:hover { color: var(--color-accent); background: var(--paper-tint); border-color: var(--amber-soft-border); }
-.mast-back:hover svg { transform: translateX(-2px); }
-@media (prefers-reduced-motion: reduce) { .mast-back svg { transition: none; } .mast-back:hover svg { transform: none; } }
 .mast-contents, .menu-toggle, .music-fab {
   flex: none;
   border: 1px solid transparent;
@@ -159,60 +137,6 @@ p { overflow-wrap: break-word; }
 }
 .type-mark { color: var(--color-accent); font: 700 1.05rem/1 var(--font-display); }
 .mast-contents svg { width: .95rem; height: .95rem; }
-
-/* Keep the name centered between the contents button and reading controls. */
-.page-home .mast-pill {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
-}
-.page-home .mast-contents { justify-self: start; }
-.page-home .mast-tools { justify-self: end; }
-
-/* Khi không có tiêu đề ở giữa (màn hẹp), nút quay lại nằm ra giữa thanh trên. */
-.mast-pill--sub {
-  display: grid;
-  grid-template-columns: minmax(max-content, 1fr) minmax(0, auto) minmax(max-content, 1fr);
-  gap: .4rem;
-}
-.mast-pill--sub .mast-lead { display: contents; }
-.mast-pill--sub .mast-contents { justify-self: start; }
-.mast-pill--sub .mast-back {
-  justify-self: center;
-  max-width: min(11rem, 100%);
-  overflow: hidden;
-  margin-inline-start: 0;
-  padding-inline: .6rem;
-}
-.mast-pill--sub .mast-back::before { display: none; }
-.mast-pill--sub .mast-tools {
-  justify-self: end;
-  margin-inline-start: 0;
-}
-
-@media (min-width: 58rem) {
-  .mast-pill--sub:has(.mast-name) {
-    display: flex;
-    gap: .5rem;
-  }
-  .mast-pill--sub:has(.mast-name) .mast-lead { display: flex; }
-  .mast-pill--sub:has(.mast-name) .mast-back {
-    margin-inline-start: .3rem;
-    padding-inline: .8rem .65rem;
-  }
-  .mast-pill--sub:has(.mast-name) .mast-back::before { display: block; }
-  .mast-pill--sub:has(.mast-name) .mast-tools { margin-inline-start: auto; }
-  .mast-pill--sub .mast-name {
-    position: absolute;
-    left: 50%;
-    top: 50%;
-    transform: translate(-50%, -50%);
-    max-width: calc(100% - 37rem);
-    overflow: hidden;
-    text-overflow: ellipsis;
-    text-align: center;
-    z-index: 2;
-  }
-}
 
 .settings-popover, .music-popover {
   position: absolute;
@@ -346,7 +270,7 @@ p { overflow-wrap: break-word; }
 .foot-letter__row svg { width: .87rem; height: .87rem; }
 .foot-letter__copyright { margin-block-start: .75rem; font: 400 .71rem/1.5 var(--font-body); }
 
-@media (max-width: 57.99rem) {
+@media (max-width: 39.99rem) {
   .mast-pill--sub .mast-name { display: none; }
 }
 
@@ -362,8 +286,6 @@ p { overflow-wrap: break-word; }
 @media (max-width: 30rem) {
   .menu-toggle { min-width: 2.2rem; padding-inline: .25rem; }
   .menu-toggle span:last-child { display: none; }
-  .mast-back { max-width: min(8.6rem, 100%); }
-  .mast-pill--sub .mast-back { padding-inline: .45rem; }
 }
 
 /* ================= SHARED SLIDE-OUT TOC DRAWER ================= */
