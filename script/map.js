@@ -41,19 +41,21 @@
         path: 'theworldofninecontinents/',
         vi: 'The World of Nine Continents', en: 'The World of Nine Continents',
         noteVi: 'Chín đại lục, ma pháp và những tộc người sống ở đó.',
-        noteEn: 'Nine continents, magic, and the peoples who live there.'
-      },
-      {
-        path: 'hanh-trinh-cua-lyra/',
-        vi: 'Hành Trình Của Lyra', en: 'The Journey of Lyra',
-        noteVi: 'Tiền truyện 18 chương về cô gái mồ côi và chú cún Pippi.',
-        noteEn: 'An 18-chapter prequel about an orphan girl and her pup, Pippi.',
+        noteEn: 'Nine continents, magic, and the peoples who live there.',
         children: [
           {
-            path: 'theworldofninecontinents/stories/lyra/',
-            vi: 'Đọc tiền truyện', en: 'Read the prequel',
-            noteVi: 'Từ chương 1 đến chương 18.',
-            noteEn: 'Chapters 1 to 18.'
+            path: 'hanh-trinh-cua-lyra/',
+            vi: 'Hành Trình Của Lyra', en: 'The Journey of Lyra',
+            noteVi: 'Khúc dạo đầu 18 chương về cô gái mồ côi và chú cún Pippi.',
+            noteEn: 'An 18-chapter prequel about an orphan girl and her pup, Pippi.',
+            children: [
+              {
+                path: 'theworldofninecontinents/stories/lyra/',
+                vi: 'Theo chân Lyra', en: 'Follow Lyra',
+                noteVi: 'Đọc từ chương 1 đến chương 18.',
+                noteEn: 'Read chapters 1 to 18.'
+              }
+            ]
           }
         ]
       },

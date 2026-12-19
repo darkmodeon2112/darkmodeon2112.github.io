@@ -375,6 +375,8 @@ body::before {
 /* ================= KHUNG THẺ SÁCH CỔ ================= */
 .page-home .split-row,
 .stories-panel,
+.story-item,
+.prequel-feature,
 .panel-grid .now-card,
 .card-grid .now-card {
   border-radius: .65rem;
@@ -384,11 +386,14 @@ body::before {
     var(--orn-card-shadow);
   contain: layout style;
 }
-.page-home .split-row {
+.page-home .split-row,
+.story-item,
+.prequel-feature {
   position: relative;
   transition: border-color var(--dur-short) ease;
 }
-.page-home .split-row::after {
+.page-home .split-row::after,
+.story-item::after {
   content: "";
   position: absolute;
   inset: 0;
@@ -404,6 +409,8 @@ body::before {
 }
 .page-home .split-row,
 .stories-panel,
+.story-item,
+.prequel-feature,
 .panel-grid .now-card {
   background-image: var(--orn-c-tl), var(--orn-c-tr), var(--orn-c-bl), var(--orn-c-br);
   background-repeat: no-repeat;
@@ -414,13 +421,13 @@ body::before {
     left 7px bottom 7px,
     right 7px bottom 7px;
 }
-.split-row__link:hover .split-row::after {
+.split-row__link:hover .split-row::after,
+.story-item:hover::after {
   opacity: 1;
 }
 
 .pillar,
 .log-item,
-.story-item,
 .stat-tile,
 .timeline li,
 .contact-row {
