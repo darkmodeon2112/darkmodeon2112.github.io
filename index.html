@@ -23,7 +23,7 @@
 <link rel="stylesheet" href="style/fonts.css?v=20261206-4">
 <link rel="stylesheet" href="tokens.css?v=20261206-10">
 <link rel="stylesheet" href="style/site.css?v=20261218-4">
-<link rel="stylesheet" href="style/home.css?v=20261218-5">
+<link rel="stylesheet" href="style/home.css?v=20261219-1">
 <link rel="stylesheet" href="style/ornament.css?v=20261218-2">
 <link rel="stylesheet" href="style/map.css?v=20261218-1">
 </head>
@@ -94,18 +94,12 @@
       <h1 id="pageTitle"><span class="hero__greeting" data-i18n data-vi="Chào người lữ hành, mình là" data-en="Greetings, traveler, I’m">Chào người lữ hành, mình là</span> ruii9326<span class="hero__period">.</span></h1>
       <p class="hero__role" data-i18n data-vi="Người chép biên niên sử The World of Nine Continents và những khúc trầm kiếp người" data-en="Chronicler of The World of Nine Continents and quiet elegies of mortal lives">Người chép biên niên sử The World of Nine Continents và những khúc trầm kiếp người</p>
       <div class="book-ornament" aria-hidden="true"><span></span></div>
-      <div class="panel-grid contact-hero">
+      <section class="panel-grid contact-hero" id="lienhe" aria-labelledby="contactTitle">
         <p class="eyebrow contact-eyebrow" data-i18n data-vi="Liên hệ" data-en="Contact">Liên hệ</p>
-        <section class="now-card now-card--contact contact-fold contact-fold--open" id="lienhe" aria-labelledby="contactTitle">
-          <div class="contact-fold__summary contact-fold__summary--static">
-            <span class="contact-fold__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
-            </span>
-            <h2 class="contact-fold__title" id="contactTitle" data-i18n data-vi="Mình ở đây" data-en="I’m here">Mình ở đây</h2>
-          </div>
-          <div class="contact-fold__body">
-              <p class="now-card__blurb" data-i18n data-vi="Giữa muôn vàn thanh âm hối hả ngoài kia, nếu một trang viết nơi đây vô tình chạm tới miền ký ức của bạn, hay chỉ đơn giản là một lời chào của người lữ hành ngang qua, mình luôn lặng lẽ lắng nghe nơi hòm thư dưới đây." data-en="Amid the countless hurried voices outside, if a page here happens to touch a corner of your memory, or if you simply wish to leave a passing traveler's greeting, I am always quietly listening at the mailbox below.">Giữa muôn vàn thanh âm hối hả ngoài kia, nếu một trang viết nơi đây vô tình chạm tới miền ký ức của bạn, hay chỉ đơn giản là một lời chào của người lữ hành ngang qua, mình luôn lặng lẽ lắng nghe nơi hòm thư dưới đây.</p>
-              <div class="contact-row">
+        <div class="contact-intro">
+          <h2 class="contact-intro__title" id="contactTitle" data-i18n data-vi="Mình ở đây" data-en="I’m here">Mình ở đây</h2>
+          <p class="now-card__blurb" data-i18n data-vi="Giữa muôn vàn thanh âm hối hả ngoài kia, nếu một trang viết nơi đây vô tình chạm tới miền ký ức của bạn, hay chỉ đơn giản là một lời chào của người lữ hành ngang qua, mình luôn lặng lẽ lắng nghe nơi hòm thư dưới đây." data-en="Amid the countless hurried voices outside, if a page here happens to touch a corner of your memory, or if you simply wish to leave a passing traveler's greeting, I am always quietly listening at the mailbox below.">Giữa muôn vàn thanh âm hối hả ngoài kia, nếu một trang viết nơi đây vô tình chạm tới miền ký ức của bạn, hay chỉ đơn giản là một lời chào của người lữ hành ngang qua, mình luôn lặng lẽ lắng nghe nơi hòm thư dưới đây.</p>
+          <div class="contact-row">
                 <span class="contact-icon" aria-hidden="true">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
                 </span>
@@ -114,8 +108,9 @@
                   <a class="contact-email" href="mailto:methesky.mending@gmail.com">methesky.mending@gmail.com</a>
                 </span>
               </div>
-
-              <div class="contact-find" role="group" aria-labelledby="hauntsTitle">
+        </div>
+        <div class="now-card now-card--contact">
+          <div class="contact-find" role="group" aria-labelledby="hauntsTitle">
                 <h3 class="contact-find__title" id="hauntsTitle" data-i18n data-vi="Những nơi bạn có thể gặp mình" data-en="Where you can find me">Những nơi bạn có thể gặp mình</h3>
                 <p class="contact-find__blurb" data-i18n data-vi="Bên ngoài trang biên niên nhỏ này, dấu chân của mình vẫn còn lưu lại ở vài bến dừng dưới đây." data-en="Beyond this quiet chronicle, my footprints can still be found at a few waystations below.">Bên ngoài trang biên niên nhỏ này, dấu chân của mình vẫn còn lưu lại ở vài bến dừng dưới đây.</p>
                 <ul class="contact-find__list">
@@ -148,9 +143,10 @@
                   </li>
                 </ul>
               </div>
-      
-          </div>
-        </section>
+        </div>
+      </section>
+    </div>
+  </section>
       </div>
     </div>
   </section>

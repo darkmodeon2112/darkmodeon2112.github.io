@@ -269,57 +269,21 @@
 .haunt__handle, .haunt__go { color: var(--color-ink-soft); font-size: .71rem; }
 .haunt__text { display: flex; align-items: baseline; gap: .3rem; }
 
-/* ===== HỘP LIÊN HỆ ĐÓNG/MỞ Ở ĐẦU TRANG ===== */
+/* ===== LIÊN HỆ Ở ĐẦU TRANG ===== */
 .contact-hero {
   gap: .7rem;
   margin-block: 1.15rem 1.35rem;
   text-align: left;
 }
 .hero__body .contact-eyebrow { margin: 0; }
-.panel-grid .contact-fold { padding: 0; }
-.contact-fold__summary {
-  display: flex;
-  align-items: center;
-  gap: .7rem;
-  min-height: 3.6rem;
-  padding: .75rem clamp(1.3rem, 3vw, 1.8rem);
-  cursor: pointer;
-  list-style: none;
-  border-radius: inherit;
-  -webkit-tap-highlight-color: transparent;
-}
-.contact-fold__summary::-webkit-details-marker { display: none; }
-.contact-fold__summary:focus-visible {
-  outline: 2px solid var(--color-accent);
-  outline-offset: -4px;
-}
-.contact-fold__icon { display: inline-flex; color: var(--color-accent); flex: none; }
-.contact-fold__icon svg { width: 1.05rem; height: 1.05rem; }
-.contact-fold__title {
-  flex: none;
+.contact-intro { padding-inline: .15rem; }
+.contact-intro__title {
   margin: 0;
-  font-size: clamp(1.35rem, 3vw, 1.7rem);
-  line-height: 1.2;
+  font-size: clamp(1.85rem, 4.2vw, 2.55rem);
+  line-height: 1.15;
 }
-.contact-fold__chevron { display: inline-flex; color: var(--color-ink-soft); flex: none; transition: transform var(--dur-short) ease; }
-.contact-fold__chevron svg { width: 1.2rem; height: 1.2rem; }
-.contact-fold[open] .contact-fold__chevron { transform: rotate(180deg); }
-.contact-fold__body { padding: 0 clamp(1.3rem, 3vw, 1.8rem) clamp(1.3rem, 3vw, 1.8rem); }
-.contact-fold__body > .now-card__blurb { margin-block-start: 0; }
-
-@supports selector(details::details-content) {
-  .contact-fold { interpolate-size: allow-keywords; }
-  .contact-fold::details-content {
-    block-size: 0;
-    overflow: hidden;
-    transition: block-size var(--dur-short) ease, content-visibility var(--dur-short) allow-discrete;
-  }
-  .contact-fold[open]::details-content { block-size: auto; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .contact-fold__chevron { transition: none; }
-  .contact-fold::details-content { transition: none; }
-}
+.contact-intro .now-card__blurb { margin-block: .7rem .15rem; }
+.contact-intro .contact-row { margin-block: 1rem 0; }
 
 @media (max-width: 36rem) {
   .hero h1 { font-size: clamp(4.1rem, 17vw, 5.6rem); }
@@ -328,9 +292,6 @@
 }
 
 /* ===== TRANG CHỦ CHÍNH VÀ CÁC TRANG CHỦ CON ===== */
-
-/* Hộp liên hệ luôn mở: không còn nút đóng/mở. */
-.contact-fold__summary--static { cursor: default; min-height: 0; padding-bottom: .2rem; }
 
 .hub .section-head { margin-block-end: clamp(1.1rem, 3vw, 1.6rem); }
 
