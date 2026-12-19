@@ -1,15 +1,15 @@
-/* La bàn: nút bản đồ khoá cứng ở giữa thanh trên, và ngăn bản đồ cõi viết. */
+/* Nút Bản đồ (biểu tượng la bàn) khoá cứng ở giữa thanh trên, và ngăn bản đồ cõi viết. */
 
-/* ================= NÚT LA BÀN ================= */
+/* ================= NÚT BẢN ĐỒ ================= */
 .map-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: .4rem;
+  gap: .38rem;
   flex: none;
-  width: 6.2rem;
+  width: 5.6rem;
   min-height: 2.2rem;
-  padding: 0 .5rem;
+  padding: 0 .4rem;
   border: 1px solid var(--amber-soft-border);
   border-radius: 999px;
   background: var(--amber-soft-bg);
@@ -20,6 +20,14 @@
   transition: color .16s ease, background-color .16s ease, border-color .16s ease;
 }
 .map-btn svg { width: 1rem; height: 1rem; flex: none; color: var(--color-accent); }
+/* Chữ in hoa nhỏ, giãn nhẹ: cùng nhịp với nhãn "NGƯỜI CHÉP SỬ · GIẢ TƯỞNG" (.eyebrow).
+   margin âm bù khoảng giãn sau chữ cuối để chữ không lệch khỏi tâm nút. */
+.map-btn__label {
+  font: 600 .66rem/1.2 var(--font-body);
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  margin-inline-end: -.1em;
+}
 .map-needle {
   transform-box: view-box;
   transform-origin: 12px 12px;
@@ -35,7 +43,7 @@
 .map-btn[aria-expanded="true"] .map-needle { transform: rotate(90deg); }
 @media (max-width: 22rem) {
   .map-btn { width: 2.4rem; padding: 0; }
-  .map-btn span { display: none; }
+  .map-btn__label { display: none; }
 }
 @media (prefers-reduced-motion: reduce) {
   .map-needle { transition: none; }

@@ -1,4 +1,4 @@
-/* La bàn: bản đồ cõi viết dùng chung cho mọi trang.
+/* Bản đồ cõi viết (nút có biểu tượng la bàn) dùng chung cho mọi trang.
  *
  * Muốn thêm một trang vào bản đồ: thêm một dòng vào MAP bên dưới, không cần sửa HTML.
  *   path      đường dẫn tính từ gốc site ('' là trang chủ, thư mục kết thúc bằng '/')
@@ -219,6 +219,7 @@
     });
     closeBtn.setAttribute('aria-label', COPY.close[lang]);
     btn.title = COPY.title[lang];
+    btn.setAttribute('aria-label', COPY.title[lang]); /* khi nút chỉ còn biểu tượng (màn hình rất hẹp) */
   }
   paint();
   if (window.MutationObserver) {

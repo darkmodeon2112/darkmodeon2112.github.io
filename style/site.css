@@ -67,12 +67,13 @@ p { overflow-wrap: break-word; }
   min-height: 3.55rem;
   margin-inline: auto;
 }
-/* Thanh trên chia ba: tên trang bên trái, La bàn khoá cứng ở chính giữa, công cụ bên phải. */
+/* Thanh trên chia ba: tên trang bên trái, nút Bản đồ khoá cứng ở chính giữa, công cụ bên phải.
+   Hai cột bên luôn bằng nhau (minmax(0, 1fr)) nên nút nằm đúng tâm ở mọi bề rộng. */
 .mast-pill {
   flex: 1;
   min-width: 0;
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto minmax(max-content, 1fr);
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
   align-items: center;
   gap: .4rem;
 }
@@ -98,8 +99,7 @@ p { overflow-wrap: break-word; }
 }
 .mast-monogram { color: var(--color-accent); font-style: italic; font-weight: 700; }
 .mast-tools { display: flex; align-items: center; gap: .35rem; margin-inline-start: auto; flex: none; }
-.mast-line { margin: 0; flex: none; }
-.mast-line a, .mast-contents, .menu-toggle, .music-fab {
+.mast-contents, .menu-toggle, .music-fab {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -112,13 +112,6 @@ p { overflow-wrap: break-word; }
   border-radius: var(--radius-pill);
   transition: color var(--dur-short) ease, background-color var(--dur-short) ease, border-color var(--dur-short) ease;
 }
-.mast-line a {
-  min-width: 5.3rem;
-  padding-inline: .35rem;
-  justify-content: flex-start;
-}
-.mast-line a:hover { color: var(--color-accent); text-decoration: underline; }
-
 .mast-contents, .menu-toggle, .music-fab {
   flex: none;
   border: 1px solid transparent;
@@ -208,7 +201,7 @@ p { overflow-wrap: break-word; }
 [data-theme-choice="sepia"] .paper-swatch { background: #f1e2c5; }
 [data-theme-choice="dark"] .paper-swatch { background: #191611; }
 
-.eyebrow, .story-eyebrow, .story-part__kicker, .card-kicker {
+.eyebrow, .card-kicker {
   margin: 0 0 .65rem;
   color: var(--color-accent);
   font: 700 .7rem/1.5 var(--font-body);
@@ -294,7 +287,6 @@ p { overflow-wrap: break-word; }
 
 @media (max-width: 47.99rem) {
   .mast-name { font-size: 1.3rem; }
-  .mast-line a { min-width: auto; }
   :root { --toc-btn-w: 4.65rem; }
   .mast-contents { padding-inline: .3rem; }
   .menu-toggle { min-width: 4.85rem; padding-inline: .4rem; }
@@ -387,10 +379,6 @@ p { overflow-wrap: break-word; }
   flex-wrap: wrap;
   gap: .38rem;
 }
-.page-home .toc-drawer__lore .lore-tags--compact {
-  display: grid;
-  gap: .36rem;
-}
 .toc-drawer__list-wrap .lore-tags--compact {
   margin-top: .85rem;
   padding-inline: .25rem;
@@ -407,10 +395,6 @@ p { overflow-wrap: break-word; }
   font: 600 .72rem/1.35 var(--font-body);
   text-decoration: none;
   transition: background-color var(--dur-short) ease, border-color var(--dur-short) ease;
-}
-.page-home .toc-drawer__lore .lore-tag {
-  justify-content: flex-start;
-  padding: .36rem .72rem;
 }
 .lore-tag:hover {
   background: var(--amber-soft-bg);
