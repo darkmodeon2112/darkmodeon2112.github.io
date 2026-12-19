@@ -258,6 +258,7 @@
 .sub-hero__meta { margin: .7rem 0 0; color: var(--color-ink-soft); font-size: .88rem; }
 .sub-hero__lead { max-width: 52ch; margin: 1rem auto 0; color: var(--color-ink-soft); text-align: start; text-wrap: pretty; }
 .sub-hero .about__identity { margin-block-start: .6rem; }
+.sub-hero .about__place { margin-block-start: .2rem; }
 .sub-hero .book-ornament { margin-block: 1.4rem 0; }
 .sub-hero__actions { margin-block-start: 1.25rem; display: flex; justify-content: center; }
 
