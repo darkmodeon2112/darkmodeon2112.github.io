@@ -21,8 +21,8 @@
   var COPY = {
     title: { vi: 'Bản đồ cõi viết', en: 'Map of the Writing Realm' },
     intro: {
-      vi: 'Chạm vào một nơi để đi tới đó. Điểm có vòng sáng là chỗ bạn đang đứng.',
-      en: 'Tap a place to go there. The glowing mark is where you’re standing.'
+      vi: 'Nơi đây lưu giữ vài mảnh ký ức cũ và những cõi mộng đi qua con chữ. Chạm vào từng điểm dừng để khám phá hành trình.',
+      en: 'Here I keep a few old memories and the dreamlands that passed through words. Tap each stop to explore the journey.'
     },
     here: { vi: 'Bạn đang ở đây', en: 'You are here' },
     motto: {
