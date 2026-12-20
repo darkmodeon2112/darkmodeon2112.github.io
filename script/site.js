@@ -107,7 +107,8 @@
   var MODE_INFO = {
     off: {
       vi: 'Lần lượt', en: 'In order',
-      icon: '<path d="M3 10h11v2H3zm0-4h11v2H3zm0 8h7v2H3zm13-1v8l6-4z"/>'
+      icon: '<path d="M7 7h10v3l4-4-4-4v3H5v6h2V7zm10 10H7v-3l-4 4 4 4v-3h12v-6h-2v4z"/>',
+      slashed: true
     },
     all: {
       vi: 'Vòng lặp', en: 'Loop',
@@ -123,9 +124,27 @@
     }
   };
 
-  function modeSvg(mode) {
-    return '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">' + MODE_INFO[mode].icon + '</svg>';
+  // uid: mã riêng cho lớp che của biểu tượng gạch chéo (mỗi nơi hiển thị một mã khác nhau).
+  function modeSvg(mode, uid) {
+    var m = MODE_INFO[mode];
+    if (m.slashed) {
+      // Vòng lặp bị gạch một đường chéo, chừa khe hở quanh nét gạch cho dễ nhìn.
+      return '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">' +
+        '<defs><mask id="' + uid + '" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">' +
+          '<rect width="24" height="24" fill="#fff"/>' +
+          '<path d="M2.5 1.5 21.5 22.5" fill="none" stroke="#000" stroke-width="4.2"/>' +
+        '</mask></defs>' +
+        '<g mask="url(#' + uid + ')">' + m.icon + '</g>' +
+        '<path d="M4 3.2 20 20.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>' +
+      '</svg>';
+    }
+    return '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">' + m.icon + '</svg>';
   }
+
+  var ICON_PREV = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 6h2v12H6zm3.5 6 8.5 6V6z"/></svg>';
+  var ICON_NEXT = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 18l8.5-6L6 6v12zM16 6v12h2V6h-2z"/></svg>';
+  var ICON_VOL = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H2v6h4l5 4V5Z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg>';
+  var ICON_MUTE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H2v6h4l5 4V5Z"/><path d="m22 9-6 6"/><path d="m16 9 6 6"/></svg>';
 
   // Gắn trình phát nhạc vào thanh công cụ trước khi áp dụng ngôn ngữ.
   (function mountMusicDock() {
@@ -147,14 +166,15 @@
           '</span>' +
         '</div>' +
         '<div class="music-controls">' +
+          '<button class="music-ctrl-btn music-ctrl-btn--round music-mode-btn" type="button" id="musicModeBtn" data-mode-now="off">' +
+            '<span class="music-mode-btn__icon" aria-hidden="true">' + modeSvg('off', 'mmPop') + '</span>' +
+          '</button>' +
+          '<button class="music-ctrl-btn music-ctrl-btn--round" type="button" id="musicPrevBtn" aria-label="Bài trước" data-aria-vi="Bài trước" data-aria-en="Previous track">' + ICON_PREV + '</button>' +
           '<button class="music-ctrl-btn" type="button" id="musicPlayBtn" aria-pressed="false">' +
             '<span class="music-ctrl-btn__icon" id="musicPlayIcon" aria-hidden="true"></span>' +
             '<span id="musicPlayText">Phát</span>' +
           '</button>' +
-          '<button class="music-ctrl-btn music-mode-btn" type="button" id="musicModeBtn" data-mode-now="off">' +
-            '<span class="music-mode-btn__icon" aria-hidden="true">' + modeSvg('off') + '</span>' +
-            '<span class="music-mode-btn__label" data-i18n data-vi="' + MODE_INFO.off.vi + '" data-en="' + MODE_INFO.off.en + '">' + MODE_INFO.off.vi + '</span>' +
-          '</button>' +
+          '<button class="music-ctrl-btn music-ctrl-btn--round" type="button" id="musicNextBtn" aria-label="Bài sau" data-aria-vi="Bài sau" data-aria-en="Next track">' + ICON_NEXT + '</button>' +
         '</div>' +
         '<div class="music-progress">' +
           '<div class="music-progress__bar" id="musicProgressTrack" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Tiến độ phát" data-aria-vi="Tiến độ phát" data-aria-en="Playback progress">' +
@@ -172,7 +192,8 @@
               '<li>' +
                 '<button class="music-track" type="button" role="option" aria-selected="false" data-track-idx="' + idx + '">' +
                   '<span class="music-track__idx" aria-hidden="true">' +
-                    num +
+                    '<span class="music-track__num">' + num + '</span>' +
+                    '<span class="music-track__bars"><i></i><i></i><i></i></span>' +
                   '</span>' +
                   '<span class="music-track__info">' +
                     '<span class="music-track__title">' + t.title + '</span>' +
@@ -188,16 +209,15 @@
           }).join('') +
         '</ul>' +
         '<div class="music-foot">' +
-          '<label class="music-vol" for="musicVolumeSlider">' +
-            '<span class="music-vol__icon" aria-hidden="true">' +
-              '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H2v6h4l5 4V5Z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg>' +
-            '</span>' +
+          '<div class="music-vol">' +
+            '<button class="music-vol__icon" type="button" id="musicMuteBtn" aria-pressed="false" aria-label="Tắt tiếng">' + ICON_VOL + '</button>' +
             '<input class="music-vol__slider" id="musicVolumeSlider" type="range" min="0" max="100" step="1" value="30" aria-label="Âm lượng nhạc nền" data-aria-vi="Âm lượng nhạc nền" data-aria-en="Music volume">' +
             '<span class="music-vol__pct" id="musicVolumePct">30%</span>' +
-          '</label>' +
+          '</div>' +
           '<p class="music-credit" data-i18n data-vi="Tác giả: ruii9326 · Bản quyền © 2026 thuộc về tác giả" data-en="Music by ruii9326 · Copyright © 2026 by the author">Tác giả: ruii9326 · Bản quyền © 2026 thuộc về tác giả</p>' +
         '</div>' +
       '</div>' +
+      '<span class="music-live" id="musicLive" role="status" aria-live="polite"></span>' +
       '<button class="music-fab" type="button" id="musicFab" aria-haspopup="dialog" aria-expanded="false" aria-controls="musicPopover" aria-label="Danh sách nhạc nền" data-aria-vi="Danh sách nhạc nền" data-aria-en="Background music playlist">' +
         '<span class="music-fab__icon" aria-hidden="true">' +
           '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>' +
@@ -417,7 +437,10 @@
     var playText = document.getElementById('musicPlayText');
     var modeBtn = document.getElementById('musicModeBtn');
     var modeIcon = modeBtn ? modeBtn.querySelector('.music-mode-btn__icon') : null;
-    var modeLabel = modeBtn ? modeBtn.querySelector('.music-mode-btn__label') : null;
+    var prevBtn = document.getElementById('musicPrevBtn');
+    var nextBtn = document.getElementById('musicNextBtn');
+    var muteBtn = document.getElementById('musicMuteBtn');
+    var liveEl = document.getElementById('musicLive');
     var badgeText = document.getElementById('musicBadgeText');
     var listEl = document.getElementById('musicList');
     var trackBtns = listEl ? [].slice.call(listEl.querySelectorAll('.music-track')) : [];
@@ -427,6 +450,8 @@
     var timeTotal = document.getElementById('musicTimeTotal');
     var volSlider = document.getElementById('musicVolumeSlider');
     var volPct = document.getElementById('musicVolumePct');
+    var lastVol = 0.3;
+    var lastSelIdx = -1;
     if (!dock || !fab || !popover || !musicGroup.tracks.length) return;
 
     var KEY_ENABLED = 'ruii9326-music';
@@ -474,7 +499,7 @@
       if (MODES.indexOf(savedMode) !== -1) mode = savedMode;
       else if (localStorage.getItem(KEY_REPEAT) === 'one') mode = 'one';
       var savedVol = parseFloat(localStorage.getItem(KEY_VOL));
-      if (!isNaN(savedVol) && savedVol >= 0 && savedVol <= 1) targetVol = savedVol;
+      if (!isNaN(savedVol) && savedVol >= 0 && savedVol <= 1) { targetVol = savedVol; if (savedVol > 0) lastVol = savedVol; }
       var savedId = localStorage.getItem(KEY_TRACK);
       if (savedId) {
         for (var i = 0; i < musicGroup.tracks.length; i++) {
@@ -598,11 +623,15 @@
       dock.classList.add('open');
       fab.setAttribute('aria-expanded', 'true');
       updateProgress();
-      // Cuộn danh sách tới bài đang chọn.
+      scrollToCurrent(false);
+    }
+    // Cuộn danh sách để bài đang chọn nằm giữa khung nhìn.
+    function scrollToCurrent(smooth) {
       var current = trackBtns[currentIdx];
-      if (current && listEl) {
-        listEl.scrollTop += current.getBoundingClientRect().top - listEl.getBoundingClientRect().top - (listEl.clientHeight - current.offsetHeight) / 2;
-      }
+      if (!current || !listEl) return;
+      var delta = current.getBoundingClientRect().top - listEl.getBoundingClientRect().top - (listEl.clientHeight - current.offsetHeight) / 2;
+      if (smooth && !prefersStill() && typeof listEl.scrollTo === 'function') listEl.scrollTo({ top: listEl.scrollTop + delta, behavior: 'smooth' });
+      else listEl.scrollTop += delta;
     }
     closeMusicMenu = closeMusic;
     window.RUII9326.closeMusicMenu = closeMusic;
@@ -632,14 +661,14 @@
       }
       if (modeBtn) {
         var mi = MODE_INFO[mode];
+        var tip = (lang === 'en' ? 'Play mode: ' : 'Chế độ phát: ') + (lang === 'en' ? mi.en : mi.vi) + (lang === 'en' ? '. Tap to change.' : '. Bấm để đổi.');
         if (modeBtn.getAttribute('data-mode-now') !== mode) {
           modeBtn.setAttribute('data-mode-now', mode);
-          if (modeIcon) modeIcon.innerHTML = modeSvg(mode);
-          if (modeLabel) { modeLabel.setAttribute('data-vi', mi.vi); modeLabel.setAttribute('data-en', mi.en); }
+          if (modeIcon) modeIcon.innerHTML = modeSvg(mode, 'mmPop');
         }
-        if (modeLabel) modeLabel.textContent = lang === 'en' ? mi.en : mi.vi;
         modeBtn.classList.toggle('is-active', mode !== 'off');
-        modeBtn.setAttribute('aria-label', (lang === 'en' ? 'Play mode: ' : 'Chế độ phát: ') + (lang === 'en' ? mi.en : mi.vi) + (lang === 'en' ? '. Tap to change.' : '. Bấm để đổi.'));
+        modeBtn.setAttribute('aria-label', tip);
+        modeBtn.setAttribute('title', tip);
       }
       if (badgeText) {
         if (errored) badgeText.textContent = lang === 'en' ? 'Error' : 'Lỗi tải';
@@ -654,12 +683,27 @@
         btn.classList.toggle('is-selected', sel);
         btn.setAttribute('aria-selected', sel ? 'true' : 'false');
       });
+      // Đổi bài khi hộp nhạc đang mở (bấm Sau, hết bài...): cuộn danh sách theo bài đang chọn.
+      if (lastSelIdx !== currentIdx) {
+        var firstSync = lastSelIdx === -1;
+        lastSelIdx = currentIdx;
+        if (isMusicOpen && !firstSync) scrollToCurrent(true);
+      }
 
       if (volSlider) {
         var pct = Math.round(targetVol * 100);
         volSlider.value = String(pct);
         volSlider.style.setProperty('--vol-pct', pct + '%');
         if (volPct) volPct.textContent = pct + '%';
+        if (muteBtn) {
+          var muted = pct === 0;
+          if (muteBtn.getAttribute('data-muted') !== (muted ? '1' : '0')) {
+            muteBtn.setAttribute('data-muted', muted ? '1' : '0');
+            muteBtn.innerHTML = muted ? ICON_MUTE : ICON_VOL;
+          }
+          muteBtn.setAttribute('aria-pressed', muted ? 'true' : 'false');
+          muteBtn.setAttribute('aria-label', muted ? (lang === 'en' ? 'Unmute' : 'Bật tiếng') : (lang === 'en' ? 'Mute' : 'Tắt tiếng'));
+        }
       }
 
       syncLoop();
@@ -808,9 +852,43 @@
       if (mode === 'shuffle') buildShuffle(currentIdx, -1);
       syncUI();
     }
-    // Một nút duy nhất: mỗi lần bấm sang chế độ kế tiếp.
-    function cycleMode() {
+    // Một nút duy nhất: mỗi lần bấm sang chế độ kế tiếp, kèm dòng gợi ý nhỏ ngay trên nút.
+    function cycleMode(fromBtn) {
       setMode(MODES[(MODES.indexOf(mode) + 1) % MODES.length]);
+      var mi = MODE_INFO[mode];
+      var text = langNow() === 'en' ? mi.en : mi.vi;
+      if (liveEl) liveEl.textContent = (langNow() === 'en' ? 'Play mode: ' : 'Chế độ phát: ') + text;
+      if (fromBtn && fromBtn.nodeType === 1) {
+        var toast = fromBtn.querySelector('.mode-toast');
+        if (!toast) {
+          toast = document.createElement('span');
+          toast.className = 'mode-toast';
+          toast.setAttribute('aria-hidden', 'true');
+          fromBtn.appendChild(toast);
+        }
+        toast.textContent = text;
+        toast.classList.add('is-shown');
+        clearTimeout(toast._hide);
+        toast._hide = setTimeout(function () { toast.classList.remove('is-shown'); }, 1500);
+      }
+    }
+
+    // Bài trước: nghe quá 3 giây thì quay về đầu bài đang phát, chưa tới thì mới lùi bài (như các trình nghe nhạc khác).
+    function goPrev() {
+      forceEnabled();
+      if (musicGroup.tracks.length < 2 || (isFinite(audio.currentTime) && audio.currentTime > 3)) {
+        audio.currentTime = 0;
+        if (audio.paused || audio.ended) startPlayback();
+        updateProgress();
+        syncUI();
+      } else {
+        loadTrack(pickIndex(-1), true, 0);
+      }
+    }
+    function goNext() {
+      forceEnabled();
+      if (musicGroup.tracks.length < 2) { audio.currentTime = 0; startPlayback(); return; }
+      loadTrack(pickIndex(1), true, 0);
     }
 
     function loadTrack(idx, autoPlay, resumeTime) {
@@ -907,18 +985,8 @@
       bindMediaAction('play', function () { setMusicEnabled(true, true); });
       bindMediaAction('pause', function () { setMusicEnabled(false, true); });
       bindMediaAction('stop', function () { setMusicEnabled(false, true); });
-      bindMediaAction('previoustrack', function () {
-        enabled = true;
-        try { localStorage.setItem(KEY_ENABLED, 'on'); } catch (e) {}
-        if (musicGroup.tracks.length > 1) loadTrack(pickIndex(-1), true, 0);
-        else { audio.currentTime = 0; startPlayback(); }
-      });
-      bindMediaAction('nexttrack', function () {
-        enabled = true;
-        try { localStorage.setItem(KEY_ENABLED, 'on'); } catch (e) {}
-        if (musicGroup.tracks.length > 1) loadTrack(pickIndex(1), true, 0);
-        else { audio.currentTime = 0; startPlayback(); }
-      });
+      bindMediaAction('previoustrack', goPrev);
+      bindMediaAction('nexttrack', goNext);
       bindMediaAction('seekto', function (details) {
         if (!details || typeof details.seekTime !== 'number') return;
         var dur = isFinite(audio.duration) && audio.duration > 0 ? audio.duration : 0;
@@ -952,6 +1020,7 @@
       cycleMode: cycleMode,
       modes: MODE_INFO,
       modeSvg: modeSvg,
+      isOpen: function () { return isMusicOpen; },
       play: function (id) {
         var idx = -1;
         musicGroup.tracks.forEach(function (t, i) { if (t.id === id) idx = i; });
@@ -961,7 +1030,7 @@
         loadTrack(idx, true, 0);
       },
       toggle: function () { setMusicEnabled(!isActive(), true); },
-      step: function (d) { forceEnabled(); loadTrack(pickIndex(d), true, 0); },
+      step: function (d) { if (d < 0) goPrev(); else goNext(); },
       seek: function (ratio) {
         var dur = isFinite(audio.duration) && audio.duration > 0 ? audio.duration : 0;
         if (dur) { audio.currentTime = clamp(ratio, 0, 1) * dur; updateProgress(); }
@@ -1040,32 +1109,36 @@
       });
     }
 
-    if (modeBtn) modeBtn.addEventListener('click', cycleMode);
+    if (modeBtn) modeBtn.addEventListener('click', function () { cycleMode(modeBtn); });
+    if (prevBtn) prevBtn.addEventListener('click', goPrev);
+    if (nextBtn) nextBtn.addEventListener('click', goNext);
 
     trackBtns.forEach(function (btn, idx) {
       btn.addEventListener('click', function () {
-        var same = idx === currentIdx;
-        enabled = true;
-        try { localStorage.setItem(KEY_ENABLED, 'on'); } catch (e) {}
-        if (same) {
-          if (audio.paused || audio.ended || awaitingGesture) startPlayback();
+        // Bấm bài đang phát thì tạm dừng, bấm lại thì phát tiếp (giống danh sách ở trang Âm nhạc).
+        if (idx === currentIdx) {
+          setMusicEnabled(!isActive(), true);
         } else {
+          forceEnabled();
           loadTrack(idx, true, 0);
         }
-        syncUI();
       });
     });
 
+    function applyVolume(v) {
+      targetVol = clamp(v, 0, 1);
+      if (targetVol > 0) lastVol = targetVol;
+      cancelFade();
+      try { audio.volume = targetVol; } catch (e) {}
+      try { localStorage.setItem(KEY_VOL, String(targetVol)); } catch (e) {}
+      syncUIInner();
+    }
     if (volSlider) {
-      volSlider.addEventListener('input', function () {
-        targetVol = clamp((parseFloat(volSlider.value) || 0) / 100, 0, 1);
-        cancelFade();
-        try { audio.volume = targetVol; } catch (e) {}
-        try { localStorage.setItem(KEY_VOL, String(targetVol)); } catch (e) {}
-        var pct = Math.round(targetVol * 100);
-        volSlider.style.setProperty('--vol-pct', pct + '%');
-        if (volPct) volPct.textContent = pct + '%';
-      });
+      volSlider.addEventListener('input', function () { applyVolume((parseFloat(volSlider.value) || 0) / 100); });
+    }
+    // Chạm vào biểu tượng loa để tắt tiếng, chạm lần nữa trả lại âm lượng cũ.
+    if (muteBtn) {
+      muteBtn.addEventListener('click', function () { applyVolume(targetVol > 0 ? 0 : (lastVol || 0.3)); });
     }
 
     if (progressTrack) {

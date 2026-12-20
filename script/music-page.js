@@ -59,7 +59,7 @@
     if (mi) {
       if (modeBtn.getAttribute('data-mode-now') !== mode) {
         modeBtn.setAttribute('data-mode-now', mode);
-        modeIcon.innerHTML = api.modeSvg(mode);
+        modeIcon.innerHTML = api.modeSvg(mode, 'mmStage');
       }
       var en = root.lang === 'en';
       var tip = (en ? 'Play mode: ' : 'Chế độ phát: ') + (en ? mi.en : mi.vi) + (en ? '. Tap to change.' : '. Bấm để đổi.');
@@ -89,7 +89,10 @@
     row.querySelector('.track__btn').addEventListener('click', function () { api.play(row.getAttribute('data-track')); });
   });
   playBtn.addEventListener('click', function () { api.toggle(); });
-  modeBtn.addEventListener('click', function () { api.cycleMode(); });
+  modeBtn.addEventListener('click', function () { api.cycleMode(modeBtn); });
+  // Chạm vào chiếc đĩa cũng phát hoặc tạm dừng, như đặt tay lên đĩa than.
+  var disc = document.querySelector('.disc-wrap');
+  if (disc) disc.addEventListener('click', function () { api.toggle(); });
   document.getElementById('ctlPrev').addEventListener('click', function () { api.step(-1); });
   document.getElementById('ctlNext').addEventListener('click', function () { api.step(1); });
 

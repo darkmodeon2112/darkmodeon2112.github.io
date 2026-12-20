@@ -233,6 +233,7 @@
   font: 600 .8rem/1 var(--font-body);
   font-variant-numeric: tabular-nums;
 }
+.disc-wrap { cursor: pointer; -webkit-tap-highlight-color: transparent; }
 .stage__controls { display: flex; align-items: center; gap: .75rem; margin-top: 1rem; }
 .ctl {
   display: inline-grid;
@@ -266,6 +267,7 @@
 /* Nút chế độ phát: một nút tròn bên trái hàng điều khiển, bấm để đổi chế độ */
 .mode-btn__icon { display: grid; place-items: center; width: 1.3rem; height: 1.3rem; }
 .mode-btn__icon svg { width: 100%; height: 100%; }
+.ctl--mode { position: relative; }
 .ctl--mode.is-active, .ctl--mode.is-active:hover { border-color: var(--color-accent); background: var(--color-accent); color: var(--accent-ink); }
 .ctl:focus-visible, .track__btn:focus-visible, .stage__seek input:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 3px; }
 
