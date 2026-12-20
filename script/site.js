@@ -165,6 +165,31 @@
     tools.insertBefore(dock, tools.querySelector('.menu-toggle, #displayMenuWrap'));
   })();
 
+  // Nút bật tắt hiệu ứng lá rơi, đặt ngay cạnh nút Nhạc (logic nằm trong leaves.js)
+  (function mountLeafToggle() {
+    var tools = document.getElementById('mastTools');
+    var dock = document.getElementById('musicDock');
+    if (!tools || !dock || document.getElementById('leafToggle')) return;
+    var btn = document.createElement('button');
+    btn.className = 'music-fab leaf-toggle';
+    btn.type = 'button';
+    btn.id = 'leafToggle';
+    btn.setAttribute('aria-pressed', 'true');
+    btn.setAttribute('aria-label', 'Bật hoặc tắt hiệu ứng lá rơi');
+    btn.setAttribute('data-aria-vi', 'Bật hoặc tắt hiệu ứng lá rơi');
+    btn.setAttribute('data-aria-en', 'Toggle falling leaves');
+    btn.innerHTML =
+      '<span class="music-fab__icon" aria-hidden="true">' +
+        '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">' +
+          '<path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/>' +
+          '<path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>' +
+          '<path class="leaf-slash" d="M3 3l18 18"/>' +
+        '</svg>' +
+      '</span>' +
+      '<span class="music-fab__label" data-i18n data-vi="Lá" data-en="Leaves">Lá</span>';
+    tools.insertBefore(btn, dock.nextSibling);
+  })();
+
   // ===== LANGUAGE SWITCHER =====
   (function () {
     var switcher = document.getElementById('languageSwitcher');

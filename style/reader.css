@@ -354,6 +354,11 @@ button { font-family: inherit; }
 .music-fab__icon { display: grid; place-items: center; width: 16px; height: 16px; flex: none; }
 .music-fab__icon svg { width: 100%; height: 100%; }
 
+/* Nút bật tắt hiệu ứng lá rơi: bật thì ngả màu nhấn, tắt thì có nét gạch chéo */
+.leaf-toggle[aria-pressed="true"] { color: var(--color-accent); }
+.leaf-toggle .leaf-slash { opacity: 0; transition: opacity .16s ease; }
+.leaf-toggle[aria-pressed="false"] .leaf-slash { opacity: 1; }
+
 .music-popover {
   position: absolute;
   top: calc(100% + 0.55rem);

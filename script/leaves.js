@@ -252,23 +252,48 @@
     ctx.globalAlpha = 1;
   }
 
+  var KEY = isReader ? 'twonc-leaves-reader' : 'twonc-leaves';
+  var enabled = !isReader;                 // trang đọc truyện mặc định tắt, các trang khác mặc định mở
+  var toggle = null;
+
+  function loadPreference() {
+    try {
+      var v = localStorage.getItem(KEY);
+      if (v === '1') enabled = true;
+      else if (v === '0') enabled = false;
+    } catch (error) {}
+  }
+  function savePreference() { try { localStorage.setItem(KEY, enabled ? '1' : '0'); } catch (error) {} }
+
   function start() {
-    if (raf || reduceMotion.matches || document.hidden) return;
+    if (raf || !enabled || reduceMotion.matches || document.hidden) return;
+    if (!sprites.length) buildSprites();
+    if (!leaves.length) populate();
     if (!canvas.parentNode) document.body.appendChild(canvas);
     last = 0;
     raf = requestAnimationFrame(step);
   }
   function stop() { if (raf) cancelAnimationFrame(raf); raf = 0; }
 
-  function applyMotionPreference() {
-    if (reduceMotion.matches) {
-      stop();
-      if (canvas.parentNode) canvas.parentNode.removeChild(canvas);
-    } else start();
+  // Tắt hẳn: gỡ canvas và giải phóng hình lá để trang nhẹ nhất có thể
+  function hide() {
+    stop();
+    if (canvas.parentNode) canvas.parentNode.removeChild(canvas);
+    leaves = []; sprites = [];
+  }
+
+  function apply() {
+    if (toggle) {
+      toggle.setAttribute('aria-pressed', enabled ? 'true' : 'false');
+      toggle.style.display = reduceMotion.matches ? 'none' : '';
+    }
+    if (!enabled || reduceMotion.matches) hide(); else start();
   }
 
   function init() {
-    resize(); buildSprites(); populate();
+    resize(); loadPreference();
+    toggle = document.getElementById('leafToggle');
+    if (toggle) toggle.addEventListener('click', function () { enabled = !enabled; savePreference(); apply(); });
 
     var timer = 0;
     window.addEventListener('resize', function () {
@@ -276,11 +301,12 @@
       timer = setTimeout(function () {
         var before = leaves.length;
         resize();
-        if (Math.abs(leafCount() - before) > 3) populate();
+        if (before && Math.abs(leafCount() - before) > 3) populate();
       }, 160);
     });
 
-    new MutationObserver(buildSprites).observe(root, { attributes: true, attributeFilter: ['data-theme', 'data-reader-theme'] });
+    new MutationObserver(function () { if (sprites.length) buildSprites(); })
+      .observe(root, { attributes: true, attributeFilter: ['data-theme', 'data-reader-theme'] });
 
     window.addEventListener('pointermove', function (e) {
       if (e.pointerType !== 'mouse') return;
@@ -291,10 +317,10 @@
     }, { passive: true });
 
     document.addEventListener('visibilitychange', function () { if (document.hidden) stop(); else start(); });
-    if (reduceMotion.addEventListener) reduceMotion.addEventListener('change', applyMotionPreference);
-    else if (reduceMotion.addListener) reduceMotion.addListener(applyMotionPreference);
+    if (reduceMotion.addEventListener) reduceMotion.addEventListener('change', apply);
+    else if (reduceMotion.addListener) reduceMotion.addListener(apply);
 
-    applyMotionPreference();
+    apply();
   }
 
   if (document.body) init(); else document.addEventListener('DOMContentLoaded', init);
