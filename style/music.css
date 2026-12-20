@@ -26,6 +26,16 @@
   background: linear-gradient(90deg, var(--orn-line), transparent);
 }
 
+/* Đoạn tự sự dưới tiêu đề: chữ nghiêng, căn giữa, nhịp thở chậm */
+.page-music .sub-hero__lead {
+  max-width: 35rem;
+  margin: 1.2rem auto 0;
+  text-align: center;
+  color: var(--color-ink-soft);
+  font: italic 500 clamp(1.1rem, 2.7vw, 1.28rem)/1.75 var(--font-display);
+  text-wrap: pretty;
+}
+
 /* Khuông nhạc dưới phần đầu trang */
 .staff {
   position: relative;
