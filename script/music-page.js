@@ -11,7 +11,9 @@
   var rows = Array.prototype.slice.call(document.querySelectorAll('.track'));
   var title = document.getElementById('stageTitle');
   var author = document.getElementById('stageAuthor');
-  var modeBtns = Array.prototype.slice.call(document.querySelectorAll('.stage__modes [data-music-mode]'));
+  var modeBtn = document.getElementById('ctlMode');
+  var modeIcon = modeBtn.querySelector('.mode-btn__icon');
+  var modeLabel = modeBtn.querySelector('.mode-btn__label');
   var tagOst = document.getElementById('tagOst');
   var tagOther = document.getElementById('tagOther');
   var tagRead = document.getElementById('tagRead');
@@ -53,11 +55,20 @@
       tagRead.hidden = info ? !info.read : !current.hasAttribute('data-read');
       if (!audio.duration || !isFinite(audio.duration)) timeTotal.textContent = current.querySelector('.track__time').textContent;
     }
-    modeBtns.forEach(function (btn) {
-      var on = btn.getAttribute('data-music-mode') === state.mode;
-      btn.classList.toggle('is-active', on);
-      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
-    });
+    var mode = state.mode || 'all';
+    var mi = api.modes && api.modes[mode];
+    if (mi) {
+      if (modeBtn.getAttribute('data-mode-now') !== mode) {
+        modeBtn.setAttribute('data-mode-now', mode);
+        modeIcon.innerHTML = api.modeSvg(mode);
+        modeLabel.setAttribute('data-vi', mi.vi);
+        modeLabel.setAttribute('data-en', mi.en);
+      }
+      var en = root.lang === 'en';
+      modeLabel.textContent = en ? mi.en : mi.vi;
+      modeBtn.classList.toggle('is-active', mode !== 'all');
+      modeBtn.setAttribute('aria-label', (en ? 'Play mode: ' : 'Chế độ phát: ') + (en ? mi.en : mi.vi) + (en ? '. Tap to change.' : '. Bấm để đổi.'));
+    }
     stage.classList.toggle('is-playing', !!state.playing);
     if (state.playing) setLabel(playBtn, 'Tạm dừng', 'Pause'); else setLabel(playBtn, 'Phát', 'Play');
   }
@@ -80,9 +91,7 @@
     row.querySelector('.track__btn').addEventListener('click', function () { api.play(row.getAttribute('data-track')); });
   });
   playBtn.addEventListener('click', function () { api.toggle(); });
-  modeBtns.forEach(function (btn) {
-    btn.addEventListener('click', function () { api.chooseMode(btn.getAttribute('data-music-mode')); });
-  });
+  modeBtn.addEventListener('click', function () { api.cycleMode(); });
   document.getElementById('ctlPrev').addEventListener('click', function () { api.step(-1); });
   document.getElementById('ctlNext').addEventListener('click', function () { api.step(1); });
 
@@ -95,6 +104,7 @@
   seek.addEventListener('change', function () { api.seek(seek.value / 1000); dragging = false; });
 
   document.addEventListener('ruii9326:music', function (e) { render(e.detail); progress(); });
+  new MutationObserver(function () { render(); }).observe(root, { attributes: true, attributeFilter: ['lang'] });
   ['timeupdate', 'durationchange', 'loadedmetadata', 'emptied'].forEach(function (name) { audio.addEventListener(name, progress); });
 
   render();

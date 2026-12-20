@@ -263,24 +263,25 @@
 .ctl--main svg { width: 1.4rem; height: 1.4rem; }
 .ctl--main .i-pause, .stage.is-playing .ctl--main .i-play { display: none; }
 .stage.is-playing .ctl--main .i-pause { display: block; }
-/* Ba chế độ phát dưới hàng nút điều khiển */
+/* Nút chế độ phát: một nút, bấm để đổi Vòng lặp → Lặp 1 bài → Ngẫu nhiên */
 .stage__modes { display: flex; flex-wrap: wrap; gap: .45rem; margin-top: .95rem; }
 .mode-btn {
   display: inline-flex;
   align-items: center;
-  gap: .4rem;
-  height: 2rem;
-  padding: 0 .85rem;
-  border: 1px solid var(--color-rule);
+  gap: .5rem;
+  height: 2.3rem;
+  padding: 0 1rem 0 .8rem;
+  border: 1px solid var(--color-accent-border);
   border-radius: var(--radius-pill);
-  background: color-mix(in srgb, var(--paper-tint) 42%, var(--paper-raised));
-  color: var(--color-ink-soft);
-  font: 700 .72rem/1 var(--font-body);
+  background: var(--amber-soft-bg);
+  color: var(--color-accent);
+  font: 700 .78rem/1 var(--font-body);
   cursor: pointer;
   transition: background-color var(--dur-short) ease, border-color var(--dur-short) ease, color var(--dur-short) ease, transform var(--dur-short) ease;
 }
-.mode-btn svg { width: .9rem; height: .9rem; flex: none; }
-.mode-btn:hover { border-color: var(--color-accent-border); background: var(--amber-soft-bg); color: var(--color-accent); }
+.mode-btn__icon { display: grid; place-items: center; width: 1.2rem; height: 1.2rem; flex: none; }
+.mode-btn__icon svg { width: 100%; height: 100%; }
+.mode-btn:hover { background: color-mix(in srgb, var(--amber-soft-bg) 70%, var(--paper-tint)); }
 .mode-btn:active { transform: scale(.96); }
 .mode-btn.is-active, .mode-btn.is-active:hover { border-color: transparent; background: var(--color-accent); color: var(--accent-ink); }
 .mode-btn:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 3px; }
