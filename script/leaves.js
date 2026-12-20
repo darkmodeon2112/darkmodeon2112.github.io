@@ -32,6 +32,8 @@
   var W = 0, H = 0, dpr = 1, alpha = 0.9;
   var leaves = [], sprites = [];
   var raf = 0, last = 0, clock = 0, dtS = 1 / 60;
+  var spawning = false, spawnWait = 0, wanted = 20;
+  var gustWait = 6, gustDur = 0, gustT = 0, gustFront = 0, gustAmp = 0, gustDir = 1;
   var pointer = { x: -9999, y: -9999, vx: 0, vy: 0, t: 0 };
 
   function rand(a, b) { return a + Math.random() * (b - a); }
@@ -150,14 +152,13 @@
     return n;
   }
 
-  function respawn(l, scatter) {
+  function respawn(l) {
     l.x = rand(-0.2 * W, 1.0 * W);
-    l.y = scatter ? rand(-0.1 * H, H) : -l.size * 1.3 - rand(0, H * 0.2);
-    l.age = scatter ? rand(0.5, 1.5) : 0;
-    l.kick = 0; l.kickY = 0;
+    l.y = -l.size * 1.3 - rand(0, 30);
+    l.age = 0; l.kick = 0; l.kickY = 0;
   }
 
-  function makeLeaf(scatter) {
+  function makeLeaf() {
     var z = rand(0.2, 1);
     var l = {
       z: z, tone: (Math.random() * TONES.length) | 0,
@@ -167,13 +168,12 @@
       rot: rand(0, 6.283), spin: rand(-0.45, 0.45),
       vx: 0, kick: 0, kickY: 0, age: 0, x: 0, y: 0
     };
-    respawn(l, scatter);
+    respawn(l);
     return l;
   }
 
-  function populate() {
-    leaves = [];
-    for (var i = 0, n = leafCount(); i < n; i++) leaves.push(makeLeaf(true));
+  function spawn() {
+    leaves.push(makeLeaf());
     leaves.sort(function (a, b) { return a.z - b.z; });
   }
 
@@ -184,11 +184,24 @@
     canvas.height = Math.round(H * dpr);
     ctx.imageSmoothingEnabled = true;
     ctx.imageSmoothingQuality = 'low';       // lá đã vẽ sẵn đúng cỡ nên không cần lọc nặng
+    wanted = leafCount();
   }
 
   // Gió đổi chậm theo thời gian, thỉnh thoảng một cơn lùa qua
   function wind(t) {
     return 14 + 16 * Math.sin(t * 0.21) + 9 * Math.sin(t * 0.57 + 1.3) + 5 * Math.sin(t * 1.3 + 0.4);
+  }
+
+  // Thỉnh thoảng một cơn gió nhẹ quét ngang màn hình, thổi lá lượn theo rồi lặng đi
+  function updateGust(dt) {
+    if (gustDur) {
+      gustT += dt;
+      gustFront = -0.35 + 1.7 * (gustT / gustDur);
+      if (gustT >= gustDur) { gustDur = 0; gustWait = rand(9, 18); }
+    } else if ((gustWait -= dt) <= 0) {
+      gustDur = rand(3, 5); gustT = 0; gustFront = -0.35;
+      gustAmp = rand(45, 85); gustDir = Math.random() < 0.78 ? 1 : -1;
+    }
   }
 
   function step(now) {
@@ -203,6 +216,13 @@
     var pointerLive = now - pointer.t < 120;
     var decay = Math.exp(-dt * 2.4);
     var follow = Math.min(1, dt * 2.2);
+    updateGust(dt);
+
+    // Đang bật: lá mới lần lượt xuất hiện từ phía trên, cho đến khi đủ số lượng
+    if (spawning && leaves.length < wanted) {
+      spawnWait -= dt;
+      if (spawnWait <= 0) { spawn(); spawnWait = rand(0.25, 0.6); }
+    }
 
     ctx.setTransform(1, 0, 0, 1, 0, 0);
     ctx.clearRect(0, 0, canvas.width, canvas.height);
@@ -223,14 +243,22 @@
         }
       }
 
-      var target = w * (0.5 + l.z * 0.7) + Math.cos(l.phase) * l.swayAmp;
-      l.vx += (target - l.vx) * follow;
+      var gust = 0;
+      if (gustDur) {
+        var d = (gustDir > 0 ? l.x / W : 1 - l.x / W) - gustFront;
+        gust = Math.exp(-d * d * 12);
+        l.flip += gust * 1.1 * dt;              // gió làm lá lật nhanh hơn một chút
+      }
+
+      var goal = w * (0.5 + l.z * 0.7) + Math.cos(l.phase) * l.swayAmp + gust * gustAmp * gustDir * (0.6 + l.z * 0.6);
+      l.vx += (goal - l.vx) * follow;
       l.kick *= decay; l.kickY *= decay;
       l.x += (l.vx + l.kick) * dt;
-      l.y += (l.fall * (1 - 0.3 * Math.cos(2 * l.phase + 0.6)) + l.kickY) * dt;
+      l.y += (l.fall * (1 - 0.3 * Math.cos(2 * l.phase + 0.6)) + l.kickY - gust * gustAmp * 0.12) * dt;
 
       if (l.y > H + l.size || l.x > W + l.size * 2 || l.x < -l.size * 3) {
-        respawn(l, false);
+        if (spawning && leaves.length <= wanted) { respawn(l); }
+        else { leaves.splice(i, 1); i--; }     // đã tắt: lá cũ rơi khỏi màn hình thì biến mất hẳn
         continue;
       }
 
@@ -250,6 +278,8 @@
       ctx.drawImage(sprite, -sprite.width / 2, -sprite.height / 2);
     }
     ctx.globalAlpha = 1;
+
+    if (!spawning && !leaves.length) hide();     // lá cuối cùng đã rơi hết: dọn canvas
   }
 
   var KEY = isReader ? 'twonc-leaves-reader' : 'twonc-leaves';
@@ -266,18 +296,18 @@
   function savePreference() { try { localStorage.setItem(KEY, enabled ? '1' : '0'); } catch (error) {} }
 
   function start() {
-    if (raf || !enabled || reduceMotion.matches || document.hidden) return;
+    if (raf || reduceMotion.matches || document.hidden || (!spawning && !leaves.length)) return;
     if (!sprites.length) buildSprites();
-    if (!leaves.length) populate();
     if (!canvas.parentNode) document.body.appendChild(canvas);
     last = 0;
     raf = requestAnimationFrame(step);
   }
   function stop() { if (raf) cancelAnimationFrame(raf); raf = 0; }
 
-  // Tắt hẳn: gỡ canvas và giải phóng hình lá để trang nhẹ nhất có thể
+  // Dọn hẳn: gỡ canvas và giải phóng hình lá để trang nhẹ nhất có thể
   function hide() {
     stop();
+    spawning = false;
     if (canvas.parentNode) canvas.parentNode.removeChild(canvas);
     leaves = []; sprites = [];
   }
@@ -287,7 +317,15 @@
       toggle.setAttribute('aria-pressed', enabled ? 'true' : 'false');
       toggle.style.display = reduceMotion.matches ? 'none' : '';
     }
-    if (!enabled || reduceMotion.matches) hide(); else start();
+    if (reduceMotion.matches) { hide(); return; }
+    if (enabled) {
+      spawning = true; spawnWait = 0.2;
+      if (!gustDur) gustWait = Math.max(gustWait, 4);
+      start();
+    } else {
+      spawning = false;                         // ngừng sinh lá mới, lá đang rơi cứ rơi nốt
+      if (!leaves.length) hide();
+    }
   }
 
   function init() {
@@ -298,11 +336,7 @@
     var timer = 0;
     window.addEventListener('resize', function () {
       clearTimeout(timer);
-      timer = setTimeout(function () {
-        var before = leaves.length;
-        resize();
-        if (before && Math.abs(leafCount() - before) > 3) populate();
-      }, 160);
+      timer = setTimeout(resize, 160);
     });
 
     new MutationObserver(function () { if (sprites.length) buildSprites(); })
