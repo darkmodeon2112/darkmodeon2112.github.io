@@ -269,17 +269,7 @@ p { overflow-wrap: break-word; }
 }
 .foot-letter__close { margin: 0; font: italic 600 clamp(1.3rem, 2.4vw, 1.67rem)/1.35 var(--font-display); }
 .foot-letter__sign { color: var(--color-accent); font-weight: 700; }
-.foot-letter__row {
-  display: flex;
-  justify-content: center;
-  align-items: baseline;
-  flex-wrap: wrap;
-  gap: .35rem .75rem;
-  margin-block: .8rem;
-  font: 500 .74rem/1.45 var(--font-body);
-}
-.foot-letter__row svg { width: .87rem; height: .87rem; }
-.foot-letter__copyright { margin-block-start: .75rem; font: 400 .71rem/1.5 var(--font-body); }
+.foot-letter__copyright { margin-block-start: 1.1rem; font: 400 .71rem/1.5 var(--font-body); }
 
 @media (max-width: 39.99rem) {
   .mast-pill--sub .mast-name { display: none; }
