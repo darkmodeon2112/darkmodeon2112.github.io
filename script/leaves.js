@@ -23,7 +23,7 @@
   var SIZE_SCALE = 0.8;                    // lá nhỏ hơn 20%
 
   var canvas = document.createElement('canvas');
-  var ctx = canvas.getContext('2d', { desynchronized: true });
+  var ctx = canvas.getContext('2d');
   if (!ctx) return;
   canvas.setAttribute('aria-hidden', 'true');
   // Nằm trên cùng để lớp kính mờ của thanh trên không phải vẽ lại mỗi khung hình
@@ -50,38 +50,35 @@
     return 'rgb(' + c.map(function (v) { return Math.round(v + (target - v) * k); }).join(',') + ')';
   }
 
-  // Hình lá phong năm thùy, dựng một lần rồi dùng chung cho mặt trước và mặt sau
-  function mapleShape() {
-    var half = [[7, -27], [27, -40], [19, -17], [50, -15], [27, 1], [37, 23], [14, 14], [9, 32]];
-    var sk = 1 + rand(-0.08, 0.08), i;
-    var right = half.map(function (p) { return [p[0] * (1 + rand(-0.04, 0.04)), p[1] + rand(-2.5, 2.5)]; });
-    var left = half.map(function (p) { return [-p[0] * sk * (1 + rand(-0.04, 0.04)), p[1] + rand(-2.5, 2.5)]; });
-    var raw = [[0, -52]];
-    for (i = 0; i < right.length; i++) raw.push(right[i]);
-    raw.push([0, 30]);
-    for (i = left.length - 1; i >= 0; i--) raw.push(left[i]);
+  function profile(t) { return Math.pow(Math.sin(Math.PI * Math.pow(t, 0.78)), 0.85); }
 
-    var pts = [];   // thêm điểm giữa lệch nhẹ để mép lá không thẳng đơ
-    for (i = 0; i < raw.length; i++) {
-      var a = raw[i], b = raw[(i + 1) % raw.length];
-      pts.push(a, [(a[0] + b[0]) / 2 + rand(-1.6, 1.6), (a[1] + b[1]) / 2 + rand(-1.6, 1.6)]);
+  // Hình lá du: nhọn đầu, mép răng cưa, hơi cong và lệch; dựng một lần, dùng chung cho hai mặt
+  function leafShape() {
+    var h = 100, bend = rand(-6, 6), asym = rand(-0.07, 0.07), n = 26, R = [], L = [], i;
+    for (i = 0; i <= n; i++) {
+      var t = i / n, y = -h / 2 + t * h, xo = bend * Math.sin(Math.PI * t);
+      var tooth = (i > 1 && i < n - 1) ? (i % 2 ? 1 : 0.92) : 1;
+      var w = h * 0.36 * profile(t) * tooth;
+      R.push([xo + w * (1 + asym), y]);
+      L.push([xo - w * (1 - asym), y]);
     }
-    var tips = [[0, -50], right[1], right[3], right[5], left[1], left[3], left[5]];
-    var bends = tips.map(function () { return rand(-2, 2); });
-    var stem = rand(-2, 2);
-
     return {
-      base: 26, reach: 88, stem: stem,
+      base: h / 2 - 2, reach: h * 1.05, stem: rand(-2, 2),
       path: function (g) {
-        g.beginPath(); g.moveTo(pts[0][0], pts[0][1]);
-        for (var i = 1; i < pts.length; i++) g.lineTo(pts[i][0], pts[i][1]);
+        g.beginPath(); g.moveTo(R[0][0], R[0][1]);
+        for (var i = 1; i <= n; i++) g.lineTo(R[i][0], R[i][1]);
+        for (i = n; i >= 0; i--) g.lineTo(L[i][0], L[i][1]);
         g.closePath();
       },
       veins: function (g) {
-        tips.forEach(function (p, i) {
-          g.moveTo(0, 28);
-          g.quadraticCurveTo(p[0] * 0.35 + bends[i], 28 + (p[1] - 28) * 0.55, p[0] * 0.92, p[1] * 0.92);
-        });
+        g.moveTo(0, h / 2 + 2); g.quadraticCurveTo(bend * 2, 0, 0, -h / 2 + 5);
+        for (var k = 1; k <= 7; k++) {
+          var t = 0.16 + k * 0.105, y = -h / 2 + t * h, xo = bend * Math.sin(Math.PI * t), w = h * 0.36 * profile(t);
+          for (var side = -1; side <= 1; side += 2) {
+            g.moveTo(xo, y);
+            g.quadraticCurveTo(xo + side * w * 0.45, y - h * 0.01, xo + side * w * 0.86, y - h * 0.11);
+          }
+        }
       }
     };
   }
@@ -91,7 +88,7 @@
     c.width = c.height = S;
     var g = c.getContext('2d');
     g.scale(S / 120, S / 120);
-    g.translate(60, 56);
+    g.translate(60, 53);
     if (back) g.scale(-1, 1);                 // mặt sau là ảnh phản chiếu của mặt trước
     g.lineJoin = 'round'; g.lineCap = 'round';
     var i;
@@ -127,7 +124,7 @@
     g.restore();
 
     geo.path(g); g.strokeStyle = 'rgba(60,22,6,0.26)'; g.lineWidth = 1; g.stroke();
-    g.beginPath(); g.moveTo(0, geo.base); g.lineTo(geo.stem, geo.base + 16);
+    g.beginPath(); g.moveTo(0, geo.base); g.lineTo(geo.stem, geo.base + 12);
     g.strokeStyle = shade(toHex(channels(UNDERSIDE)), -0.45); g.lineWidth = 2.3; g.stroke();
     return c;
   }
@@ -136,7 +133,7 @@
     var theme = currentTheme(), k = LIGHTEN[theme];
     alpha = ALPHA[theme];
     sprites = TONES.map(function (stops) {
-      var geo = mapleShape();
+      var geo = leafShape();
       var front = stops.map(function (c) { return shade(c, k); });
       var back = stops.map(function (c) { return shade(mix(c, UNDERSIDE, 0.5), k); });
       return {
