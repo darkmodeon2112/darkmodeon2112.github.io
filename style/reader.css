@@ -1050,7 +1050,7 @@ button { font-family: inherit; }
 .music-track__tag--read svg { width: 0.62rem; height: 0.62rem; flex: none; }
 
 /* ---- Hộp nhạc: nút tròn, thanh tiến độ dễ chạm, vạch nhạc nhảy, tắt tiếng, gợi ý chế độ ---- */
-.music-controls { grid-template-columns: auto auto minmax(0, 1fr) auto; align-items: center; }
+.music-controls { grid-template-columns: auto minmax(0, 1fr) auto auto; align-items: center; }
 .music-controls .music-ctrl-btn { height: 34px; }
 .music-ctrl-btn--round { position: relative; width: 34px; padding: 0; }
 .music-ctrl-btn--round svg { width: 17px; height: 17px; }
@@ -1071,7 +1071,7 @@ button { font-family: inherit; }
 .music-vol__icon:hover { background: var(--amber-soft-bg); }
 .music-live { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .mode-toast {
-  position: absolute; left: 0; bottom: calc(100% + 0.5rem); z-index: 5;
+  position: absolute; right: 0; bottom: calc(100% + 0.5rem); z-index: 5;
   padding: 0.32rem 0.65rem; border-radius: 999px; pointer-events: none; white-space: nowrap;
   background: var(--color-ink); color: var(--paper-raised);
   font: 700 0.68rem/1 var(--font-body); letter-spacing: 0.02em; text-transform: none;

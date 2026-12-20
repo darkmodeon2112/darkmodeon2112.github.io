@@ -62,7 +62,7 @@
         modeIcon.innerHTML = api.modeSvg(mode, 'mmStage');
       }
       var en = root.lang === 'en';
-      var tip = (en ? 'Play mode: ' : 'Chế độ phát: ') + (en ? mi.en : mi.vi) + (en ? '. Tap to change.' : '. Bấm để đổi.');
+      var tip = api.modeTip ? api.modeTip(mode, en ? 'en' : 'vi') : '';
       modeBtn.classList.toggle('is-active', mode !== 'off');
       modeBtn.setAttribute('aria-label', tip);
       modeBtn.setAttribute('title', tip);

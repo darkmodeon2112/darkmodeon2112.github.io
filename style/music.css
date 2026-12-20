@@ -264,7 +264,7 @@
 .ctl--main svg { width: 1.4rem; height: 1.4rem; }
 .ctl--main .i-pause, .stage.is-playing .ctl--main .i-play { display: none; }
 .stage.is-playing .ctl--main .i-pause { display: block; }
-/* Nút chế độ phát: một nút tròn bên trái hàng điều khiển, bấm để đổi chế độ */
+/* Nút chế độ phát: một nút tròn bên phải hàng điều khiển, bấm để đổi chế độ */
 .mode-btn__icon { display: grid; place-items: center; width: 1.3rem; height: 1.3rem; }
 .mode-btn__icon svg { width: 100%; height: 100%; }
 .ctl--mode { position: relative; }
@@ -336,8 +336,8 @@
   .stage { grid-template-columns: 1fr; justify-items: center; text-align: center; }
   .stage__body { width: 100%; }
   .stage__tags, .stage__controls { justify-content: center; }
-  /* Nút chế độ lệch về bên trái, thêm một khoảng trống bên phải để nút Phát vẫn nằm giữa */
-  .stage__controls::after { content: ""; width: 2.75rem; flex: none; }
+  /* Nút chế độ nằm bên phải, thêm một khoảng trống bên trái để nút Phát vẫn nằm giữa */
+  .stage__controls::before { content: ""; width: 2.75rem; flex: none; }
   .stage__eyebrow::after { background: linear-gradient(90deg, transparent, var(--orn-line), transparent); }
   .track__btn { gap: .75rem; padding-inline: .8rem; }
 }

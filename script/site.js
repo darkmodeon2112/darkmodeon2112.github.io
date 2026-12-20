@@ -106,7 +106,7 @@
   var MODES = ['off', 'all', 'one', 'shuffle'];
   var MODE_INFO = {
     off: {
-      vi: 'Lần lượt', en: 'In order',
+      vi: '', en: '', // chế độ mặc định: không có tên
       icon: '<path d="M7 7h10v3l4-4-4-4v3H5v6h2V7zm10 10H7v-3l-4 4 4 4v-3h12v-6h-2v4z"/>',
       slashed: true
     },
@@ -141,6 +141,14 @@
     return '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">' + m.icon + '</svg>';
   }
 
+  // Lời gợi ý của nút chế độ; chế độ Lần lượt không có tên nên chỉ nói chung là "chế độ phát".
+  function modeTip(mode, lang) {
+    var en = lang === 'en';
+    var m = MODE_INFO[mode];
+    var name = en ? m.en : m.vi;
+    return (en ? 'Play mode' : 'Chế độ phát') + (name ? ': ' + name : '') + (en ? '. Tap to change.' : '. Bấm để đổi.');
+  }
+
   var ICON_PREV = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 6h2v12H6zm3.5 6 8.5 6V6z"/></svg>';
   var ICON_NEXT = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 18l8.5-6L6 6v12zM16 6v12h2V6h-2z"/></svg>';
   var ICON_VOL = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H2v6h4l5 4V5Z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg>';
@@ -166,15 +174,15 @@
           '</span>' +
         '</div>' +
         '<div class="music-controls">' +
-          '<button class="music-ctrl-btn music-ctrl-btn--round music-mode-btn" type="button" id="musicModeBtn" data-mode-now="off">' +
-            '<span class="music-mode-btn__icon" aria-hidden="true">' + modeSvg('off', 'mmPop') + '</span>' +
-          '</button>' +
           '<button class="music-ctrl-btn music-ctrl-btn--round" type="button" id="musicPrevBtn" aria-label="Bài trước" data-aria-vi="Bài trước" data-aria-en="Previous track">' + ICON_PREV + '</button>' +
           '<button class="music-ctrl-btn" type="button" id="musicPlayBtn" aria-pressed="false">' +
             '<span class="music-ctrl-btn__icon" id="musicPlayIcon" aria-hidden="true"></span>' +
             '<span id="musicPlayText">Phát</span>' +
           '</button>' +
           '<button class="music-ctrl-btn music-ctrl-btn--round" type="button" id="musicNextBtn" aria-label="Bài sau" data-aria-vi="Bài sau" data-aria-en="Next track">' + ICON_NEXT + '</button>' +
+          '<button class="music-ctrl-btn music-ctrl-btn--round music-mode-btn" type="button" id="musicModeBtn" data-mode-now="off">' +
+            '<span class="music-mode-btn__icon" aria-hidden="true">' + modeSvg('off', 'mmPop') + '</span>' +
+          '</button>' +
         '</div>' +
         '<div class="music-progress">' +
           '<div class="music-progress__bar" id="musicProgressTrack" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Tiến độ phát" data-aria-vi="Tiến độ phát" data-aria-en="Playback progress">' +
@@ -185,12 +193,12 @@
             '<span id="musicTimeTotal">' + musicGroup.tracks[0].duration + '</span>' +
           '</div>' +
         '</div>' +
-        '<ul class="music-list" id="musicList" role="listbox" aria-label="Danh sách bài hát" data-aria-vi="Danh sách bài hát" data-aria-en="Track list">' +
+        '<ul class="music-list" id="musicList" aria-label="Danh sách bài hát" data-aria-vi="Danh sách bài hát" data-aria-en="Track list">' +
           musicGroup.tracks.map(function (t, idx) {
             var num = (idx + 1 < 10 ? '0' : '') + (idx + 1);
             return (
               '<li>' +
-                '<button class="music-track" type="button" role="option" aria-selected="false" data-track-idx="' + idx + '">' +
+                '<button class="music-track" type="button" data-track-idx="' + idx + '">' +
                   '<span class="music-track__idx" aria-hidden="true">' +
                     '<span class="music-track__num">' + num + '</span>' +
                     '<span class="music-track__bars"><i></i><i></i><i></i></span>' +
@@ -661,7 +669,7 @@
       }
       if (modeBtn) {
         var mi = MODE_INFO[mode];
-        var tip = (lang === 'en' ? 'Play mode: ' : 'Chế độ phát: ') + (lang === 'en' ? mi.en : mi.vi) + (lang === 'en' ? '. Tap to change.' : '. Bấm để đổi.');
+        var tip = modeTip(mode, lang);
         if (modeBtn.getAttribute('data-mode-now') !== mode) {
           modeBtn.setAttribute('data-mode-now', mode);
           if (modeIcon) modeIcon.innerHTML = modeSvg(mode, 'mmPop');
@@ -681,7 +689,7 @@
       trackBtns.forEach(function (btn, idx) {
         var sel = idx === currentIdx;
         btn.classList.toggle('is-selected', sel);
-        btn.setAttribute('aria-selected', sel ? 'true' : 'false');
+        if (sel) btn.setAttribute('aria-current', 'true'); else btn.removeAttribute('aria-current');
       });
       // Đổi bài khi hộp nhạc đang mở (bấm Sau, hết bài...): cuộn danh sách theo bài đang chọn.
       if (lastSelIdx !== currentIdx) {
@@ -857,9 +865,14 @@
       setMode(MODES[(MODES.indexOf(mode) + 1) % MODES.length]);
       var mi = MODE_INFO[mode];
       var text = langNow() === 'en' ? mi.en : mi.vi;
-      if (liveEl) liveEl.textContent = (langNow() === 'en' ? 'Play mode: ' : 'Chế độ phát: ') + text;
+      if (liveEl) liveEl.textContent = text ? (langNow() === 'en' ? 'Play mode: ' : 'Chế độ phát: ') + text : (langNow() === 'en' ? 'Play mode off' : 'Đã tắt chế độ phát');
       if (fromBtn && fromBtn.nodeType === 1) {
         var toast = fromBtn.querySelector('.mode-toast');
+        if (!text) {
+          // Lần lượt không có tên: không hiện dòng nhắc, ẩn dòng nhắc của lần bấm trước.
+          if (toast) { clearTimeout(toast._hide); toast.classList.remove('is-shown'); }
+          return;
+        }
         if (!toast) {
           toast = document.createElement('span');
           toast.className = 'mode-toast';
@@ -1020,6 +1033,7 @@
       cycleMode: cycleMode,
       modes: MODE_INFO,
       modeSvg: modeSvg,
+      modeTip: modeTip,
       isOpen: function () { return isMusicOpen; },
       play: function (id) {
         var idx = -1;
