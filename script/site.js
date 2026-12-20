@@ -16,26 +16,37 @@
       tagVi: 'OST · Tiền truyện Lyra',
       tagEn: 'OST · Lyra Prequel',
       album: 'The Journey of Lyra (Original Soundtrack)'
+    },
+    'other-timeline': {
+      tagVi: 'Dòng thời gian khác',
+      tagEn: 'Another timeline',
+      album: 'ruii9326 - Truyện ngắn'
     }
   };
 
-  function makeTrack(id, title, duration, collection) {
-    return { id: id, title: title, author: 'ruii9326', duration: duration, file: 'audio/' + id + '.mp3', collection: collection || null };
+  var OST_KEY = 'lyra-prequel-ost';
+  var OTHER_KEY = 'other-timeline';
+  var READ_TAG_VI = 'Khuyên dùng khi đọc truyện';
+  var READ_TAG_EN = 'Recommended for reading';
+
+  // read = true: bài được khuyên mở khi đọc truyện (hiện nhãn ở cả đĩa nhạc lẫn hộp nhạc).
+  function makeTrack(id, title, duration, collection, read) {
+    return { id: id, title: title, author: 'ruii9326', duration: duration, file: 'audio/' + id + '.mp3', collection: collection || null, read: !!read };
   }
 
-  var OST = 'lyra-prequel-ost';
+  var OST = OST_KEY;
   var T = {
     valoria: makeTrack('gate-of-valoria', 'Gate of Valoria', '2:15', OST),
-    aurora: makeTrack('aurora-over-the-city', 'Aurora Over the City', '3:39', OST),
-    horizon: makeTrack('beyond-the-pale-horizon', 'Beyond the Pale Horizon', '3:52', OST),
+    aurora: makeTrack('aurora-over-the-city', 'Aurora Over the City', '3:39', OST, true),
+    horizon: makeTrack('beyond-the-pale-horizon', 'Beyond the Pale Horizon', '3:52', OST, true),
     blade: makeTrack('blade-of-the-fallen-star', 'Blade of the Fallen Star', '3:30', OST),
     opus: makeTrack('opus-of-the-ancients', 'Opus of the Ancients', '2:04', OST),
     cham: makeTrack('winds-of-vijaya', 'Winds of Vijaya', '3:32', OST),
     zero: makeTrack('zero-horizon', 'Zero Horizon', '2:13', OST),
     elegy: makeTrack('elegy-of-the-last-century', 'Elegy of the Last Century', '2:43', OST),
-    // Nhạc của các trang đọc: không thuộc OST tiền truyện.
-    opera: makeTrack('lanterns-in-the-deep-night', 'Lanterns in the Deep Night', '2:53'),
-    table: makeTrack('the-chroniclers-quill', 'The Chronicler’s Quill', '2:08')
+    // Nhạc của các trang đọc: thuộc những dòng thời gian khác, không phải OST tiền truyện.
+    opera: makeTrack('lanterns-in-the-deep-night', 'Lanterns in the Deep Night', '2:53', OTHER_KEY, true),
+    table: makeTrack('the-chroniclers-quill', 'The Chronicler’s Quill', '2:08', OTHER_KEY, true)
   };
 
   var MUSIC_GROUPS = {
@@ -75,10 +86,43 @@
   var musicLabelEn = page.musicLabelEn || musicGroup.labelEn;
   var audioBase = resolveAudioBase();
 
-  function collectionTag(track) {
+  var ICON_BOOK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>';
+
+  // Nhãn của một bài: dòng nhạc (OST / dòng thời gian khác) và nhãn khuyên đọc. Dữ liệu chung với đĩa nhạc.
+  function trackTags(track) {
+    var out = '';
     var c = MUSIC_COLLECTIONS[track.collection];
-    if (!c) return '';
-    return '<span class="music-track__tag" data-i18n data-vi="' + c.tagVi + '" data-en="' + c.tagEn + '">' + c.tagVi + '</span>';
+    if (c) out += '<span class="music-track__tag" data-i18n data-vi="' + c.tagVi + '" data-en="' + c.tagEn + '">' + c.tagVi + '</span>';
+    if (track.read) {
+      out += '<span class="music-track__tag music-track__tag--read">' + ICON_BOOK +
+        '<span data-i18n data-vi="' + READ_TAG_VI + '" data-en="' + READ_TAG_EN + '">' + READ_TAG_VI + '</span></span>';
+    }
+    return out;
+  }
+
+  // Ba chế độ phát. Mỗi lúc chỉ chọn một; mặc định là vòng lặp cả danh sách.
+  var MODES = ['one', 'all', 'shuffle'];
+  var MODE_INFO = {
+    one: {
+      vi: 'Lặp 1 bài', en: 'Repeat 1',
+      icon: '<path d="M17 2l4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14"/><path d="M7 22l-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/><path d="M11 10h1.5v5"/><path d="M11 15h3"/>'
+    },
+    all: {
+      vi: 'Vòng lặp', en: 'Loop',
+      icon: '<path d="M17 2l4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14"/><path d="M7 22l-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/>'
+    },
+    shuffle: {
+      vi: 'Ngẫu nhiên', en: 'Shuffle',
+      icon: '<path d="M2 18h1.4c1.3 0 2.5-.6 3.3-1.7l6.1-8.6c.7-1.1 2-1.7 3.3-1.7H22"/><path d="m18 2 4 4-4 4"/><path d="M2 6h1.9c1.5 0 2.9.9 3.6 2.2"/><path d="M22 18h-5.9c-1.3 0-2.6-.7-3.3-1.8l-.5-.8"/><path d="m18 14 4 4-4 4"/>'
+    }
+  };
+
+  function modeButton(mode) {
+    var m = MODE_INFO[mode];
+    return '<button class="music-ctrl-btn music-mode-btn" type="button" data-music-mode="' + mode + '" aria-pressed="false">' +
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + m.icon + '</svg>' +
+      '<span data-i18n data-vi="' + m.vi + '" data-en="' + m.en + '">' + m.vi + '</span>' +
+    '</button>';
   }
 
   // Gắn trình phát nhạc vào thanh công cụ trước khi áp dụng ngôn ngữ.
@@ -105,14 +149,9 @@
             '<span class="music-ctrl-btn__icon" id="musicPlayIcon" aria-hidden="true"></span>' +
             '<span id="musicPlayText">Phát</span>' +
           '</button>' +
-          '<button class="music-ctrl-btn" type="button" id="musicRepeatBtn" aria-pressed="false">' +
-            '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
-              '<path d="M17 2l4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14"/>' +
-              '<path d="M7 22l-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/>' +
-              '<path d="M11 10h1.5v5"/><path d="M11 15h3"/>' +
-            '</svg>' +
-            '<span data-i18n data-vi="Lặp 1 bài" data-en="Repeat 1">Lặp 1 bài</span>' +
-          '</button>' +
+          '<div class="music-modes" role="group" aria-label="Chế độ phát" data-aria-vi="Chế độ phát" data-aria-en="Playback mode">' +
+            modeButton('one') + modeButton('all') + modeButton('shuffle') +
+          '</div>' +
         '</div>' +
         '<div class="music-progress">' +
           '<div class="music-progress__bar" id="musicProgressTrack" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Tiến độ phát" data-aria-vi="Tiến độ phát" data-aria-en="Playback progress">' +
@@ -136,7 +175,7 @@
                     '<span class="music-track__title">' + t.title + '</span>' +
                     '<span class="music-track__meta">' +
                       '<span class="music-track__author">' + (t.author || 'ruii9326') + '</span>' +
-                      collectionTag(t) +
+                      trackTags(t) +
                     '</span>' +
                   '</span>' +
                   '<span class="music-track__dur">' + t.duration + '</span>' +
@@ -373,7 +412,7 @@
     var playBtn = document.getElementById('musicPlayBtn');
     var playIcon = document.getElementById('musicPlayIcon');
     var playText = document.getElementById('musicPlayText');
-    var repeatBtn = document.getElementById('musicRepeatBtn');
+    var modeBtns = [].slice.call(popover.querySelectorAll('[data-music-mode]'));
     var badgeText = document.getElementById('musicBadgeText');
     var listEl = document.getElementById('musicList');
     var trackBtns = listEl ? [].slice.call(listEl.querySelectorAll('.music-track')) : [];
@@ -386,7 +425,8 @@
     if (!dock || !fab || !popover || !musicGroup.tracks.length) return;
 
     var KEY_ENABLED = 'ruii9326-music';
-    var KEY_REPEAT = 'ruii9326-music-repeat';
+    var KEY_REPEAT = 'ruii9326-music-repeat'; // khóa cũ (chỉ có Lặp 1 bài), còn đọc để giữ lựa chọn của người nghe
+    var KEY_MODE = 'ruii9326-music-mode';
     var KEY_VOL = 'ruii9326-music-vol';
     var KEY_TRACK = 'ruii9326-music-track-' + musicGroupKey;
     var KEY_POS = 'ruii9326-music-pos';
@@ -401,7 +441,10 @@
     dock.appendChild(audio);
 
     var enabled = true;
-    var repeatOne = false;
+    var mode = 'all';
+    var shuffleOrder = null;
+    var shufflePos = 0;
+    var shuffleTrail = []; // các bài đã nghe ở chế độ ngẫu nhiên, để nút Bài trước quay lại đúng bài vừa qua
     var targetVol = 0.3;
     var currentIdx = 0;
     var awaitingGesture = false;
@@ -422,7 +465,9 @@
     try {
       var savedEnabled = localStorage.getItem(KEY_ENABLED);
       enabled = savedEnabled !== 'off';
-      repeatOne = localStorage.getItem(KEY_REPEAT) === 'one';
+      var savedMode = localStorage.getItem(KEY_MODE);
+      if (MODES.indexOf(savedMode) !== -1) mode = savedMode;
+      else if (localStorage.getItem(KEY_REPEAT) === 'one') mode = 'one';
       var savedVol = parseFloat(localStorage.getItem(KEY_VOL));
       if (!isNaN(savedVol) && savedVol >= 0 && savedVol <= 1) targetVol = savedVol;
       var savedId = localStorage.getItem(KEY_TRACK);
@@ -489,7 +534,7 @@
     }
 
     function syncLoop() {
-      audio.loop = !!(repeatOne || musicGroup.tracks.length === 1);
+      audio.loop = !!(mode === 'one' || musicGroup.tracks.length === 1);
     }
 
     function resolveAssetUrl(rel) {
@@ -580,10 +625,11 @@
         playBtn.classList.toggle('is-active', activeAttempt);
         playBtn.setAttribute('aria-pressed', enabled ? 'true' : 'false');
       }
-      if (repeatBtn) {
-        repeatBtn.classList.toggle('is-active', repeatOne);
-        repeatBtn.setAttribute('aria-pressed', repeatOne ? 'true' : 'false');
-      }
+      modeBtns.forEach(function (btn) {
+        var on = btn.getAttribute('data-music-mode') === mode;
+        btn.classList.toggle('is-active', on);
+        btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
       if (badgeText) {
         if (errored) badgeText.textContent = lang === 'en' ? 'Error' : 'Lỗi tải';
         else if (playing) badgeText.textContent = lang === 'en' ? 'Playing' : 'Đang phát';
@@ -703,6 +749,60 @@
       syncUI();
     }
 
+    // Xếp thứ tự ngẫu nhiên: mỗi bài vang lên một lần rồi mới xáo lại, bài mở đầu vòng sau không trùng bài vừa hết.
+    function buildShuffle(first, avoid) {
+      var n = musicGroup.tracks.length, order = [], i, j, t;
+      for (i = 0; i < n; i++) order.push(i);
+      for (i = n - 1; i > 0; i--) {
+        j = Math.floor(Math.random() * (i + 1));
+        t = order[i]; order[i] = order[j]; order[j] = t;
+      }
+      if (first >= 0) {
+        order.splice(order.indexOf(first), 1);
+        order.unshift(first);
+      } else if (avoid >= 0 && n > 1 && order[0] === avoid) {
+        t = order[0]; order[0] = order[1]; order[1] = t;
+      }
+      shuffleOrder = order;
+      shufflePos = 0;
+    }
+
+    // Chỉ số bài kế tiếp (dir = 1) hoặc bài trước (dir = -1) theo chế độ đang chọn.
+    function pickIndex(dir) {
+      var n = musicGroup.tracks.length;
+      if (n < 2) return currentIdx;
+      if (mode !== 'shuffle') return (currentIdx + dir + n) % n;
+      if (!shuffleOrder || shuffleOrder.length !== n || shuffleOrder[shufflePos] !== currentIdx) buildShuffle(currentIdx, -1);
+      if (dir < 0 && shuffleTrail.length) {
+        var back = shuffleTrail.pop();
+        shufflePos = shuffleOrder.indexOf(back);
+        return back;
+      }
+      if (dir > 0) {
+        shuffleTrail.push(currentIdx);
+        if (shuffleTrail.length > 60) shuffleTrail.shift();
+      }
+      var p = shufflePos + dir;
+      if (p >= n) { buildShuffle(-1, currentIdx); return shuffleOrder[0]; }
+      if (p < 0) p = n - 1;
+      shufflePos = p;
+      return shuffleOrder[p];
+    }
+
+    function setMode(next) {
+      if (MODES.indexOf(next) === -1) return;
+      mode = next;
+      try { localStorage.setItem(KEY_MODE, mode); } catch (e) {}
+      shuffleTrail = [];
+      if (mode === 'shuffle') buildShuffle(currentIdx, -1);
+      syncUI();
+    }
+    // Chạm vào chế độ đang bật (Lặp 1 bài, Ngẫu nhiên) thì quay về vòng lặp thường.
+    function chooseMode(next) {
+      if (next === mode && next !== 'all') next = 'all';
+      setMode(next);
+    }
+
     function loadTrack(idx, autoPlay, resumeTime) {
       currentIdx = ((idx % musicGroup.tracks.length) + musicGroup.tracks.length) % musicGroup.tracks.length;
       var track = musicGroup.tracks[currentIdx];
@@ -776,11 +876,11 @@
     });
     audio.addEventListener('ended', function () {
       if (!enabled) { syncUI(); return; }
-      if (repeatOne || musicGroup.tracks.length === 1) {
+      if (mode === 'one' || musicGroup.tracks.length === 1) {
         audio.currentTime = 0;
         startPlayback();
       } else {
-        loadTrack(currentIdx + 1, true, 0);
+        loadTrack(pickIndex(1), true, 0);
       }
     });
 
@@ -794,13 +894,13 @@
       bindMediaAction('previoustrack', function () {
         enabled = true;
         try { localStorage.setItem(KEY_ENABLED, 'on'); } catch (e) {}
-        if (musicGroup.tracks.length > 1) loadTrack(currentIdx - 1, true, 0);
+        if (musicGroup.tracks.length > 1) loadTrack(pickIndex(-1), true, 0);
         else { audio.currentTime = 0; startPlayback(); }
       });
       bindMediaAction('nexttrack', function () {
         enabled = true;
         try { localStorage.setItem(KEY_ENABLED, 'on'); } catch (e) {}
-        if (musicGroup.tracks.length > 1) loadTrack(currentIdx + 1, true, 0);
+        if (musicGroup.tracks.length > 1) loadTrack(pickIndex(1), true, 0);
         else { audio.currentTime = 0; startPlayback(); }
       });
       bindMediaAction('seekto', function (details) {
@@ -817,7 +917,7 @@
     function isActive() { return enabled && !loadError && !audio.error && !audio.paused && !audio.ended; }
     function announceMusic() {
       var t = musicGroup.tracks[currentIdx];
-      document.dispatchEvent(new CustomEvent('ruii9326:music', { detail: { id: t.id, playing: isActive() } }));
+      document.dispatchEvent(new CustomEvent('ruii9326:music', { detail: { id: t.id, playing: isActive(), mode: mode } }));
     }
     function forceEnabled() {
       enabled = true;
@@ -825,7 +925,15 @@
     }
     window.RUII9326.music = {
       audio: audio,
-      state: function () { var t = musicGroup.tracks[currentIdx]; return { id: t.id, playing: isActive() }; },
+      state: function () { var t = musicGroup.tracks[currentIdx]; return { id: t.id, playing: isActive(), mode: mode }; },
+      // Nhãn và tác giả của một bài, lấy từ cùng bảng dữ liệu với hộp nhạc.
+      info: function (id) {
+        var found = null;
+        musicGroup.tracks.forEach(function (t) { if (t.id === id) found = t; });
+        if (!found) return null;
+        return { id: found.id, title: found.title, author: found.author || 'ruii9326', collection: found.collection, read: !!found.read, ost: found.collection === OST_KEY, other: found.collection === OTHER_KEY };
+      },
+      chooseMode: chooseMode,
       play: function (id) {
         var idx = -1;
         musicGroup.tracks.forEach(function (t, i) { if (t.id === id) idx = i; });
@@ -835,7 +943,7 @@
         loadTrack(idx, true, 0);
       },
       toggle: function () { setMusicEnabled(!isActive(), true); },
-      step: function (d) { forceEnabled(); loadTrack(currentIdx + d, true, 0); },
+      step: function (d) { forceEnabled(); loadTrack(pickIndex(d), true, 0); },
       seek: function (ratio) {
         var dur = isFinite(audio.duration) && audio.duration > 0 ? audio.duration : 0;
         if (dur) { audio.currentTime = clamp(ratio, 0, 1) * dur; updateProgress(); }
@@ -873,7 +981,8 @@
       var time = 0;
       try {
         enabled = localStorage.getItem(KEY_ENABLED) !== 'off';
-        repeatOne = localStorage.getItem(KEY_REPEAT) === 'one';
+        var m = localStorage.getItem(KEY_MODE);
+        if (MODES.indexOf(m) !== -1) mode = m;
         var vol = parseFloat(localStorage.getItem(KEY_VOL));
         if (!isNaN(vol) && vol >= 0 && vol <= 1) targetVol = vol;
         var id = localStorage.getItem(KEY_TRACK);
@@ -913,13 +1022,9 @@
       });
     }
 
-    if (repeatBtn) {
-      repeatBtn.addEventListener('click', function () {
-        repeatOne = !repeatOne;
-        try { localStorage.setItem(KEY_REPEAT, repeatOne ? 'one' : 'list'); } catch (e) {}
-        syncUI();
-      });
-    }
+    modeBtns.forEach(function (btn) {
+      btn.addEventListener('click', function () { chooseMode(btn.getAttribute('data-music-mode')); });
+    });
 
     trackBtns.forEach(function (btn, idx) {
       btn.addEventListener('click', function () {

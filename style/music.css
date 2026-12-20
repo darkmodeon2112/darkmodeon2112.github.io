@@ -99,6 +99,7 @@
 }
 .stage__title { margin: 0; font-size: clamp(1.75rem, 4.2vw, 2.5rem); line-height: 1.12; text-wrap: balance; }
 .stage__eyebrow { margin-block-end: .4rem; }
+.stage__author { margin: .35rem 0 0; color: var(--color-ink-soft); font: 600 .82rem/1.2 var(--font-body); letter-spacing: .02em; }
 .stage__tags { display: flex; flex-wrap: wrap; gap: .45rem; margin: .8rem 0 0; }
 
 /* Đĩa than có vòng viền đồng tâm và cần gạt hạ xuống khi phát */
@@ -262,6 +263,27 @@
 .ctl--main svg { width: 1.4rem; height: 1.4rem; }
 .ctl--main .i-pause, .stage.is-playing .ctl--main .i-play { display: none; }
 .stage.is-playing .ctl--main .i-pause { display: block; }
+/* Ba chế độ phát dưới hàng nút điều khiển */
+.stage__modes { display: flex; flex-wrap: wrap; gap: .45rem; margin-top: .95rem; }
+.mode-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  height: 2rem;
+  padding: 0 .85rem;
+  border: 1px solid var(--color-rule);
+  border-radius: var(--radius-pill);
+  background: color-mix(in srgb, var(--paper-tint) 42%, var(--paper-raised));
+  color: var(--color-ink-soft);
+  font: 700 .72rem/1 var(--font-body);
+  cursor: pointer;
+  transition: background-color var(--dur-short) ease, border-color var(--dur-short) ease, color var(--dur-short) ease, transform var(--dur-short) ease;
+}
+.mode-btn svg { width: .9rem; height: .9rem; flex: none; }
+.mode-btn:hover { border-color: var(--color-accent-border); background: var(--amber-soft-bg); color: var(--color-accent); }
+.mode-btn:active { transform: scale(.96); }
+.mode-btn.is-active, .mode-btn.is-active:hover { border-color: transparent; background: var(--color-accent); color: var(--accent-ink); }
+.mode-btn:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 3px; }
 .ctl:focus-visible, .track__btn:focus-visible, .stage__seek input:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 3px; }
 
 /* ---------- Danh sách bài: đường chấm dẫn như mục lục sách ---------- */
@@ -328,7 +350,7 @@
 @media (max-width: 34rem) {
   .stage { grid-template-columns: 1fr; justify-items: center; text-align: center; }
   .stage__body { width: 100%; }
-  .stage__tags, .stage__controls { justify-content: center; }
+  .stage__tags, .stage__controls, .stage__modes { justify-content: center; }
   .stage__eyebrow::after { background: linear-gradient(90deg, transparent, var(--orn-line), transparent); }
   .track__btn { gap: .75rem; padding-inline: .8rem; }
 }
@@ -337,4 +359,5 @@
   .arm { transition: none; }
   .track__bars i { animation: none; transform: scaleY(.7); }
   .track__btn { transition: none; }
+  .mode-btn { transition: none; }
 }

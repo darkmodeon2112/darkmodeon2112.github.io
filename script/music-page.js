@@ -10,6 +10,8 @@
   var root = document.documentElement;
   var rows = Array.prototype.slice.call(document.querySelectorAll('.track'));
   var title = document.getElementById('stageTitle');
+  var author = document.getElementById('stageAuthor');
+  var modeBtns = Array.prototype.slice.call(document.querySelectorAll('.stage__modes [data-music-mode]'));
   var tagOst = document.getElementById('tagOst');
   var tagOther = document.getElementById('tagOther');
   var tagRead = document.getElementById('tagRead');
@@ -41,13 +43,21 @@
       if (on) current = row;
     });
     if (current) {
-      title.textContent = current.querySelector('.track__title').textContent;
-      var other = current.getAttribute('data-kind') === 'other';
+      // Tên, tác giả và nhãn lấy từ cùng bảng dữ liệu với hộp nhạc, để hai nơi luôn khớp nhau.
+      var info = api.info ? api.info(state.id) : null;
+      title.textContent = info ? info.title : current.querySelector('.track__title').textContent;
+      if (author) author.textContent = info ? info.author : 'ruii9326';
+      var other = info ? !info.ost : current.getAttribute('data-kind') === 'other';
       tagOst.hidden = other;
       tagOther.hidden = !other;
-      tagRead.hidden = !current.hasAttribute('data-read');
+      tagRead.hidden = info ? !info.read : !current.hasAttribute('data-read');
       if (!audio.duration || !isFinite(audio.duration)) timeTotal.textContent = current.querySelector('.track__time').textContent;
     }
+    modeBtns.forEach(function (btn) {
+      var on = btn.getAttribute('data-music-mode') === state.mode;
+      btn.classList.toggle('is-active', on);
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
     stage.classList.toggle('is-playing', !!state.playing);
     if (state.playing) setLabel(playBtn, 'Tạm dừng', 'Pause'); else setLabel(playBtn, 'Phát', 'Play');
   }
@@ -70,6 +80,9 @@
     row.querySelector('.track__btn').addEventListener('click', function () { api.play(row.getAttribute('data-track')); });
   });
   playBtn.addEventListener('click', function () { api.toggle(); });
+  modeBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () { api.chooseMode(btn.getAttribute('data-music-mode')); });
+  });
   document.getElementById('ctlPrev').addEventListener('click', function () { api.step(-1); });
   document.getElementById('ctlNext').addEventListener('click', function () { api.step(1); });
 

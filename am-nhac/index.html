@@ -22,11 +22,11 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="../style/fonts.css?v=20261206-4">
 <link rel="stylesheet" href="../tokens.css?v=20261206-10">
-<link rel="stylesheet" href="../style/site.css?v=20261220-1">
+<link rel="stylesheet" href="../style/site.css?v=20261220-2">
 <link rel="stylesheet" href="../style/home.css?v=20261219-3">
 <link rel="stylesheet" href="../style/ornament.css?v=20261219-1">
 <link rel="stylesheet" href="../style/map.css?v=20261219-1">
-<link rel="stylesheet" href="../style/music.css?v=20261220-3">
+<link rel="stylesheet" href="../style/music.css?v=20261220-4">
 </head>
 <body class="page-sub page-music">
 
@@ -101,6 +101,7 @@
       <div class="stage__body">
         <p class="eyebrow stage__eyebrow" data-i18n data-vi="Đang chọn" data-en="Selected">Đang chọn</p>
         <h2 class="stage__title" id="stageTitle">Blade of the Fallen Star</h2>
+        <p class="stage__author" id="stageAuthor">ruii9326</p>
         <p class="stage__tags">
           <span class="mtag" id="tagOst" data-i18n data-vi="OST · Tiền truyện Lyra" data-en="OST · Lyra Prequel">OST · Tiền truyện Lyra</span>
           <span class="mtag" id="tagOther" hidden data-i18n data-vi="Dòng thời gian khác" data-en="Another timeline">Dòng thời gian khác</span>
@@ -114,6 +115,11 @@
           <button class="ctl" type="button" id="ctlPrev" aria-label="Bài trước" data-aria-vi="Bài trước" data-aria-en="Previous track"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 5.5v13M20 6.2v11.6a.8.8 0 0 1-1.25.66L10.2 12.66a.8.8 0 0 1 0-1.32l8.55-5.8A.8.8 0 0 1 20 6.2Z"/></svg></button>
           <button class="ctl ctl--main" type="button" id="ctlPlay" aria-label="Phát" data-aria-vi="Phát" data-aria-en="Play"><svg class="i-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5Z"/></svg><svg class="i-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4.2" height="14" rx="1.2"/><rect x="13.8" y="5" width="4.2" height="14" rx="1.2"/></svg></button>
           <button class="ctl" type="button" id="ctlNext" aria-label="Bài sau" data-aria-vi="Bài sau" data-aria-en="Next track"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 5.5v13M4 6.2v11.6a.8.8 0 0 0 1.25.66l8.55-5.8a.8.8 0 0 0 0-1.32L5.25 5.54A.8.8 0 0 0 4 6.2Z"/></svg></button>
+        </div>
+        <div class="stage__modes" role="group" aria-label="Chế độ phát" data-aria-vi="Chế độ phát" data-aria-en="Playback mode">
+          <button class="mode-btn" type="button" data-music-mode="one" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 2l4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14"/><path d="M7 22l-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/><path d="M11 10h1.5v5"/><path d="M11 15h3"/></svg><span data-i18n data-vi="Lặp 1 bài" data-en="Repeat 1">Lặp 1 bài</span></button>
+          <button class="mode-btn" type="button" data-music-mode="all" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 2l4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14"/><path d="M7 22l-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/></svg><span data-i18n data-vi="Vòng lặp" data-en="Loop">Vòng lặp</span></button>
+          <button class="mode-btn" type="button" data-music-mode="shuffle" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 18h1.4c1.3 0 2.5-.6 3.3-1.7l6.1-8.6c.7-1.1 2-1.7 3.3-1.7H22"/><path d="m18 2 4 4-4 4"/><path d="M2 6h1.9c1.5 0 2.9.9 3.6 2.2"/><path d="M22 18h-5.9c-1.3 0-2.6-.7-3.3-1.8l-.5-.8"/><path d="m18 14 4 4-4 4"/></svg><span data-i18n data-vi="Ngẫu nhiên" data-en="Shuffle">Ngẫu nhiên</span></button>
         </div>
       </div>
     </div>
@@ -257,8 +263,8 @@
   };
 </script>
 <script src="../script/map.js?v=20261220-1"></script>
-<script src="../script/site.js?v=20261220-2"></script>
-<script src="../script/music-page.js?v=20261220-2" defer></script>
+<script src="../script/site.js?v=20261220-3"></script>
+<script src="../script/music-page.js?v=20261220-3" defer></script>
 <script src="../script/leaves.js?v=20261220-6" defer></script>
 </body>
 </html>
