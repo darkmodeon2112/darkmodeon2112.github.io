@@ -760,9 +760,11 @@
   }
 
   document.addEventListener('click', function (e) {
-    if (displayMenuWrap && !displayMenuWrap.contains(e.target)) {
-      closeDisplayPopover();
-    }
+    if (!displayMenuWrap) return;
+    // Dùng đường đi của sự kiện: nút bên trong có thể đã tự thay biểu tượng nên e.target không còn nằm trong trang.
+    var path = typeof e.composedPath === 'function' ? e.composedPath() : null;
+    var inside = path && path.length ? path.indexOf(displayMenuWrap) !== -1 : displayMenuWrap.contains(e.target);
+    if (!inside) closeDisplayPopover();
   });
 
   if (tocCloseBtn) tocCloseBtn.addEventListener('click', closeDrawer);

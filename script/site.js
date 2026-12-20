@@ -141,6 +141,16 @@
     return '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">' + m.icon + '</svg>';
   }
 
+  // Cú bấm có nằm trong phần tử el không? Dùng đường đi của sự kiện được ghi lại lúc bấm, vì khi bấm
+  // các nút tự thay biểu tượng bên trong (chế độ phát, tắt tiếng...) thì phần tử vừa được bấm đã bị gỡ
+  // khỏi trang trước khi tới bộ lắng nghe "bấm ra ngoài", và el.contains(e.target) sẽ sai.
+  function clickedInside(e, el) {
+    if (!el) return false;
+    var path = typeof e.composedPath === 'function' ? e.composedPath() : null;
+    if (path && path.length) return path.indexOf(el) !== -1;
+    return !!(e.target && el.contains(e.target));
+  }
+
   // Lời gợi ý của nút chế độ; chế độ Lần lượt không có tên nên chỉ nói chung là "chế độ phát".
   function modeTip(mode, lang) {
     var en = lang === 'en';
@@ -409,7 +419,7 @@
 
     document.addEventListener('click', function (e) {
       if (!menu.classList.contains('open')) return;
-      if (!toggle.contains(e.target) && (!popover || !popover.contains(e.target))) closeMenu();
+      if (!clickedInside(e, toggle) && !clickedInside(e, popover)) closeMenu();
     });
 
     document.addEventListener('keydown', function (e) {
@@ -752,7 +762,7 @@
     }
     function onFirstGesture(e) {
       if (!enabled || !awaitingGesture) { detachGestureResume(); return; }
-      if (e.target && e.target.closest && e.target.closest('#musicPopover')) return;
+      if (clickedInside(e, popover)) return;
       detachGestureResume();
       startPlayback();
     }
@@ -1103,7 +1113,7 @@
 
     document.addEventListener('click', function (e) {
       if (!dock.classList.contains('open')) return;
-      if (!fab.contains(e.target) && !popover.contains(e.target)) closeMusic();
+      if (!clickedInside(e, fab) && !clickedInside(e, popover)) closeMusic();
     });
 
     document.addEventListener('keydown', function (e) {
