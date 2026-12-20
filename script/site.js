@@ -100,10 +100,15 @@
     return out;
   }
 
-  // Ba chế độ phát, đổi vòng quanh bằng một nút duy nhất: Vòng lặp → Lặp 1 bài → Ngẫu nhiên → Vòng lặp.
+  // Bốn chế độ phát, đổi vòng quanh bằng một nút duy nhất: Lần lượt → Vòng lặp → Lặp 1 bài → Ngẫu nhiên → Lần lượt.
+  // Lần lượt là mặc định: phát hết danh sách thì dừng.
   // Biểu tượng kiểu Material (đặc, nét tròn), tô theo màu chữ của nút.
-  var MODES = ['all', 'one', 'shuffle'];
+  var MODES = ['off', 'all', 'one', 'shuffle'];
   var MODE_INFO = {
+    off: {
+      vi: 'Lần lượt', en: 'In order',
+      icon: '<path d="M3 10h11v2H3zm0-4h11v2H3zm0 8h7v2H3zm13-1v8l6-4z"/>'
+    },
     all: {
       vi: 'Vòng lặp', en: 'Loop',
       icon: '<path d="M7 7h10v3l4-4-4-4v3H5v6h2V7zm10 10H7v-3l-4 4 4 4v-3h12v-6h-2v4z"/>'
@@ -146,9 +151,9 @@
             '<span class="music-ctrl-btn__icon" id="musicPlayIcon" aria-hidden="true"></span>' +
             '<span id="musicPlayText">Phát</span>' +
           '</button>' +
-          '<button class="music-ctrl-btn music-mode-btn" type="button" id="musicModeBtn" data-mode-now="all">' +
-            '<span class="music-mode-btn__icon" aria-hidden="true">' + modeSvg('all') + '</span>' +
-            '<span class="music-mode-btn__label" data-i18n data-vi="' + MODE_INFO.all.vi + '" data-en="' + MODE_INFO.all.en + '">' + MODE_INFO.all.vi + '</span>' +
+          '<button class="music-ctrl-btn music-mode-btn" type="button" id="musicModeBtn" data-mode-now="off">' +
+            '<span class="music-mode-btn__icon" aria-hidden="true">' + modeSvg('off') + '</span>' +
+            '<span class="music-mode-btn__label" data-i18n data-vi="' + MODE_INFO.off.vi + '" data-en="' + MODE_INFO.off.en + '">' + MODE_INFO.off.vi + '</span>' +
           '</button>' +
         '</div>' +
         '<div class="music-progress">' +
@@ -441,7 +446,7 @@
     dock.appendChild(audio);
 
     var enabled = true;
-    var mode = 'all';
+    var mode = 'off';
     var shuffleOrder = null;
     var shufflePos = 0;
     var shuffleTrail = []; // các bài đã nghe ở chế độ ngẫu nhiên, để nút Bài trước quay lại đúng bài vừa qua
@@ -534,7 +539,7 @@
     }
 
     function syncLoop() {
-      audio.loop = !!(mode === 'one' || musicGroup.tracks.length === 1);
+      audio.loop = !!(mode === 'one' || (mode !== 'off' && musicGroup.tracks.length === 1));
     }
 
     function resolveAssetUrl(rel) {
@@ -633,7 +638,7 @@
           if (modeLabel) { modeLabel.setAttribute('data-vi', mi.vi); modeLabel.setAttribute('data-en', mi.en); }
         }
         if (modeLabel) modeLabel.textContent = lang === 'en' ? mi.en : mi.vi;
-        modeBtn.classList.toggle('is-active', mode !== 'all');
+        modeBtn.classList.toggle('is-active', mode !== 'off');
         modeBtn.setAttribute('aria-label', (lang === 'en' ? 'Play mode: ' : 'Chế độ phát: ') + (lang === 'en' ? mi.en : mi.vi) + (lang === 'en' ? '. Tap to change.' : '. Bấm để đổi.'));
       }
       if (badgeText) {
@@ -881,9 +886,15 @@
     });
     audio.addEventListener('ended', function () {
       if (!enabled) { syncUI(); return; }
-      if (mode === 'one' || musicGroup.tracks.length === 1) {
+      var n = musicGroup.tracks.length;
+      if (mode === 'one' || (mode !== 'off' && n === 1)) {
         audio.currentTime = 0;
         startPlayback();
+      } else if (mode === 'off' && currentIdx === n - 1) {
+        // Hết danh sách: nhạc dừng, danh sách quay về bài đầu để lần sau bấm Phát nghe lại từ đầu.
+        enabled = false;
+        try { localStorage.setItem(KEY_ENABLED, 'off'); } catch (e) {}
+        loadTrack(0, false, 0);
       } else {
         loadTrack(pickIndex(1), true, 0);
       }

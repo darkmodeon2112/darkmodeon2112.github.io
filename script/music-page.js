@@ -13,7 +13,6 @@
   var author = document.getElementById('stageAuthor');
   var modeBtn = document.getElementById('ctlMode');
   var modeIcon = modeBtn.querySelector('.mode-btn__icon');
-  var modeLabel = modeBtn.querySelector('.mode-btn__label');
   var tagOst = document.getElementById('tagOst');
   var tagOther = document.getElementById('tagOther');
   var tagRead = document.getElementById('tagRead');
@@ -55,19 +54,18 @@
       tagRead.hidden = info ? !info.read : !current.hasAttribute('data-read');
       if (!audio.duration || !isFinite(audio.duration)) timeTotal.textContent = current.querySelector('.track__time').textContent;
     }
-    var mode = state.mode || 'all';
+    var mode = state.mode || 'off';
     var mi = api.modes && api.modes[mode];
     if (mi) {
       if (modeBtn.getAttribute('data-mode-now') !== mode) {
         modeBtn.setAttribute('data-mode-now', mode);
         modeIcon.innerHTML = api.modeSvg(mode);
-        modeLabel.setAttribute('data-vi', mi.vi);
-        modeLabel.setAttribute('data-en', mi.en);
       }
       var en = root.lang === 'en';
-      modeLabel.textContent = en ? mi.en : mi.vi;
-      modeBtn.classList.toggle('is-active', mode !== 'all');
-      modeBtn.setAttribute('aria-label', (en ? 'Play mode: ' : 'Chế độ phát: ') + (en ? mi.en : mi.vi) + (en ? '. Tap to change.' : '. Bấm để đổi.'));
+      var tip = (en ? 'Play mode: ' : 'Chế độ phát: ') + (en ? mi.en : mi.vi) + (en ? '. Tap to change.' : '. Bấm để đổi.');
+      modeBtn.classList.toggle('is-active', mode !== 'off');
+      modeBtn.setAttribute('aria-label', tip);
+      modeBtn.setAttribute('title', tip);
     }
     stage.classList.toggle('is-playing', !!state.playing);
     if (state.playing) setLabel(playBtn, 'Tạm dừng', 'Pause'); else setLabel(playBtn, 'Phát', 'Play');
