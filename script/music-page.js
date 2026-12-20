@@ -11,7 +11,8 @@
   var rows = Array.prototype.slice.call(document.querySelectorAll('.track'));
   var title = document.getElementById('stageTitle');
   var tagOst = document.getElementById('tagOst');
-  var tagStory = document.getElementById('tagStory');
+  var tagOther = document.getElementById('tagOther');
+  var tagRead = document.getElementById('tagRead');
   var seek = document.getElementById('seek');
   var timeNow = document.getElementById('timeNow');
   var timeTotal = document.getElementById('timeTotal');
@@ -41,9 +42,10 @@
     });
     if (current) {
       title.textContent = current.querySelector('.track__title').textContent;
-      var story = current.getAttribute('data-kind') === 'story';
-      tagOst.hidden = story;
-      tagStory.hidden = !story;
+      var other = current.getAttribute('data-kind') === 'other';
+      tagOst.hidden = other;
+      tagOther.hidden = !other;
+      tagRead.hidden = !current.hasAttribute('data-read');
       if (!audio.duration || !isFinite(audio.duration)) timeTotal.textContent = current.querySelector('.track__time').textContent;
     }
     stage.classList.toggle('is-playing', !!state.playing);
@@ -59,7 +61,10 @@
       seek.value = 0;
     }
     if (!dragging) timeNow.textContent = fmt(audio.currentTime);
+    paintSeek();
   }
+
+  function paintSeek() { seek.style.setProperty('--p', (seek.value / 10) + '%'); }
 
   rows.forEach(function (row) {
     row.querySelector('.track__btn').addEventListener('click', function () { api.play(row.getAttribute('data-track')); });
@@ -72,6 +77,7 @@
     dragging = true;
     var dur = isFinite(audio.duration) && audio.duration > 0 ? audio.duration : 0;
     timeNow.textContent = fmt((seek.value / 1000) * dur);
+    paintSeek();
   });
   seek.addEventListener('change', function () { api.seek(seek.value / 1000); dragging = false; });
 
