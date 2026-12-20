@@ -558,6 +558,11 @@
     window.RUII9326.closeMusicMenu = closeMusic;
 
     function syncUI() {
+      syncUIInner();
+      announceMusic();
+    }
+
+    function syncUIInner() {
       var lang = langNow();
       var errored = loadError || !!audio.error;
       var activeAttempt = enabled && !errored && !audio.paused && !audio.ended;
@@ -807,6 +812,35 @@
         syncMediaPosition();
       });
     }
+
+    // ----- Cầu nối cho trang Âm nhạc (am-nhac/): điều khiển cùng một trình phát với nút Nhạc -----
+    function isActive() { return enabled && !loadError && !audio.error && !audio.paused && !audio.ended; }
+    function announceMusic() {
+      var t = musicGroup.tracks[currentIdx];
+      document.dispatchEvent(new CustomEvent('ruii9326:music', { detail: { id: t.id, playing: isActive() } }));
+    }
+    function forceEnabled() {
+      enabled = true;
+      try { localStorage.setItem(KEY_ENABLED, 'on'); } catch (e) {}
+    }
+    window.RUII9326.music = {
+      audio: audio,
+      state: function () { var t = musicGroup.tracks[currentIdx]; return { id: t.id, playing: isActive() }; },
+      play: function (id) {
+        var idx = -1;
+        musicGroup.tracks.forEach(function (t, i) { if (t.id === id) idx = i; });
+        if (idx < 0) return;
+        if (idx === currentIdx) { setMusicEnabled(!isActive(), true); return; }
+        forceEnabled();
+        loadTrack(idx, true, 0);
+      },
+      toggle: function () { setMusicEnabled(!isActive(), true); },
+      step: function (d) { forceEnabled(); loadTrack(currentIdx + d, true, 0); },
+      seek: function (ratio) {
+        var dur = isFinite(audio.duration) && audio.duration > 0 ? audio.duration : 0;
+        if (dur) { audio.currentTime = clamp(ratio, 0, 1) * dur; updateProgress(); }
+      }
+    };
 
     function savePosition() {
       try {

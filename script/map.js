@@ -97,6 +97,12 @@
         vi: 'Tác giả', en: 'The author',
         noteVi: 'Tiểu sử và nhật ký sáng tác.',
         noteEn: 'Biography and writing log.'
+      },
+      {
+        path: 'am-nhac/',
+        vi: 'Âm nhạc', en: 'Music',
+        noteVi: 'Mười khúc nhạc đi cùng các trang viết.',
+        noteEn: 'Ten pieces of music that travel with the writing.'
       }
     ]
   };
