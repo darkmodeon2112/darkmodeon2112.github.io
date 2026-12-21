@@ -581,6 +581,7 @@ p { overflow-wrap: break-word; }
 .music-controls .music-ctrl-btn { height: 34px; }
 .music-ctrl-btn--round { position: relative; width: 34px; padding: 0; }
 .music-ctrl-btn--round svg { width: 17px; height: 17px; }
+.music-ctrl-btn.is-muted { color: var(--color-ink-soft); }
 .music-mode-btn__icon { display: grid; place-items: center; width: 19px; height: 19px; flex: none; }
 .music-mode-btn__icon svg { width: 100%; height: 100%; }
 .music-progress__bar { height: 22px; }

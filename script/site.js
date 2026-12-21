@@ -160,6 +160,8 @@
   }
 
   var ICON_PREV = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 6h2v12H6zm3.5 6 8.5 6V6z"/></svg>';
+  var ICON_SOUND = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5Z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg>';
+  var ICON_MUTE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5Z"/><path d="m22 9-6 6"/><path d="m16 9 6 6"/></svg>';
   var ICON_NEXT = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 18l8.5-6L6 6v12zM16 6v12h2V6h-2z"/></svg>';
 
   // Gắn trình phát nhạc vào thanh công cụ trước khi áp dụng ngôn ngữ.
@@ -182,6 +184,7 @@
           '</span>' +
         '</div>' +
         '<div class="music-controls">' +
+          '<button class="music-ctrl-btn music-ctrl-btn--round" type="button" id="musicMuteBtn" aria-pressed="false" aria-label="Tắt tiếng">' + ICON_SOUND + '</button>' +
           '<button class="music-ctrl-btn music-ctrl-btn--round" type="button" id="musicPrevBtn" aria-label="Bài trước" data-aria-vi="Bài trước" data-aria-en="Previous track">' + ICON_PREV + '</button>' +
           '<button class="music-ctrl-btn" type="button" id="musicPlayBtn" aria-pressed="false">' +
             '<span class="music-ctrl-btn__icon" id="musicPlayIcon" aria-hidden="true"></span>' +
@@ -450,6 +453,7 @@
     var modeIcon = modeBtn ? modeBtn.querySelector('.music-mode-btn__icon') : null;
     var prevBtn = document.getElementById('musicPrevBtn');
     var nextBtn = document.getElementById('musicNextBtn');
+    var muteBtn = document.getElementById('musicMuteBtn');
     var liveEl = document.getElementById('musicLive');
     var badgeText = document.getElementById('musicBadgeText');
     var listEl = document.getElementById('musicList');
@@ -464,6 +468,7 @@
     var KEY_ENABLED = 'ruii9326-music';
     var KEY_REPEAT = 'ruii9326-music-repeat'; // khóa cũ (chỉ có Lặp 1 bài), còn đọc để giữ lựa chọn của người nghe
     var KEY_MODE = 'ruii9326-music-mode';
+    var KEY_MUTED = 'ruii9326-music-muted';
     var KEY_TRACK = 'ruii9326-music-track-' + musicGroupKey;
     var KEY_POS = 'ruii9326-music-pos';
 
@@ -483,6 +488,7 @@
     var shuffleTrail = []; // các bài đã nghe ở chế độ ngẫu nhiên, để nút Bài trước quay lại đúng bài vừa qua
     // Âm lượng do hệ thống điều khiển: trình phát luôn để ở mức đầy, độ lớn từng bản đã được cân bằng sẵn trong tệp âm thanh.
     var targetVol = 1;
+    var muted = false; // tắt tiếng riêng của trình phát; mức to nhỏ vẫn do hệ thống điều khiển
     var currentIdx = 0;
     var awaitingGesture = false;
     var loadError = false;
@@ -506,6 +512,7 @@
       if (MODES.indexOf(savedMode) !== -1) mode = savedMode;
       else if (localStorage.getItem(KEY_REPEAT) === 'one') mode = 'one';
       localStorage.removeItem('ruii9326-music-vol'); // dọn khóa âm lượng cũ
+      muted = localStorage.getItem(KEY_MUTED) === '1';
       var savedId = localStorage.getItem(KEY_TRACK);
       if (savedId) {
         for (var i = 0; i < musicGroup.tracks.length; i++) {
@@ -513,6 +520,8 @@
         }
       }
     } catch (e) {}
+
+    audio.muted = muted;
 
     function clamp(v, lo, hi) { return Math.max(lo, Math.min(hi, v)); }
     function formatTime(sec) {
@@ -694,6 +703,18 @@
         var firstSync = lastSelIdx === -1;
         lastSelIdx = currentIdx;
         if (isMusicOpen && !firstSync) scrollToCurrent(true);
+      }
+
+      if (muteBtn) {
+        var mTip = muted ? (lang === 'en' ? 'Unmute' : 'Bật tiếng') : (lang === 'en' ? 'Mute' : 'Tắt tiếng');
+        if (muteBtn.getAttribute('data-muted') !== (muted ? '1' : '0')) {
+          muteBtn.setAttribute('data-muted', muted ? '1' : '0');
+          muteBtn.innerHTML = muted ? ICON_MUTE : ICON_SOUND;
+        }
+        muteBtn.classList.toggle('is-muted', muted);
+        muteBtn.setAttribute('aria-pressed', muted ? 'true' : 'false');
+        muteBtn.setAttribute('aria-label', mTip);
+        muteBtn.setAttribute('title', mTip);
       }
 
       syncLoop();
@@ -992,11 +1013,21 @@
       });
     }
 
+    // Chạm để tắt tiếng, chạm lần nữa để nghe lại; trạng thái được nhớ qua các trang.
+    function toggleMute() {
+      muted = !muted;
+      audio.muted = muted;
+      try { localStorage.setItem(KEY_MUTED, muted ? '1' : '0'); } catch (e) {}
+      if (liveEl) liveEl.textContent = muted ? (langNow() === 'en' ? 'Sound off' : 'Đã tắt tiếng') : (langNow() === 'en' ? 'Sound on' : 'Đã bật tiếng');
+      syncUI();
+    }
+    if (muteBtn) muteBtn.addEventListener('click', toggleMute);
+
     // ----- Cầu nối cho trang Âm nhạc (am-nhac/): điều khiển cùng một trình phát với nút Nhạc -----
     function isActive() { return enabled && !loadError && !audio.error && !audio.paused && !audio.ended; }
     function announceMusic() {
       var t = musicGroup.tracks[currentIdx];
-      document.dispatchEvent(new CustomEvent('ruii9326:music', { detail: { id: t.id, playing: isActive(), mode: mode } }));
+      document.dispatchEvent(new CustomEvent('ruii9326:music', { detail: { id: t.id, playing: isActive(), mode: mode, muted: muted } }));
     }
     function forceEnabled() {
       enabled = true;
@@ -1004,7 +1035,7 @@
     }
     window.RUII9326.music = {
       audio: audio,
-      state: function () { var t = musicGroup.tracks[currentIdx]; return { id: t.id, playing: isActive(), mode: mode }; },
+      state: function () { var t = musicGroup.tracks[currentIdx]; return { id: t.id, playing: isActive(), mode: mode, muted: muted }; },
       // Nhãn và tác giả của một bài, lấy từ cùng bảng dữ liệu với hộp nhạc.
       info: function (id) {
         var found = null;
@@ -1026,6 +1057,7 @@
         loadTrack(idx, true, 0);
       },
       toggle: function () { setMusicEnabled(!isActive(), true); },
+      toggleMute: toggleMute,
       step: function (d) { if (d < 0) goPrev(); else goNext(); },
       seek: function (ratio) {
         var dur = isFinite(audio.duration) && audio.duration > 0 ? audio.duration : 0;
@@ -1066,6 +1098,8 @@
         enabled = localStorage.getItem(KEY_ENABLED) !== 'off';
         var m = localStorage.getItem(KEY_MODE);
         if (MODES.indexOf(m) !== -1) mode = m;
+        muted = localStorage.getItem(KEY_MUTED) === '1';
+        audio.muted = muted;
         var id = localStorage.getItem(KEY_TRACK);
         musicGroup.tracks.forEach(function (t, i) { if (t.id === id) idx = i; });
         var saved = JSON.parse(sessionStorage.getItem(KEY_POS) || 'null');

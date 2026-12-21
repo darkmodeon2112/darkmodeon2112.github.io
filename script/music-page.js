@@ -20,6 +20,7 @@
   var timeNow = document.getElementById('timeNow');
   var timeTotal = document.getElementById('timeTotal');
   var playBtn = document.getElementById('ctlPlay');
+  var muteBtn = document.getElementById('ctlMute');
   var dragging = false;
 
   function fmt(sec) {
@@ -68,6 +69,14 @@
       modeBtn.setAttribute('title', tip);
     }
     stage.classList.toggle('is-playing', !!state.playing);
+    if (muteBtn) {
+      var isMuted = !!state.muted;
+      stage.classList.toggle('is-muted', isMuted);
+      muteBtn.classList.toggle('is-active', isMuted);
+      muteBtn.setAttribute('aria-pressed', isMuted ? 'true' : 'false');
+      setLabel(muteBtn, isMuted ? 'Bật tiếng' : 'Tắt tiếng', isMuted ? 'Unmute' : 'Mute');
+      muteBtn.setAttribute('title', muteBtn.getAttribute('aria-label'));
+    }
     if (state.playing) setLabel(playBtn, 'Tạm dừng', 'Pause'); else setLabel(playBtn, 'Phát', 'Play');
   }
 
@@ -89,6 +98,7 @@
     row.querySelector('.track__btn').addEventListener('click', function () { api.play(row.getAttribute('data-track')); });
   });
   playBtn.addEventListener('click', function () { api.toggle(); });
+  if (muteBtn) muteBtn.addEventListener('click', function () { api.toggleMute(); });
   modeBtn.addEventListener('click', function () { api.cycleMode(modeBtn); });
   // Chạm vào chiếc đĩa cũng phát hoặc tạm dừng, như đặt tay lên đĩa than.
   var disc = document.querySelector('.disc-wrap');
