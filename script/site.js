@@ -161,8 +161,6 @@
 
   var ICON_PREV = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 6h2v12H6zm3.5 6 8.5 6V6z"/></svg>';
   var ICON_NEXT = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 18l8.5-6L6 6v12zM16 6v12h2V6h-2z"/></svg>';
-  var ICON_VOL = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H2v6h4l5 4V5Z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg>';
-  var ICON_MUTE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H2v6h4l5 4V5Z"/><path d="m22 9-6 6"/><path d="m16 9 6 6"/></svg>';
 
   // Gắn trình phát nhạc vào thanh công cụ trước khi áp dụng ngôn ngữ.
   (function mountMusicDock() {
@@ -227,11 +225,6 @@
           }).join('') +
         '</ul>' +
         '<div class="music-foot">' +
-          '<div class="music-vol">' +
-            '<button class="music-vol__icon" type="button" id="musicMuteBtn" aria-pressed="false" aria-label="Tắt tiếng">' + ICON_VOL + '</button>' +
-            '<input class="music-vol__slider" id="musicVolumeSlider" type="range" min="0" max="100" step="1" value="30" aria-label="Âm lượng nhạc nền" data-aria-vi="Âm lượng nhạc nền" data-aria-en="Music volume">' +
-            '<span class="music-vol__pct" id="musicVolumePct">30%</span>' +
-          '</div>' +
           '<p class="music-credit" data-i18n data-vi="Tác giả: ruii9326 · Bản quyền © 2026 thuộc về tác giả" data-en="Music by ruii9326 · Copyright © 2026 by the author">Tác giả: ruii9326 · Bản quyền © 2026 thuộc về tác giả</p>' +
         '</div>' +
       '</div>' +
@@ -457,7 +450,6 @@
     var modeIcon = modeBtn ? modeBtn.querySelector('.music-mode-btn__icon') : null;
     var prevBtn = document.getElementById('musicPrevBtn');
     var nextBtn = document.getElementById('musicNextBtn');
-    var muteBtn = document.getElementById('musicMuteBtn');
     var liveEl = document.getElementById('musicLive');
     var badgeText = document.getElementById('musicBadgeText');
     var listEl = document.getElementById('musicList');
@@ -466,16 +458,12 @@
     var progressFill = document.getElementById('musicProgressFill');
     var timeNow = document.getElementById('musicTimeNow');
     var timeTotal = document.getElementById('musicTimeTotal');
-    var volSlider = document.getElementById('musicVolumeSlider');
-    var volPct = document.getElementById('musicVolumePct');
-    var lastVol = 0.3;
     var lastSelIdx = -1;
     if (!dock || !fab || !popover || !musicGroup.tracks.length) return;
 
     var KEY_ENABLED = 'ruii9326-music';
     var KEY_REPEAT = 'ruii9326-music-repeat'; // khóa cũ (chỉ có Lặp 1 bài), còn đọc để giữ lựa chọn của người nghe
     var KEY_MODE = 'ruii9326-music-mode';
-    var KEY_VOL = 'ruii9326-music-vol';
     var KEY_TRACK = 'ruii9326-music-track-' + musicGroupKey;
     var KEY_POS = 'ruii9326-music-pos';
 
@@ -493,7 +481,8 @@
     var shuffleOrder = null;
     var shufflePos = 0;
     var shuffleTrail = []; // các bài đã nghe ở chế độ ngẫu nhiên, để nút Bài trước quay lại đúng bài vừa qua
-    var targetVol = 0.3;
+    // Âm lượng do hệ thống điều khiển: trình phát luôn để ở mức đầy, độ lớn từng bản đã được cân bằng sẵn trong tệp âm thanh.
+    var targetVol = 1;
     var currentIdx = 0;
     var awaitingGesture = false;
     var loadError = false;
@@ -516,8 +505,7 @@
       var savedMode = localStorage.getItem(KEY_MODE);
       if (MODES.indexOf(savedMode) !== -1) mode = savedMode;
       else if (localStorage.getItem(KEY_REPEAT) === 'one') mode = 'one';
-      var savedVol = parseFloat(localStorage.getItem(KEY_VOL));
-      if (!isNaN(savedVol) && savedVol >= 0 && savedVol <= 1) { targetVol = savedVol; if (savedVol > 0) lastVol = savedVol; }
+      localStorage.removeItem('ruii9326-music-vol'); // dọn khóa âm lượng cũ
       var savedId = localStorage.getItem(KEY_TRACK);
       if (savedId) {
         for (var i = 0; i < musicGroup.tracks.length; i++) {
@@ -706,22 +694,6 @@
         var firstSync = lastSelIdx === -1;
         lastSelIdx = currentIdx;
         if (isMusicOpen && !firstSync) scrollToCurrent(true);
-      }
-
-      if (volSlider) {
-        var pct = Math.round(targetVol * 100);
-        volSlider.value = String(pct);
-        volSlider.style.setProperty('--vol-pct', pct + '%');
-        if (volPct) volPct.textContent = pct + '%';
-        if (muteBtn) {
-          var muted = pct === 0;
-          if (muteBtn.getAttribute('data-muted') !== (muted ? '1' : '0')) {
-            muteBtn.setAttribute('data-muted', muted ? '1' : '0');
-            muteBtn.innerHTML = muted ? ICON_MUTE : ICON_VOL;
-          }
-          muteBtn.setAttribute('aria-pressed', muted ? 'true' : 'false');
-          muteBtn.setAttribute('aria-label', muted ? (lang === 'en' ? 'Unmute' : 'Bật tiếng') : (lang === 'en' ? 'Mute' : 'Tắt tiếng'));
-        }
       }
 
       syncLoop();
@@ -918,7 +890,7 @@
       currentIdx = ((idx % musicGroup.tracks.length) + musicGroup.tracks.length) % musicGroup.tracks.length;
       var track = musicGroup.tracks[currentIdx];
       try { localStorage.setItem(KEY_TRACK, track.id); } catch (e) {}
-      var targetSrc = audioBase + track.file;
+      var targetSrc = audioBase + track.file + '?v=20261221'; // đổi số này mỗi khi thay tệp nhạc để trình duyệt tải bản mới
       loadError = false;
       if (audio.getAttribute('data-track-id') !== track.id || audio.error) {
         audio.setAttribute('data-track-id', track.id);
@@ -1094,8 +1066,6 @@
         enabled = localStorage.getItem(KEY_ENABLED) !== 'off';
         var m = localStorage.getItem(KEY_MODE);
         if (MODES.indexOf(m) !== -1) mode = m;
-        var vol = parseFloat(localStorage.getItem(KEY_VOL));
-        if (!isNaN(vol) && vol >= 0 && vol <= 1) targetVol = vol;
         var id = localStorage.getItem(KEY_TRACK);
         musicGroup.tracks.forEach(function (t, i) { if (t.id === id) idx = i; });
         var saved = JSON.parse(sessionStorage.getItem(KEY_POS) || 'null');
@@ -1148,22 +1118,6 @@
         }
       });
     });
-
-    function applyVolume(v) {
-      targetVol = clamp(v, 0, 1);
-      if (targetVol > 0) lastVol = targetVol;
-      cancelFade();
-      try { audio.volume = targetVol; } catch (e) {}
-      try { localStorage.setItem(KEY_VOL, String(targetVol)); } catch (e) {}
-      syncUIInner();
-    }
-    if (volSlider) {
-      volSlider.addEventListener('input', function () { applyVolume((parseFloat(volSlider.value) || 0) / 100); });
-    }
-    // Chạm vào biểu tượng loa để tắt tiếng, chạm lần nữa trả lại âm lượng cũ.
-    if (muteBtn) {
-      muteBtn.addEventListener('click', function () { applyVolume(targetVol > 0 ? 0 : (lastVol || 0.3)); });
-    }
 
     if (progressTrack) {
       var dragging = false;
