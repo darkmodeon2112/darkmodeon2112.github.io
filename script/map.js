@@ -175,9 +175,7 @@
   var head = document.createElement('div');
   head.className = 'map-head';
   var headText = document.createElement('div');
-  var eyebrow = document.createElement('p');
-  eyebrow.className = 'map-eyebrow';
-  eyebrow.textContent = 'ruii9326';
+  var eyebrow = text('p', 'map-eyebrow', { vi: 'Nguyễn Duy Anh', en: 'Nguyen Duy Anh' });
   var title = text('h2', 'map-title', COPY.title);
   title.id = 'mapTitle';
   headText.appendChild(eyebrow);
@@ -263,8 +261,8 @@
     if (restoreFocus && lastFocus && typeof lastFocus.focus === 'function') lastFocus.focus();
   }
 
-  window.RUII9326 = window.RUII9326 || {};
-  window.RUII9326.closeMapDrawer = function () { close(false); };
+  window.SITE = window.SITE || {};
+  window.SITE.closeMapDrawer = function () { close(false); };
 
   btn.addEventListener('click', function () { if (isOpen) close(true); else open(); });
   closeBtn.addEventListener('click', function () { close(true); });

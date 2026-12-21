@@ -2,7 +2,7 @@
 (function () {
   'use strict';
 
-  var api = window.RUII9326 && window.RUII9326.music;
+  var api = window.SITE && window.SITE.music;
   var stage = document.getElementById('stage');
   if (!api || !stage) return;
 
@@ -48,7 +48,7 @@
       // Tên, tác giả và nhãn lấy từ cùng bảng dữ liệu với hộp nhạc, để hai nơi luôn khớp nhau.
       var info = api.info ? api.info(state.id) : null;
       title.textContent = info ? info.title : current.querySelector('.track__title').textContent;
-      if (author) author.textContent = info ? info.author : 'ruii9326';
+      if (author) author.textContent = info ? info.author : (root.lang === 'en' ? 'Nguyen Duy Anh' : 'Nguyễn Duy Anh');
       var other = info ? !info.ost : current.getAttribute('data-kind') === 'other';
       tagOst.hidden = other;
       tagOther.hidden = !other;
@@ -114,7 +114,7 @@
   });
   seek.addEventListener('change', function () { api.seek(seek.value / 1000); dragging = false; });
 
-  document.addEventListener('ruii9326:music', function (e) { render(e.detail); progress(); });
+  document.addEventListener('site:music', function (e) { render(e.detail); progress(); });
   new MutationObserver(function () { render(); }).observe(root, { attributes: true, attributeFilter: ['lang'] });
   ['timeupdate', 'durationchange', 'loadedmetadata', 'emptied'].forEach(function (name) { audio.addEventListener(name, progress); });
 

@@ -11,12 +11,12 @@
 }
 .emblem img { width: 100%; height: auto; }
 .hero__body .eyebrow { margin-block-end: .85rem; }
-.hero h1 { font-size: clamp(4.8rem, 12vw, 7.6rem); line-height: .92; letter-spacing: -.03em; }
+.hero h1 { font-size: clamp(2.85rem, 8.6vw, 5.4rem); line-height: 1.02; letter-spacing: -.02em; }
 .hero__greeting {
   display: block;
-  margin: 0 0 .25em;
+  margin: 0 0 .32em;
   color: var(--color-ink-soft);
-  font-size: .28em;
+  font-size: clamp(1.18rem, 2.9vw, 1.95rem);
   font-style: italic;
   line-height: 1.18;
   letter-spacing: 0;
@@ -207,11 +207,6 @@
   border-color: var(--color-accent-border);
   background: var(--amber-soft-bg);
 }
-.haunt--static { color: var(--color-accent); cursor: default; user-select: text; -webkit-user-select: text; }
-.haunt--static:hover {
-  border-color: var(--color-rule);
-  background: color-mix(in srgb, var(--paper-tint) 50%, var(--paper-raised));
-}
 .haunt__handle, .haunt__go { color: var(--color-ink-soft); font-size: .71rem; }
 .haunt__text { display: flex; align-items: baseline; gap: .3rem; }
 
@@ -232,7 +227,7 @@
 .contact-intro .contact-row { margin-block: 1rem 0; }
 
 @media (max-width: 36rem) {
-  .hero h1 { font-size: clamp(4.1rem, 17vw, 5.6rem); }
+  .hero h1 { font-size: clamp(2.45rem, 10.5vw, 3.6rem); }
   .contact-find__list { display: grid; }
 }
 

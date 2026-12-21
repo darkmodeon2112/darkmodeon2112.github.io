@@ -2,7 +2,6 @@
   'use strict';
 
   var themeKey = 'twonc-reader-theme';
-  var previousThemeKey = 'ruii9326-theme';
   var themes = ['light', 'sepia', 'dark'];
   var root = document.documentElement;
   var themeAttribute = document.currentScript.hasAttribute('data-reader') ? 'data-reader-theme' : 'data-theme';
@@ -16,8 +15,6 @@
     try {
       var theme = localStorage.getItem(themeKey);
       if (themes.includes(theme)) return theme;
-      var previous = localStorage.getItem(previousThemeKey);
-      if (themes.includes(previous)) return previous;
     } catch (error) {}
     return null;
   }
@@ -81,7 +78,7 @@
     update(fontSize, false, true);
   }
 
-  window.ruii9326Appearance = { storedTheme: storedTheme, apply: apply, bindFontControls: bindFontControls };
+  window.siteAppearance = { storedTheme: storedTheme, apply: apply, bindFontControls: bindFontControls };
   apply(storedTheme() || 'light');
   setFontSize(fontSize);
 })();

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ruii9326.github.io/sitemap.xml
+Sitemap: https://darkmodeon2112.github.io/sitemap.xml

@@ -1,13 +1,13 @@
-/* Điều hướng, cài đặt đọc và nhạc nền. Mỗi trang khai báo cấu hình trong window.RUII9326_PAGE. */
+/* Điều hướng, cài đặt đọc và nhạc nền. Mỗi trang khai báo cấu hình trong window.SITE_PAGE. */
 
 (function () {
-  var page = window.RUII9326_PAGE || {};
+  var page = window.SITE_PAGE || {};
   var root = document.documentElement;
 
   var langListeners = [];
   var closeSettingsMenu = null;
   var closeMusicMenu = null;
-  window.RUII9326 = window.RUII9326 || {};
+  window.SITE = window.SITE || {};
 
   // ===== CẤU HÌNH DANH SÁCH NHẠC =====
   // Phân loại nhạc. Muốn thêm loại mới: khai báo ở đây rồi gắn collection cho bài hát.
@@ -20,7 +20,8 @@
     'other-timeline': {
       tagVi: 'Dòng thời gian khác',
       tagEn: 'Another timeline',
-      album: 'ruii9326 - Truyện ngắn'
+      album: 'Nguyễn Duy Anh - Truyện ngắn',
+      albumEn: 'Nguyen Duy Anh - Short Stories'
     }
   };
 
@@ -31,7 +32,7 @@
 
   // read = true: bài được khuyên mở khi đọc truyện (hiện nhãn ở cả đĩa nhạc lẫn hộp nhạc).
   function makeTrack(id, title, duration, collection, read) {
-    return { id: id, title: title, author: 'ruii9326', duration: duration, file: 'audio/' + id + '.mp3', collection: collection || null, read: !!read };
+    return { id: id, title: title, authorVi: 'Nguyễn Duy Anh', authorEn: 'Nguyen Duy Anh', duration: duration, file: 'audio/' + id + '.mp3', collection: collection || null, read: !!read };
   }
 
   var OST = OST_KEY;
@@ -217,7 +218,7 @@
                   '<span class="music-track__info">' +
                     '<span class="music-track__title">' + t.title + '</span>' +
                     '<span class="music-track__meta">' +
-                      '<span class="music-track__author">' + (t.author || 'ruii9326') + '</span>' +
+                      '<span class="music-track__author" data-i18n data-vi="' + (t.authorVi || 'Nguyễn Duy Anh') + '" data-en="' + (t.authorEn || 'Nguyen Duy Anh') + '">' + (t.authorVi || 'Nguyễn Duy Anh') + '</span>' +
                       trackTags(t) +
                     '</span>' +
                   '</span>' +
@@ -228,7 +229,7 @@
           }).join('') +
         '</ul>' +
         '<div class="music-foot">' +
-          '<p class="music-credit" data-i18n data-vi="Tác giả: ruii9326 · Bản quyền © 2026 thuộc về tác giả" data-en="Music by ruii9326 · Copyright © 2026 by the author">Tác giả: ruii9326 · Bản quyền © 2026 thuộc về tác giả</p>' +
+          '<p class="music-credit" data-i18n data-vi="Tác giả: Nguyễn Duy Anh · Bản quyền © 2026 thuộc về tác giả" data-en="Music by Nguyen Duy Anh · Copyright © 2026 by the author">Tác giả: Nguyễn Duy Anh · Bản quyền © 2026 thuộc về tác giả</p>' +
         '</div>' +
       '</div>' +
       '<span class="music-live" id="musicLive" role="status" aria-live="polite"></span>' +
@@ -327,7 +328,7 @@
       }
       langListeners.forEach(function (fn) { try { fn(lang); } catch (e) {} });
       if (save) {
-        try { localStorage.setItem('ruii9326-language', lang); } catch (e) {}
+        try { localStorage.setItem('site-language', lang); } catch (e) {}
       }
     }
 
@@ -341,7 +342,7 @@
     });
 
     var saved = null;
-    try { saved = localStorage.getItem('ruii9326-language'); } catch (e) {}
+    try { saved = localStorage.getItem('site-language'); } catch (e) {}
     // Always apply on load, even with no saved preference, and do it
     // immediately (no fade/delay). This guarantees [data-i18n] elements
     // get their innerHTML applied (escaped markup in data-vi/data-en
@@ -359,7 +360,7 @@
     if (!switcher) return;
     var buttons = switcher.querySelectorAll('.theme-btn');
 
-    var appearance = window.ruii9326Appearance;
+    var appearance = window.siteAppearance;
     if (!appearance) return;
     appearance.bindFontControls();
 
@@ -403,7 +404,7 @@
 
     function openMenu() {
       if (typeof closeMusicMenu === 'function') closeMusicMenu();
-      if (window.RUII9326 && typeof window.RUII9326.closeTocDrawer === 'function') window.RUII9326.closeTocDrawer();
+      if (window.SITE && typeof window.SITE.closeTocDrawer === 'function') window.SITE.closeTocDrawer();
       menu.classList.add('open');
       toggle.setAttribute('aria-expanded', 'true');
     }
@@ -465,12 +466,11 @@
     var lastSelIdx = -1;
     if (!dock || !fab || !popover || !musicGroup.tracks.length) return;
 
-    var KEY_ENABLED = 'ruii9326-music';
-    var KEY_REPEAT = 'ruii9326-music-repeat'; // khóa cũ (chỉ có Lặp 1 bài), còn đọc để giữ lựa chọn của người nghe
-    var KEY_MODE = 'ruii9326-music-mode';
-    var KEY_MUTED = 'ruii9326-music-muted';
-    var KEY_TRACK = 'ruii9326-music-track-' + musicGroupKey;
-    var KEY_POS = 'ruii9326-music-pos';
+    var KEY_ENABLED = 'site-music';
+    var KEY_MODE = 'site-music-mode';
+    var KEY_MUTED = 'site-music-muted';
+    var KEY_TRACK = 'site-music-track-' + musicGroupKey;
+    var KEY_POS = 'site-music-pos';
 
     var ICON_PLAY = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l10-6.5-10-6.5Z"/></svg>';
     var ICON_PAUSE = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6.5" y="5" width="4" height="14" rx="1.2"/><rect x="13.5" y="5" width="4" height="14" rx="1.2"/></svg>';
@@ -499,6 +499,7 @@
     var gestureBound = false;
     var isMusicOpen = false;
     var lastMediaTrackId = '';
+    var lastMediaLang = '';
     var lastMediaState = '';
     var lastTimeNow = '';
     var lastTimeTotal = '';
@@ -510,8 +511,6 @@
       enabled = savedEnabled !== 'off';
       var savedMode = localStorage.getItem(KEY_MODE);
       if (MODES.indexOf(savedMode) !== -1) mode = savedMode;
-      else if (localStorage.getItem(KEY_REPEAT) === 'one') mode = 'one';
-      localStorage.removeItem('ruii9326-music-vol'); // dọn khóa âm lượng cũ
       muted = localStorage.getItem(KEY_MUTED) === '1';
       var savedId = localStorage.getItem(KEY_TRACK);
       if (savedId) {
@@ -590,14 +589,17 @@
       if (!('mediaSession' in navigator)) return;
       var track = musicGroup.tracks[currentIdx];
       var nextState = playing ? 'playing' : 'paused';
+      var lang = langNow();
       try {
-        if (typeof window.MediaMetadata === 'function' && lastMediaTrackId !== track.id) {
+        if (typeof window.MediaMetadata === 'function' && (lastMediaTrackId !== track.id || lastMediaLang !== lang)) {
           lastMediaTrackId = track.id;
+          lastMediaLang = lang;
           var collection = MUSIC_COLLECTIONS[track.collection];
-          var albumTitle = (collection && collection.album) || page.musicAlbum || (musicGroupKey === 'stories' ? 'ruii9326 - Truyện ngắn' : 'ruii9326');
+          var isEn = lang === 'en';
+          var albumTitle = (collection && (isEn && collection.albumEn ? collection.albumEn : collection.album)) || page.musicAlbum || (musicGroupKey === 'stories' ? (isEn ? 'Nguyen Duy Anh - Short Stories' : 'Nguyễn Duy Anh - Truyện ngắn') : (isEn ? 'Nguyen Duy Anh' : 'Nguyễn Duy Anh'));
           navigator.mediaSession.metadata = new window.MediaMetadata({
             title: track.title,
-            artist: track.author || 'ruii9326',
+            artist: isEn ? (track.authorEn || 'Nguyen Duy Anh') : (track.authorVi || 'Nguyễn Duy Anh'),
             album: albumTitle,
             artwork: [
               { src: resolveAssetUrl('apple-touch-icon.png'), sizes: '180x180', type: 'image/png' },
@@ -632,8 +634,8 @@
     }
     function openMusic() {
       if (typeof closeSettingsMenu === 'function') closeSettingsMenu();
-      if (window.RUII9326 && typeof window.RUII9326.closeTocDrawer === 'function') window.RUII9326.closeTocDrawer();
-      if (window.RUII9326 && typeof window.RUII9326.closeDisplayPopover === 'function') window.RUII9326.closeDisplayPopover();
+      if (window.SITE && typeof window.SITE.closeTocDrawer === 'function') window.SITE.closeTocDrawer();
+      if (window.SITE && typeof window.SITE.closeDisplayPopover === 'function') window.SITE.closeDisplayPopover();
       isMusicOpen = true;
       dock.classList.add('open');
       fab.setAttribute('aria-expanded', 'true');
@@ -649,7 +651,7 @@
       else listEl.scrollTop += delta;
     }
     closeMusicMenu = closeMusic;
-    window.RUII9326.closeMusicMenu = closeMusic;
+    window.SITE.closeMusicMenu = closeMusic;
 
     function syncUI() {
       syncUIInner();
@@ -911,7 +913,7 @@
       currentIdx = ((idx % musicGroup.tracks.length) + musicGroup.tracks.length) % musicGroup.tracks.length;
       var track = musicGroup.tracks[currentIdx];
       try { localStorage.setItem(KEY_TRACK, track.id); } catch (e) {}
-      var targetSrc = audioBase + track.file + '?v=20261221'; // đổi số này mỗi khi thay tệp nhạc để trình duyệt tải bản mới
+      var targetSrc = audioBase + track.file + '?v=20261221-2'; // đổi số này mỗi khi thay tệp nhạc để trình duyệt tải bản mới
       loadError = false;
       if (audio.getAttribute('data-track-id') !== track.id || audio.error) {
         audio.setAttribute('data-track-id', track.id);
@@ -1027,13 +1029,13 @@
     function isActive() { return enabled && !loadError && !audio.error && !audio.paused && !audio.ended; }
     function announceMusic() {
       var t = musicGroup.tracks[currentIdx];
-      document.dispatchEvent(new CustomEvent('ruii9326:music', { detail: { id: t.id, playing: isActive(), mode: mode, muted: muted } }));
+      document.dispatchEvent(new CustomEvent('site:music', { detail: { id: t.id, playing: isActive(), mode: mode, muted: muted } }));
     }
     function forceEnabled() {
       enabled = true;
       try { localStorage.setItem(KEY_ENABLED, 'on'); } catch (e) {}
     }
-    window.RUII9326.music = {
+    window.SITE.music = {
       audio: audio,
       state: function () { var t = musicGroup.tracks[currentIdx]; return { id: t.id, playing: isActive(), mode: mode, muted: muted }; },
       // Nhãn và tác giả của một bài, lấy từ cùng bảng dữ liệu với hộp nhạc.
@@ -1041,7 +1043,8 @@
         var found = null;
         musicGroup.tracks.forEach(function (t) { if (t.id === id) found = t; });
         if (!found) return null;
-        return { id: found.id, title: found.title, author: found.author || 'ruii9326', collection: found.collection, read: !!found.read, ost: found.collection === OST_KEY, other: found.collection === OTHER_KEY };
+        var authorName = langNow() === 'en' ? (found.authorEn || 'Nguyen Duy Anh') : (found.authorVi || 'Nguyễn Duy Anh');
+        return { id: found.id, title: found.title, author: authorName, collection: found.collection, read: !!found.read, ost: found.collection === OST_KEY, other: found.collection === OTHER_KEY };
       },
       cycleMode: cycleMode,
       modes: MODE_INFO,
@@ -1234,7 +1237,7 @@
       }
     }
 
-    window.RUII9326.closeTocDrawer = function () { closeDrawer(false); };
+    window.SITE.closeTocDrawer = function () { closeDrawer(false); };
 
     triggers.forEach(function (btn) {
       btn.addEventListener('click', function () {

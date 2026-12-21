@@ -1,10 +1,10 @@
-Copyright (c) 2026 Nguyễn Duy Anh (bút danh: ruii9326)
+Copyright (c) 2026 Nguyễn Duy Anh
 All rights reserved. / Bảo lưu mọi quyền.
 
 Toàn bộ nội dung trong kho lưu trữ này, gồm tác phẩm văn học (tiểu thuyết
 "Hành Trình Của Lyra: Dấu Chân Nơi Thời Gian Dừng Lại" và các truyện ngắn),
 tác phẩm âm nhạc và bản ghi âm (thư mục audio/), cũng như mã nguồn, giao diện
-và hình ảnh của trang web, thuộc quyền tác giả của Nguyễn Duy Anh (ruii9326).
+và hình ảnh của trang web, thuộc quyền tác giả của Nguyễn Duy Anh.
 
 Không ai được sao chép, phân phối, chỉnh sửa, biểu diễn, đăng tải lại, dùng để
 huấn luyện hoặc tinh chỉnh hệ thống trí tuệ nhân tạo, hoặc khai thác thương mại
@@ -20,9 +20,9 @@ Cormorant Garamond, Lora) được cấp phép theo SIL Open Font License; giấ
 ---
 
 All literary works, musical compositions, sound recordings, source code, design
-and images in this repository are the copyright of Nguyen Duy Anh (pen name:
-ruii9326). No part may be copied, distributed, modified, performed, republished,
-used to train or fine-tune AI systems, or exploited commercially without the
-author's prior written permission. The only exception is the right to view and
-fork within GitHub as granted by the GitHub Terms of Service. Third-party fonts
-in assets/fonts/ are licensed under the SIL Open Font License.
+and images in this repository are the copyright of Nguyen Duy Anh. No part may
+be copied, distributed, modified, performed, republished, used to train or
+fine-tune AI systems, or exploited commercially without the author's prior
+written permission. The only exception is the right to view and fork within
+GitHub as granted by the GitHub Terms of Service. Third-party fonts in
+assets/fonts/ are licensed under the SIL Open Font License.

@@ -54,7 +54,7 @@
     loadError: false
   };
 
-  window.RUII9326 = window.RUII9326 || {};
+  window.SITE = window.SITE || {};
 
   function langNow() {
     return root.lang === 'en' ? 'en' : 'vi';
@@ -294,8 +294,8 @@
   function initDisplayPrefs() {
     var savedTheme = root.getAttribute('data-reader-theme') || 'light';
     applyTheme(savedTheme, false);
-    if (window.ruii9326Appearance) {
-      window.ruii9326Appearance.bindFontControls(function () {
+    if (window.siteAppearance) {
+      window.siteAppearance.bindFontControls(function () {
         refreshProgressMetrics();
         updateProgressBar();
       });
@@ -359,13 +359,13 @@
     displayPopover.hidden = true;
     displayToggleBtn.setAttribute('aria-expanded', 'false');
   }
-  window.RUII9326.closeDisplayPopover = closeDisplayPopover;
+  window.SITE.closeDisplayPopover = closeDisplayPopover;
 
   function toggleDisplayPopover() {
     if (!displayPopover || !displayToggleBtn) return;
     var nextOpen = displayPopover.hidden;
     if (nextOpen) {
-      if (typeof window.RUII9326.closeMusicMenu === 'function') window.RUII9326.closeMusicMenu();
+      if (typeof window.SITE.closeMusicMenu === 'function') window.SITE.closeMusicMenu();
       closeDrawer();
     }
     displayPopover.hidden = !nextOpen;
@@ -380,7 +380,7 @@
   function openDrawer() {
     if (!tocDrawer || !drawerBackdrop) return;
     closeDisplayPopover();
-    if (typeof window.RUII9326.closeMusicMenu === 'function') window.RUII9326.closeMusicMenu();
+    if (typeof window.SITE.closeMusicMenu === 'function') window.SITE.closeMusicMenu();
     drawerBackdrop.hidden = false;
     tocDrawer.setAttribute('aria-hidden', 'false');
     if (tocToggleBtn) tocToggleBtn.setAttribute('aria-expanded', 'true');
@@ -399,7 +399,7 @@
     document.body.style.overflow = '';
     if (tocToggleBtn) tocToggleBtn.focus();
   }
-  window.RUII9326.closeTocDrawer = closeDrawer;
+  window.SITE.closeTocDrawer = closeDrawer;
 
   function drawerItemTitle(ch, idx, lang) {
     if (lang === 'en') {
@@ -726,9 +726,9 @@
   }
 
   /* ================= ĐỒNG BỘ CHUYỂN NGỮ ================= */
-  window.RUII9326_PAGE = window.RUII9326_PAGE || {};
-  var prevOnLangChange = window.RUII9326_PAGE.onLanguageChange;
-  window.RUII9326_PAGE.onLanguageChange = function (lang) {
+  window.SITE_PAGE = window.SITE_PAGE || {};
+  var prevOnLangChange = window.SITE_PAGE.onLanguageChange;
+  window.SITE_PAGE.onLanguageChange = function (lang) {
     if (typeof prevOnLangChange === 'function') prevOnLangChange(lang);
     if (!state.chapters.length) return;
     updateDrawerLabels(lang);

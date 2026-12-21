@@ -98,7 +98,6 @@ p { overflow-wrap: break-word; }
   font-size: 1.2rem;
   font-weight: 600;
 }
-.mast-monogram { color: var(--color-accent); font-style: italic; font-weight: 700; }
 .mast-tools { display: flex; align-items: center; gap: .35rem; margin-inline-start: auto; flex: none; }
 .mast-contents, .menu-toggle, .music-fab {
   display: inline-flex;
@@ -566,10 +565,11 @@ p { overflow-wrap: break-word; }
 @media (max-width: 36rem) {
   .music-fab { width: 2.2rem; min-width: 2.2rem; padding-inline: 0; }
   .music-fab__label { display: none; }
+  .page-home .mast-name { font-size: clamp(.95rem, 3.6vw, 1.25rem); overflow: hidden; text-overflow: ellipsis; }
 }
 
 @media (max-width: 22rem) {
-  .page-home .mast-name { gap: .25rem; font-size: 1.15rem; }
+  .page-home .mast-name { gap: .25rem; font-size: .92rem; }
 }
 
 /* Nhãn của từng bài trong hộp nhạc */
