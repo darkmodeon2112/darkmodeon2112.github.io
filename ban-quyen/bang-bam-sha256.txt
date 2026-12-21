@@ -2,7 +2,7 @@
 # Chủ sở hữu / Owner: Nguyễn Duy Anh (bút danh: ruii9326)
 # Lập ngày / Generated: 2026-12-21
 # Commit nền (trước khi chỉnh thẻ ID3): 503b1b08eb3b3770d3bc3aff34a41282f4612c37
-# Commit chứa bảng này tính trên: 5130c28 (trạng thái cây tệp sau khi thêm LICENSE, README, thẻ ID3)
+# Cập nhật 21/12/2026: tính lại sau khi đồng bộ dòng © ở 5 trang đọc truyện (trạng thái cây tệp trước commit chứa bảng này: 5df1145 + 5 tệp HTML đã sửa)
 #
 # PHẦN A: băm của 3 bản nhạc ở trạng thái GỐC (trước khi bổ sung thẻ ID3, commit 503b1b0).
 # Các tệp còn lại không đổi giữa hai trạng thái.
@@ -79,20 +79,20 @@ c3cafad4f23498571544a381c36a8866a17651cc474f0ecd732e87f34951f5b7  style/ornament
 2bd8417f989e6762095bd6e6c2a75c58abba1ff8effaf4fbc9b7e3f8d9f4403d  style/world.css
 0f39f9c9dec932b17c2104418bd5d4e66b5e914dbaa6b399cfe33b6c76b85011  tac-gia/index.html
 807e57926433f651de5641cf2bfa41c3dcbe852d220675a573a2b464252c0b71  theworldofninecontinents/index.html
-2fe68ef62d8cbfb22138c70d2af7fffab3d1a4324d0d50a21dc6771658ca6528  theworldofninecontinents/stories/lyra/index.html
+acec971ec1abeb6ed3de71d9b66963d822722b96a0d3b56c3b94a7563eaba6a0  theworldofninecontinents/stories/lyra/index.html
 b9b8bc2a501f14126b368eb17f8a03b237ef8b381d77950655d0e79b852fa916  theworldofninecontinents/stories/lyra/lyra-offline.js
 3ee883b56ab598cf0dcedff3b216de54d0828d36e0a7db6ab8ecacdb6a7e5419  theworldofninecontinents/stories/lyra/lyra.md
 68fff15dbb0f5e56583e76c156f0c2006873fc11064430b361508822d7b99f13  tokens.css
 e4fe38a00036a5c4dc914c25a9cb3ef1aa64780388a92d04a8cef28de4a11737  truyen-ngan/index.html
-b64f3ce87340ad5db1749ba3fb0f5bdfe335cc024f4968ef3785d7b612590af9  truyen-ngan/ky-nguyen-silicon/index.html
+b75148bf63fe20011f60468a05b0f51da5389b71ec062e6386173d186fae0317  truyen-ngan/ky-nguyen-silicon/index.html
 57707b320e8984d211e85f34a56d421d8d5f5ee45216e35629d6ec05e666c7e8  truyen-ngan/ky-nguyen-silicon/ky-nguyen-silicon-offline.js
 174409ba8d1768a1bed006d5e56ec7fb6a9e2f69db063584a3a692b79dcdfaf3  truyen-ngan/ky-nguyen-silicon/ky-nguyen-silicon.md
-7f71ac85a52d4026315b0430f94a2eba0cb8fbcd535594a31827160831b68070  truyen-ngan/ngon-hai-dang-cuoi-cung/index.html
+f288bf1ba5476339b6ee30ee1b2e857eddd9e79b2f0e778341c2ad522a7f9f2d  truyen-ngan/ngon-hai-dang-cuoi-cung/index.html
 9d94c6dc2419918b3077f2ff41b47cc648a7cadbda1c3edec4ec71d0f1933854  truyen-ngan/ngon-hai-dang-cuoi-cung/ngon-hai-dang-cuoi-cung-offline.js
 4a289988cb5c7064a37aaae86882c577243646cb81af831667f803bdb732ea3f  truyen-ngan/ngon-hai-dang-cuoi-cung/ngon-hai-dang-cuoi-cung.md
-d5bf1423602295c117611b44fc140fa467d53a2659a1534bf696d4d5376d5732  truyen-ngan/nhung-hon-dao-bang-muc-in/index.html
+123b23f845832667d3203e15a262f415c304e90c0179697153a44afd6bebe98d  truyen-ngan/nhung-hon-dao-bang-muc-in/index.html
 d3dd4e1c79d4835cd45151248573c7ab1a139b3c9825a56637fcf66965ae929e  truyen-ngan/nhung-hon-dao-bang-muc-in/nhung-hon-dao-bang-muc-in-offline.js
 8819467bc9c72f646a57c4606b2ae58a2c8f656d2a0bfd52a902a2ee65a6a111  truyen-ngan/nhung-hon-dao-bang-muc-in/nhung-hon-dao-bang-muc-in.md
-0d45d8575e133be3bb314516080870e58fb1e8afda64448af1212660a8cd2c1f  truyen-ngan/tat-ca-chung-ta-deu-dang-tien-ve-phia-cai-chet-tat-yeu/index.html
+1850e18acf0155fec204003272018d2a6c872ab9be1e2c67e7769d6f9c7acb92  truyen-ngan/tat-ca-chung-ta-deu-dang-tien-ve-phia-cai-chet-tat-yeu/index.html
 c771f13a52f8835ed3de1ef5aac495f83125164cf4c3835f81a135329f7caf47  truyen-ngan/tat-ca-chung-ta-deu-dang-tien-ve-phia-cai-chet-tat-yeu/tat-ca-chung-ta-deu-dang-tien-ve-phia-cai-chet-tat-yeu-offline.js
 17284ef4d264c8c523803fb72ff312eff96e11fe385677b0ec2ee4f464ef9af5  truyen-ngan/tat-ca-chung-ta-deu-dang-tien-ve-phia-cai-chet-tat-yeu/tat-ca-chung-ta-deu-dang-tien-ve-phia-cai-chet-tat-yeu.md
