@@ -283,3 +283,15 @@
 .author-door { text-align: center; padding-block-start: 0; }
 .author-door::before { content: ""; display: block; width: min(12rem, 50%); margin: 0 auto clamp(1.6rem, 4vw, 2.4rem); border-block-start: 1px solid var(--color-rule); }
 .author-door__text { max-width: 52ch; margin: .7rem auto 1.4rem; color: var(--color-ink-soft); font: italic 600 clamp(1.14rem, 2.8vw, 1.36rem)/1.6 var(--font-display); text-wrap: pretty; }
+
+/* Trang chủ hợp nhất với trang Tác giả */
+.page-home section[id] { scroll-margin-top: 6rem; }
+.hero__body .about__place { margin-block: .25rem 0; font-style: italic; }
+.hero__body .sub-hero__lead { margin-block: 1rem 0; }
+.hero-jumps { display: flex; flex-wrap: wrap; justify-content: center; gap: .25rem 1.75rem; }
+.hero-jump { display: inline-flex; align-items: center; min-height: 44px; text-underline-offset: .35em; }
+.about-title { text-align: center; }
+.about-more { margin-block-start: 1.5rem; }
+.about-more__sum { cursor: pointer; min-height: 44px; display: list-item; padding-block: .6rem; }
+.about-more[open] .about-more__sum { margin-block-end: 1rem; }
+.hero__body .sub-hero__lead { padding-inline: .6rem; }

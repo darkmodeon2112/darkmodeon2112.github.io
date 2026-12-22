@@ -129,12 +129,6 @@
         ]
       },
       {
-        path: 'tac-gia/',
-        vi: 'Tác giả', en: 'The Author',
-        noteVi: 'Đôi dòng tự bạch và cuốn nhật ký của người ngồi chép chữ.',
-        noteEn: 'A quiet self-portrait and the chronicler’s writing log.'
-      },
-      {
         path: 'am-nhac/',
         vi: 'Âm nhạc', en: 'Music',
         noteVi: 'Mười khúc nhạc lặng lẽ đồng hành cùng những trang biên niên.',
