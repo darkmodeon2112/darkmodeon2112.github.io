@@ -67,7 +67,7 @@
   function resolveMusicGroupKey() {
     if (page.musicGroup && MUSIC_GROUPS[page.musicGroup]) return page.musicGroup;
     var p = (window.location.pathname || '').toLowerCase();
-    if (p.indexOf('/truyen-ngan/') !== -1 || p.indexOf('/stories/') !== -1) return 'stories';
+    if (p.indexOf('/truyen-ngan/') !== -1 || p.indexOf('/doc/') !== -1 || p.indexOf('/stories/') !== -1) return 'stories';
     return 'main';
   }
 

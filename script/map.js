@@ -44,13 +44,13 @@
         noteEn: 'Chronicle of nine continents, seven races, and the breathing cycle of earth and sky.',
         children: [
           {
-            path: 'hanh-trinh-cua-lyra/',
+            path: 'theworldofninecontinents/hanh-trinh-cua-lyra/',
             vi: 'Hành Trình Của Lyra', en: 'The Journey of Lyra',
             noteVi: 'Khúc dạo đầu 18 chương theo dấu chân cô gái mồ côi và chú cún Pippi.',
             noteEn: 'An 18-chapter overture following an orphan girl and her pup, Pippi.',
             children: [
               {
-                path: 'theworldofninecontinents/stories/lyra/',
+                path: 'theworldofninecontinents/hanh-trinh-cua-lyra/doc/',
                 vi: 'Theo chân Lyra', en: 'Follow Lyra',
                 noteVi: 'Mở trang bản thảo, đi trọn 18 chương từ đêm mưa Oakhaven.',
                 noteEn: 'Open the manuscript and walk all 18 chapters from Oakhaven’s rain.'
