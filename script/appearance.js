@@ -4,7 +4,8 @@
   var themeKey = 'twonc-reader-theme';
   var themes = ['light', 'sepia', 'dark'];
   var root = document.documentElement;
-  var themeAttribute = document.currentScript.hasAttribute('data-reader') ? 'data-reader-theme' : 'data-theme';
+  var currentScript = document.currentScript;
+  var themeAttribute = (currentScript && currentScript.hasAttribute('data-reader')) ? 'data-reader-theme' : 'data-theme';
   var fontSizeKey = 'twonc-reader-font-size';
   var defaultFontSize = 18;
   var minFontSize = 15;
@@ -14,13 +15,13 @@
   function storedTheme() {
     try {
       var theme = localStorage.getItem(themeKey);
-      if (themes.includes(theme)) return theme;
+      if (themes.indexOf(theme) !== -1) return theme;
     } catch (error) {}
     return null;
   }
 
   function apply(theme, save) {
-    if (!themes.includes(theme)) return;
+    if (themes.indexOf(theme) === -1) return;
     if (root.getAttribute(themeAttribute) !== theme) {
       root.setAttribute(themeAttribute, theme);
     }

@@ -11,6 +11,7 @@
   var rows = Array.prototype.slice.call(document.querySelectorAll('.track'));
   var title = document.getElementById('stageTitle');
   var author = document.getElementById('stageAuthor');
+  var eyebrow = document.getElementById('stageEyebrow');
   var modeBtn = document.getElementById('ctlMode');
   var modeIcon = modeBtn.querySelector('.mode-btn__icon');
   var tagOst = document.getElementById('tagOst');
@@ -69,6 +70,12 @@
       modeBtn.setAttribute('title', tip);
     }
     stage.classList.toggle('is-playing', !!state.playing);
+    if (eyebrow) {
+      var nextEyebrow = state.playing
+        ? (root.lang === 'en' ? 'Now playing' : 'Đang ngân vang')
+        : (root.lang === 'en' ? 'Selected' : 'Đang chọn');
+      if (eyebrow.textContent !== nextEyebrow) eyebrow.textContent = nextEyebrow;
+    }
     if (muteBtn) {
       var isMuted = !!state.muted;
       stage.classList.toggle('is-muted', isMuted);
@@ -113,6 +120,8 @@
     paintSeek();
   });
   seek.addEventListener('change', function () { api.seek(seek.value / 1000); dragging = false; });
+  seek.addEventListener('pointerup', function () { dragging = false; });
+  seek.addEventListener('blur', function () { dragging = false; });
 
   document.addEventListener('site:music', function (e) { render(e.detail); progress(); });
   new MutationObserver(function () { render(); }).observe(root, { attributes: true, attributeFilter: ['lang'] });

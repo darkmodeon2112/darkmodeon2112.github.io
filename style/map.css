@@ -41,8 +41,13 @@
 }
 .map-btn:hover .map-needle,
 .map-btn[aria-expanded="true"] .map-needle { transform: rotate(90deg); }
-@media (max-width: 22rem) {
-  .map-btn { width: 2.4rem; padding: 0; }
+@media (max-width: 27rem) {
+  .map-btn { width: 4.85rem; min-height: 2.05rem; gap: .26rem; padding: 0 .35rem; }
+  .map-btn svg { width: .92rem; height: .92rem; }
+  .map-btn__label { font-size: .62rem; letter-spacing: .08em; margin-inline-end: -.08em; }
+}
+@media (max-width: 21.5rem) {
+  .map-btn { width: 2.25rem; padding: 0; }
   .map-btn__label { display: none; }
 }
 @media (prefers-reduced-motion: reduce) {

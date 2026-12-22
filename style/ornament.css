@@ -33,8 +33,6 @@
   /* Hải đồ gọn cho màn hình nhỏ và điện thoại (tập trung hai góc trên và lề hai bên, giữ thoáng chữ giữa) */
   --orn-chart-mobile: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 340' fill='none' stroke='%23b87a18'%3E%3Cdefs%3E%3CradialGradient id='g' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='1' gradientTransform='translate(210 170) scale(235.2 176.8)'%3E%3Cstop offset='.58' stop-color='%23fff'/%3E%3Cstop offset='.98' stop-color='%23000'/%3E%3C/radialGradient%3E%3Cmask id='m'%3E%3Crect width='420' height='340' fill='url(%23g)'/%3E%3C/mask%3E%3C/defs%3E%3Cg mask='url(%23m)' opacity='.68'%3E%3Cpath d='M12 58Q110 92 172 34M408 58Q310 92 248 34' stroke-width='.65' opacity='.46'/%3E%3Cpath d='M8 148Q82 114 128 164M412 148Q338 114 292 164' stroke-width='.6' stroke-dasharray='1.8 4.5' opacity='.38'/%3E%3Cpath d='M14 276Q88 238 134 282M406 276Q332 238 286 282' stroke-width='.6' opacity='.38'/%3E%3Cpath d='M42 54A11 11 0 1 0 54 71A8.5 8.5 0 1 1 42 54Z' stroke-width='.78' opacity='.62'/%3E%3Ccircle cx='376' cy='62' r='8.5' stroke-width='.72' opacity='.55'/%3E%3Cpath d='M376 47V51M376 73V77M361 62H365M387 62H391M365.5 51.5L368.5 54.5M383.5 69.5L386.5 72.5M386.5 51.5L383.5 54.5M368.5 69.5L365.5 72.5' stroke-width='.65' opacity='.5'/%3E%3Cpath d='M26 205L54 186L72 214M394 205L366 186L348 214' stroke-width='.55' stroke-dasharray='1.4 3.4' opacity='.46'/%3E%3Cg fill='%23b87a18' stroke='none' opacity='.6'%3E%3Ccircle cx='26' cy='205' r='1.4'/%3E%3Ccircle cx='54' cy='186' r='1.2'/%3E%3Ccircle cx='72' cy='214' r='1.3'/%3E%3Ccircle cx='394' cy='205' r='1.4'/%3E%3Ccircle cx='366' cy='186' r='1.2'/%3E%3Ccircle cx='348' cy='214' r='1.3'/%3E%3Ccircle cx='88' cy='102' r='1.1'/%3E%3Ccircle cx='332' cy='102' r='1.1'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
 
-  /* Họa tiết sao và đường chân trời mảnh cho phần đầu trang truyện ngắn */
-
   /* Góc khung trang sách: góc vát trung cổ kèm cung trắc tinh và sao la bàn (khác biệt với nét lá uốn của thẻ) */
   --orn-page-corner-tl: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='%23b87a18' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 50V11L11 3H50' stroke-width='.9' opacity='.46'/%3E%3Cpath d='M7.5 40V13.5L13.5 7.5H40' stroke-width='.65' opacity='.26'/%3E%3Cpath d='M3 32A29 29 0 0 0 32 3' stroke-width='.72' opacity='.4'/%3E%3Cpath d='M3 25A22 22 0 0 0 25 3' stroke-width='.6' stroke-dasharray='1.2 3.8' opacity='.36'/%3E%3Cpath d='M23.5 23.5L26.3 26.3M29.8 14.1L32.6 15.2M14.1 29.8L15.2 32.6' stroke-width='.7' opacity='.44'/%3E%3Cpath d='M14.5 10.2L15.6 13.4L18.8 14.5L15.6 15.6L14.5 18.8L13.4 15.6L10.2 14.5L13.4 13.4Z' stroke-width='.75' opacity='.58'/%3E%3Ccircle cx='14.5' cy='14.5' r='1' fill='%23b87a18' fill-opacity='.62' stroke='none'/%3E%3C/svg%3E");
   --orn-page-corner-tr: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='%23b87a18' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M61 50V11L53 3H14' stroke-width='.9' opacity='.46'/%3E%3Cpath d='M56.5 40V13.5L50.5 7.5H24' stroke-width='.65' opacity='.26'/%3E%3Cpath d='M61 32A29 29 0 0 1 32 3' stroke-width='.72' opacity='.4'/%3E%3Cpath d='M61 25A22 22 0 0 1 39 3' stroke-width='.6' stroke-dasharray='1.2 3.8' opacity='.36'/%3E%3Cpath d='M40.5 23.5L37.7 26.3M34.2 14.1L31.4 15.2M49.9 29.8L48.8 32.6' stroke-width='.7' opacity='.44'/%3E%3Cpath d='M49.5 10.2L50.6 13.4L53.8 14.5L50.6 15.6L49.5 18.8L48.4 15.6L45.2 14.5L48.4 13.4Z' stroke-width='.75' opacity='.58'/%3E%3Ccircle cx='49.5' cy='14.5' r='1' fill='%23b87a18' fill-opacity='.62' stroke='none'/%3E%3C/svg%3E");
@@ -317,7 +315,7 @@ body::before {
 .emblem img,
 .world-emblem {
   filter: drop-shadow(var(--orn-emblem-shadow));
-  contain: layout style paint;
+  contain: layout style;
   transform: translateZ(0);
 }
 
@@ -350,6 +348,17 @@ body::before {
       var(--orn-hair) 82%,
       transparent
     ) center top 7px / 100% 1px no-repeat;
+}
+/* Phần đầu trang con đã khép bằng hoa văn sách cổ hoặc khuông nhạc nên bỏ đường ngăn thừa ngay dưới. */
+.sub-hero + .section {
+  background: none;
+  padding-block-start: clamp(1.3rem, 3.2vw, 2.1rem);
+}
+.author-door {
+  padding-block-start: clamp(2.55rem, 6vw, 4rem);
+}
+.author-door::before {
+  display: none;
 }
 
 /* ================= KHUNG THẺ SÁCH CỔ ================= */

@@ -180,10 +180,13 @@
   function resize() {
     W = window.innerWidth; H = window.innerHeight;
     dpr = Math.min(window.devicePixelRatio || 1, W < 640 ? 1.75 : 2);
-    canvas.width = Math.round(W * dpr);
-    canvas.height = Math.round(H * dpr);
-    ctx.imageSmoothingEnabled = true;
-    ctx.imageSmoothingQuality = 'low';       // lá đã vẽ sẵn đúng cỡ nên không cần lọc nặng
+    var nw = Math.round(W * dpr), nh = Math.round(H * dpr);
+    if (canvas.width !== nw || canvas.height !== nh) {
+      canvas.width = nw;
+      canvas.height = nh;
+      ctx.imageSmoothingEnabled = true;
+      ctx.imageSmoothingQuality = 'low';       // lá đã vẽ sẵn đúng cỡ nên không cần lọc nặng
+    }
     wanted = leafCount();
   }
 
@@ -349,6 +352,15 @@
       pointer.vy = fresh ? clamp((e.clientY - pointer.y) / dtp, -900, 900) * 0.12 : 0;
       pointer.x = e.clientX; pointer.y = e.clientY; pointer.t = now;
     }, { passive: true });
+
+    function syncPreference() {
+      var prev = enabled;
+      enabled = !isReader;
+      loadPreference();
+      if (enabled !== prev) apply();
+    }
+    window.addEventListener('pageshow', function (e) { if (e.persisted) syncPreference(); });
+    window.addEventListener('storage', function (e) { if (e.key === KEY || e.key === null) syncPreference(); });
 
     document.addEventListener('visibilitychange', function () { if (document.hidden) stop(); else start(); });
     if (reduceMotion.addEventListener) reduceMotion.addEventListener('change', apply);

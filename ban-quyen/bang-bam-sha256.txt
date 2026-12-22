@@ -3,6 +3,7 @@
 # Lập ngày / Generated: 2026-12-21
 # Commit nền (trước khi chỉnh thẻ ID3): 503b1b08eb3b3770d3bc3aff34a41282f4612c37
 # Cập nhật 21/12/2026: đồng bộ tên tác giả Nguyễn Duy Anh, tên miền darkmodeon2112.github.io, liên kết mới, thẻ ID3 cho cả 10 bản nhạc và tính lại toàn bộ bảng băm SHA-256.
+# Cập nhật 22/12/2026: rà soát sửa lỗi kỹ thuật, tối ưu SEO/truy cập, đồng bộ giọng văn giao diện/biên niên sử và cập nhật bảng băm SHA-256 (giữ nguyên toàn bộ tác phẩm và tệp âm thanh).
 #
 # PHẦN A: băm của 3 bản nhạc ở trạng thái GỐC (trước khi bổ sung thẻ ID3, commit 503b1b0).
 # 423895c500406002a6ae857c749f4f0e411ab0236991c875a4af7676592656d0  audio/beyond-the-pale-horizon.mp3  (gốc / original)
@@ -11,10 +12,10 @@
 #
 # PHẦN B: băm toàn bộ tệp ở trạng thái hiện tại. Kiểm tra từ thư mục gốc repo bằng: grep -v '^#' ban-quyen/bang-bam-sha256.txt | sha256sum -c -
 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  .nojekyll
-2ad3c7ca6dbfc8faa4b7e626fa5f1f2ac9e06e878be2e41a418eceb1ed46a4c9  404.html
+aca065ce5360d645153f3bd594fc926fd792532cfc87b5636e42017218997d95  404.html
 a66709544060708954cf4e877c67eaef4042c3ca00e20b008abd4a1a82ce0685  LICENSE
 a8878e1d2c4e8f347cf5fc78f8b2d062d6fca893427341ee6fb11b1c7cf3ad12  README.md
-7ce390eb864f4175c10347c1da44cec369ba436cb403e41a371f063c3832314c  am-nhac/index.html
+ee34e07d72276c2fa81f22db4608cc0e85855a150fa1241f230af58a4633faf3  am-nhac/index.html
 a13c22d62f83cc29f5b647575929c37e857974812b305018a24eaeedef38bc56  apple-touch-icon.png
 6b7f8f73609a25ea78c891e34cf37b06f8a676b7ea986e941e43b009110f2a85  assets/fonts/be-vietnam-pro-OFL.txt
 f7a2811e471c2973a1179ce39da3ad6bb8082381aa8d1535ccfcbc3d6d78a052  assets/fonts/be-vietnam-pro-normal-400-latin-ext.woff2
@@ -57,41 +58,41 @@ bbdc890d2005e7c4ad1072a8e6020e68c8fe930f2eea304cc04dc3e65fe84354  audio/lanterns
 2a71098684c57bcb9059f4412fb3361e478d01283533b54702229a0022929c3c  favicon.ico
 25b57da525c8df03b911b37e9e23f2be3b0804f59489000f6be95ce590001400  favicon.svg
 1a1dbe176bc233b499d35a57db7513f2941c99ab9759f177830c9149be99005b  gitattributes.txt
-c71cdb739b61cc0edd82c0e750f5680a1766a25c14018d85ed9d6d9892e962a7  hanh-trinh-cua-lyra/index.html
-05b213f7c2b118b644150f196dfe2b92cf9c8e5a7e01a68e3c7b363de38f6ffe  index.html
+c7bba0884dde5bab4385e62508aa7d9d7fa2e30c15031a5745c42b835b04daa3  hanh-trinh-cua-lyra/index.html
+b9a1e646e8de7231fd7f9460bd02480c099266cc34b50c48ff4f2a47324ab1ed  index.html
 a336e14624949369c6986e1662bc7023dab43e7b4d13ad853afb63e79a2af491  og-image.png
 4b4aa828f70e141757d0d2ea3bcbc322449a2749eee1e9f57c8a8042daf6dbc9  robots.txt
-e4d222d5204edef83b75f417a705f45add7a9aea3bde2d18e53e42eda87a0656  script/appearance.js
-70483ee606ddc882f0a281e62fe83e516c48338c7018d97119132584de86fb02  script/leaves.js
-6b4deb891b8a806d8eb8a499c1ea18dbde19befd5d225193775284a9849fcdd9  script/map.js
-0697d3a1c35ae225829132ae9e377ad3a156d68816ab3d1fe9270008c90cca0d  script/music-page.js
-69f34045a10216bc90c123ad2249b973112f8849ce8c538b24c505bd575998d4  script/reader.js
-7ee828da4f0505add6d4a190cd93d1465f7d2da0790709d996c89799ea2f131e  script/site.js
+262683f0e4023dfb5e0a0f0d2012c9e70cdf42defcaf31e6dad2f505a2f0f76f  script/appearance.js
+a0f78d12d64e33bc42b6a75f124d5115e817ab9c1750e90084b9dceaf2c041ee  script/leaves.js
+0abc61fc4efd59516d5e61b78baf738ec750cb556b54e2b908804cd9edbc7449  script/map.js
+b0f45fd06216f82ce6f457da7267ee5abe189951564f162f207869a576e67fdc  script/music-page.js
+0980dd4e22a23b001e600a04d2b2275dae69a899b35e0032ce1d97a4d0b2e165  script/reader.js
+4ecc82f7e5907c47d5f8ec93aa1abea4c11e54f8ee22d2ffcc5c60a102e73a4d  script/site.js
 aaba03e72f71ef5f047db7cda45e42a3b30267ddf7325142af77089e760daf14  sitemap.xml
 3a8c4522ba452ec51b6b31d2b193b931a46c8b7132a52e0b2162fb4a7a395a91  style/fonts.css
-9c8b67d3b14031525a33259417cd4506d1660d0c28eae83db295baf4f3a9c7f7  style/home.css
-4e545ba6ea853c8173197003b681c94f5431cba371b51b99183b5ef3048e4096  style/map.css
-5169f31b22a01976372fcdf77e597c2c8530f7fbfa05911f3aa0261790bc6af5  style/music.css
-c3cafad4f23498571544a381c36a8866a17651cc474f0ecd732e87f34951f5b7  style/ornament.css
-886e15834c4431ec391464495b56d4b1a47634dea57f4cf42df9ab450cd6b926  style/reader.css
-5d490cbcaff46476b4fb1ee6156b3f371ac29b7f706a2233e96bdf44dabde92d  style/site.css
-2bd8417f989e6762095bd6e6c2a75c58abba1ff8effaf4fbc9b7e3f8d9f4403d  style/world.css
-185e66ac0dbf4f8c0f0454e15720b9dcb8f54ce4bced4bf723940567182ffed8  tac-gia/index.html
-0f1f804168b9e0fa390c6da914703397c9ff4bbfef42e7a3251b4c5ed8103c1f  theworldofninecontinents/index.html
-8d2704a7e7a7a2c666250a7bc47a313fc80975363d03e8e1fd727441d1c351e4  theworldofninecontinents/stories/lyra/index.html
+076fe7773a63a60e76bf09d94d4251f43e41788b324ee1985fec3fee6c910b8e  style/home.css
+4d173e271efb0ac828f62071f23ebe06419802d0122c2e159d7cb794600bf507  style/map.css
+f3081473ac2ab90d33aa36ca2dbbdfd345c0b6bf9415629eac51337079dece04  style/music.css
+3a4ee28e8273c3411941fc57f0f0399af2bbe6fb2871a4154becfd2d5feef460  style/ornament.css
+98e69e1f421a70e6f1b57bf2b1db4b0f56f0a3d5cf7b64cbd19037efb0d4512f  style/reader.css
+89096dcdca570925f9a3a82c826b644a25410e92c0c55800816d1c4bb298dc8a  style/site.css
+7e312d933e8f5297e7647e0c7f79d74b141517e2daca48b18e166332ee8a10b8  style/world.css
+4a8462ad4b5dd528071c9ea5fc85ca2e7410ec2e04777c9082a742b581b26c35  tac-gia/index.html
+7a9c334e39bad2388f6408a226c51c056d516ac3f32412fa4b3fd7f13440835c  theworldofninecontinents/index.html
+d5e6a8317fecb87ce38b43602739a2e7c32980a223985b4a1a831c4d6964def4  theworldofninecontinents/stories/lyra/index.html
 b9b8bc2a501f14126b368eb17f8a03b237ef8b381d77950655d0e79b852fa916  theworldofninecontinents/stories/lyra/lyra-offline.js
 3ee883b56ab598cf0dcedff3b216de54d0828d36e0a7db6ab8ecacdb6a7e5419  theworldofninecontinents/stories/lyra/lyra.md
 68fff15dbb0f5e56583e76c156f0c2006873fc11064430b361508822d7b99f13  tokens.css
-33b886a1ae164ec5c0769b47894b30fe46465e18f20c25640324dee5534d2c6e  truyen-ngan/index.html
-de33c15c25ae2f0de54395eb4361fac9a339036f84699bd2b28c8667033e2c83  truyen-ngan/ky-nguyen-silicon/index.html
+e40a66036d634e05807c92da3cac192cb05d41b6c4d95c047190cc5782863cf2  truyen-ngan/index.html
+474ed8666856694f79acfd64443e572ba00c6c5e778c6b95e07e9fa488fcc279  truyen-ngan/ky-nguyen-silicon/index.html
 57707b320e8984d211e85f34a56d421d8d5f5ee45216e35629d6ec05e666c7e8  truyen-ngan/ky-nguyen-silicon/ky-nguyen-silicon-offline.js
 174409ba8d1768a1bed006d5e56ec7fb6a9e2f69db063584a3a692b79dcdfaf3  truyen-ngan/ky-nguyen-silicon/ky-nguyen-silicon.md
-b99f0967d5071a45f5a1be0d8677a22a2a599ffa24f5e72f4cd70ee70cfee803  truyen-ngan/ngon-hai-dang-cuoi-cung/index.html
+db16a6d437fcfe2f1c89c83a65845efd7edc316a4e19d1091172a3c15f4ce6fd  truyen-ngan/ngon-hai-dang-cuoi-cung/index.html
 9d94c6dc2419918b3077f2ff41b47cc648a7cadbda1c3edec4ec71d0f1933854  truyen-ngan/ngon-hai-dang-cuoi-cung/ngon-hai-dang-cuoi-cung-offline.js
 4a289988cb5c7064a37aaae86882c577243646cb81af831667f803bdb732ea3f  truyen-ngan/ngon-hai-dang-cuoi-cung/ngon-hai-dang-cuoi-cung.md
-8efd8ae2ec998bbcaa0ed7b61c1d1f1c433a07932d776093c5730e8d97c454d2  truyen-ngan/nhung-hon-dao-bang-muc-in/index.html
+067d344f201cdc17cd7d79cef24f3f1e1601635bcd83ec0255af977f071de76e  truyen-ngan/nhung-hon-dao-bang-muc-in/index.html
 d3dd4e1c79d4835cd45151248573c7ab1a139b3c9825a56637fcf66965ae929e  truyen-ngan/nhung-hon-dao-bang-muc-in/nhung-hon-dao-bang-muc-in-offline.js
 8819467bc9c72f646a57c4606b2ae58a2c8f656d2a0bfd52a902a2ee65a6a111  truyen-ngan/nhung-hon-dao-bang-muc-in/nhung-hon-dao-bang-muc-in.md
-ef199cc4e1295df01d143cbcb1c1acdac715cb42d961af930399305e45d0d42b  truyen-ngan/tat-ca-chung-ta-deu-dang-tien-ve-phia-cai-chet-tat-yeu/index.html
+388e64690c0b9baed7505d9a26e87b23cc49d40b93d8af7cb5fe7a82f911b489  truyen-ngan/tat-ca-chung-ta-deu-dang-tien-ve-phia-cai-chet-tat-yeu/index.html
 c771f13a52f8835ed3de1ef5aac495f83125164cf4c3835f81a135329f7caf47  truyen-ngan/tat-ca-chung-ta-deu-dang-tien-ve-phia-cai-chet-tat-yeu/tat-ca-chung-ta-deu-dang-tien-ve-phia-cai-chet-tat-yeu-offline.js
 17284ef4d264c8c523803fb72ff312eff96e11fe385677b0ec2ee4f464ef9af5  truyen-ngan/tat-ca-chung-ta-deu-dang-tien-ve-phia-cai-chet-tat-yeu/tat-ca-chung-ta-deu-dang-tien-ve-phia-cai-chet-tat-yeu.md

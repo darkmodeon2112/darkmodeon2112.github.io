@@ -2,7 +2,7 @@
 <html lang="vi">
 <head>
 <meta charset="UTF-8">
-<script src="../script/appearance.js?v=20261221-1"></script>
+<script src="../script/appearance.js?v=20261222-1"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Âm nhạc - Nguyễn Duy Anh</title>
 <meta name="description" content="Phòng nghe nhạc của Nguyễn Duy Anh: mười khúc nhạc đi cùng tiền truyện Hành Trình Của Lyra và những dòng thời gian khác.">
@@ -13,20 +13,35 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Nguyễn Duy Anh">
 <meta property="og:locale" content="vi_VN">
+<meta property="og:locale:alternate" content="en_US">
 <meta property="og:title" content="Âm nhạc - Nguyễn Duy Anh">
 <meta property="og:description" content="Phòng nghe nhạc của Nguyễn Duy Anh: mười khúc nhạc đi cùng tiền truyện Hành Trình Của Lyra và những dòng thời gian khác.">
 <meta property="og:url" content="https://darkmodeon2112.github.io/am-nhac/">
 <meta property="og:image" content="https://darkmodeon2112.github.io/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Phòng nghe nhạc của Nguyễn Duy Anh">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="../style/fonts.css?v=20261206-4">
 <link rel="stylesheet" href="../tokens.css?v=20261206-10">
-<link rel="stylesheet" href="../style/site.css?v=20261221-7">
-<link rel="stylesheet" href="../style/home.css?v=20261221-1">
-<link rel="stylesheet" href="../style/ornament.css?v=20261219-1">
-<link rel="stylesheet" href="../style/map.css?v=20261219-1">
-<link rel="stylesheet" href="../style/music.css?v=20261221-3">
+<link rel="stylesheet" href="../style/site.css?v=20261222-1">
+<link rel="stylesheet" href="../style/home.css?v=20261222-1">
+<link rel="stylesheet" href="../style/ornament.css?v=20261222-1">
+<link rel="stylesheet" href="../style/map.css?v=20261222-1">
+<link rel="stylesheet" href="../style/music.css?v=20261222-1">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MusicPlaylist",
+  "name": "Phòng nghe nhạc - Nguyễn Duy Anh",
+  "url": "https://darkmodeon2112.github.io/am-nhac/",
+  "numTracks": 10,
+  "creator": {
+    "@type": "Person",
+    "name": "Nguyễn Duy Anh"
+  }
+}
+</script>
 </head>
 <body class="page-sub page-music">
 
@@ -99,9 +114,9 @@
         <span class="arm"></span>
       </div>
       <div class="stage__body">
-        <p class="eyebrow stage__eyebrow" data-i18n data-vi="Đang chọn" data-en="Selected">Đang chọn</p>
+        <p class="eyebrow stage__eyebrow" id="stageEyebrow" data-i18n data-vi="Đang chọn" data-en="Selected">Đang chọn</p>
         <h2 class="stage__title" id="stageTitle">Blade of the Fallen Star</h2>
-        <p class="stage__author" id="stageAuthor">Nguyễn Duy Anh</p>
+        <p class="stage__author" id="stageAuthor" data-i18n data-vi="Nguyễn Duy Anh" data-en="Nguyen Duy Anh">Nguyễn Duy Anh</p>
         <p class="stage__tags">
           <span class="mtag" id="tagOst" data-i18n data-vi="OST · Tiền truyện Lyra" data-en="OST · Lyra Prequel">OST · Tiền truyện Lyra</span>
           <span class="mtag" id="tagOther" hidden data-i18n data-vi="Dòng thời gian khác" data-en="Another timeline">Dòng thời gian khác</span>
@@ -126,7 +141,7 @@
     <div class="section-head">
       <p class="eyebrow" data-i18n data-vi="Original Soundtrack" data-en="Original Soundtrack">Original Soundtrack</p>
       <h2 id="ostHeading">The Journey of Lyra</h2>
-      <p class="tracks-note" data-i18n data-vi="Tám khúc nhạc đi cùng tiền truyện Hành Trình Của Lyra." data-en="Eight pieces that accompany the prequel The Journey of Lyra.">Tám khúc nhạc đi cùng tiền truyện Hành Trình Của Lyra.</p>
+      <p class="tracks-note" data-i18n data-vi="Tám khúc nhạc nương theo từng bước chân trong tiền truyện Hành Trình Của Lyra, từ đêm mưa Oakhaven đến tận vùng biển nơi thời gian lắng đọng." data-en="Eight pieces that follow every footstep of the prequel The Journey of Lyra, from Oakhaven’s rain to the waters where time falls still.">Tám khúc nhạc nương theo từng bước chân trong tiền truyện Hành Trình Của Lyra, từ đêm mưa Oakhaven đến tận vùng biển nơi thời gian lắng đọng.</p>
     </div>
     <ul class="tracks">
         <li class="track" data-track="blade-of-the-fallen-star" data-kind="ost">
@@ -210,7 +225,7 @@
     <div class="section-head">
       <p class="eyebrow" data-i18n data-vi="Dòng thời gian khác" data-en="Other timelines">Dòng thời gian khác</p>
       <h2 id="otherHeading" data-i18n data-vi="Những bản nhạc thuộc dòng thời gian khác" data-en="Music from other timelines">Những bản nhạc thuộc dòng thời gian khác</h2>
-      <p class="tracks-note" data-i18n data-vi="Hai khúc nhạc đứng ngoài bộ OST của Lyra, như tiếng vọng từ những dòng thời gian khác." data-en="Two pieces that stand outside Lyra’s soundtrack, like echoes from other timelines.">Hai khúc nhạc đứng ngoài bộ OST của Lyra, như tiếng vọng từ những dòng thời gian khác.</p>
+      <p class="tracks-note" data-i18n data-vi="Hai khúc nhạc đứng ngoài bộ nhạc nền của Lyra, tựa những tiếng vọng trầm lắng trôi về từ những dòng thời gian khác." data-en="Two pieces that stand beyond Lyra’s soundtrack, like quiet echoes drifting back from other timelines.">Hai khúc nhạc đứng ngoài bộ nhạc nền của Lyra, tựa những tiếng vọng trầm lắng trôi về từ những dòng thời gian khác.</p>
     </div>
     <ul class="tracks">
         <li class="track" data-track="lanterns-in-the-deep-night" data-kind="other" data-read="1">
@@ -251,17 +266,17 @@
 
 <script>
   window.SITE_PAGE = {
-    titleVi: 'Nguyễn Duy Anh - Âm nhạc',
-    titleEn: 'Nguyen Duy Anh - Music',
+    titleVi: 'Âm nhạc - Nguyễn Duy Anh',
+    titleEn: 'Music - Nguyen Duy Anh',
     descVi: 'Phòng nghe nhạc của Nguyễn Duy Anh: mười khúc nhạc đi cùng tiền truyện Hành Trình Của Lyra và những dòng thời gian khác.',
     descEn: 'The listening room of Nguyen Duy Anh: ten pieces of music that accompany the prequel The Journey of Lyra and other timelines.',
     musicGroup: 'main',
     audioBase: '../'
   };
 </script>
-<script src="../script/map.js?v=20261221-1"></script>
-<script src="../script/site.js?v=20261221-6"></script>
-<script src="../script/music-page.js?v=20261221-4" defer></script>
-<script src="../script/leaves.js?v=20261220-6" defer></script>
+<script src="../script/map.js?v=20261222-1"></script>
+<script src="../script/site.js?v=20261222-1"></script>
+<script src="../script/music-page.js?v=20261222-1" defer></script>
+<script src="../script/leaves.js?v=20261222-1" defer></script>
 </body>
 </html>

@@ -2,10 +2,10 @@
 <html lang="vi">
 <head>
 <meta charset="UTF-8">
-<script src="/script/appearance.js?v=20261221-1"></script>
+<script src="/script/appearance.js?v=20261222-1"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="robots" content="noindex">
-<title>Không tìm thấy trang - Nguyễn Duy Anh</title>
+<title>Miền đất đã khuất sương - Nguyễn Duy Anh</title>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -20,10 +20,10 @@
     box-sizing: border-box;
     background: var(--color-paper);
     color: var(--color-ink);
-    font-family: var(--font-body);
+    font-family: var(--font-text);
     text-align: center;
   }
-  .lost { max-width: 30rem; }
+  .lost { max-width: 31rem; }
   .lost__code {
     margin: 0;
     color: var(--color-accent);
@@ -33,13 +33,15 @@
   }
   .lost__title {
     margin: 0.7rem 0 0;
-    font: 600 clamp(2rem, 8vw, 3.2rem)/1.1 var(--font-display);
+    font: 600 clamp(2rem, 8vw, 3.2rem)/1.12 var(--font-display);
+    text-wrap: balance;
   }
   .lost__text {
     margin: 1rem 0 0;
     color: var(--color-ink-soft);
-    font-size: 1rem;
-    line-height: 1.7;
+    font-size: var(--reader-font-size, 1rem);
+    line-height: 1.75;
+    text-wrap: pretty;
   }
   .lost__links {
     display: flex;
@@ -59,21 +61,23 @@
     background: var(--paper-raised);
     font: 700 0.85rem/1 var(--font-body);
     text-decoration: none;
+    transition: background-color 160ms ease, border-color 160ms ease, filter 160ms ease;
   }
   .lost__btn--main { border-color: transparent; background: var(--color-accent); color: var(--accent-ink); }
-  .lost__btn:hover { filter: brightness(1.06); }
+  .lost__btn:hover { background: var(--amber-soft-bg); }
+  .lost__btn--main:hover { background: var(--color-accent); filter: brightness(1.08); }
   .lost__btn:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 3px; }
 </style>
 </head>
 <body>
   <main class="lost" id="main">
     <p class="lost__code">404</p>
-    <h1 class="lost__title" data-i18n data-vi="Trang này đã lạc đường" data-en="This page has lost its way">Trang này đã lạc đường</h1>
-    <p class="lost__text" data-i18n data-vi="Đường dẫn bạn mở không còn tồn tại, hoặc chưa từng có trang nào ở đó. Mời bạn quay về cõi viết để đi tiếp." data-en="The link you opened no longer exists, or there was never a page there. Come back to the writing realm and carry on.">Đường dẫn bạn mở không còn tồn tại, hoặc chưa từng có trang nào ở đó. Mời bạn quay về cõi viết để đi tiếp.</p>
+    <h1 class="lost__title" data-i18n data-vi="Miền đất này đã khuất sau làn sương" data-en="This shore has vanished into the mist">Miền đất này đã khuất sau làn sương</h1>
+    <p class="lost__text" data-i18n data-vi="Lối đi bạn vừa chạm tới đã phai dấu trên hải đồ, hoặc chưa từng được khắc nét mực nào. Mời người lữ hành quay lại ngọn đèn nơi ngưỡng cửa cõi viết để bước tiếp." data-en="The path you stepped onto has faded from the chart, or was never drawn in ink at all. Return to the lantern at the threshold of the writing realm and carry on.">Lối đi bạn vừa chạm tới đã phai dấu trên hải đồ, hoặc chưa từng được khắc nét mực nào. Mời người lữ hành quay lại ngọn đèn nơi ngưỡng cửa cõi viết để bước tiếp.</p>
     <div class="lost__links">
-      <a class="lost__btn lost__btn--main" href="/" data-i18n data-vi="Về trang chủ" data-en="Back to home">Về trang chủ</a>
+      <a class="lost__btn lost__btn--main" href="/" data-i18n data-vi="Về ngưỡng cửa cõi viết" data-en="Return home">Về ngưỡng cửa cõi viết</a>
       <a class="lost__btn" href="/theworldofninecontinents/" data-i18n data-vi="The World of Nine Continents" data-en="The World of Nine Continents">The World of Nine Continents</a>
-      <a class="lost__btn" href="/truyen-ngan/" data-i18n data-vi="Truyện ngắn" data-en="Short stories">Truyện ngắn</a>
+      <a class="lost__btn" href="/truyen-ngan/" data-i18n data-vi="Truyện ngắn" data-en="Short Stories">Truyện ngắn</a>
     </div>
   </main>
   <script>
@@ -83,7 +87,7 @@
       try { var saved = localStorage.getItem('site-language'); if (saved === 'en') lang = 'en'; } catch (e) {}
       if (lang !== 'en') return;
       document.documentElement.lang = 'en';
-      document.title = 'Page not found - Nguyen Duy Anh';
+      document.title = 'Shore vanished into the mist - Nguyen Duy Anh';
       var els = document.querySelectorAll('[data-i18n]');
       for (var i = 0; i < els.length; i++) els[i].textContent = els[i].getAttribute('data-en');
     })();

@@ -247,11 +247,18 @@
     var tools = document.getElementById('mastTools');
     var dock = document.getElementById('musicDock');
     if (!tools || !dock || document.getElementById('leafToggle')) return;
+    var leafKey = page.readerManaged ? 'twonc-leaves-reader' : 'twonc-leaves';
+    var leafOn = !page.readerManaged;
+    try {
+      var leafSaved = localStorage.getItem(leafKey);
+      if (leafSaved === '1') leafOn = true;
+      else if (leafSaved === '0') leafOn = false;
+    } catch (e) {}
     var btn = document.createElement('button');
     btn.className = 'music-fab leaf-toggle';
     btn.type = 'button';
     btn.id = 'leafToggle';
-    btn.setAttribute('aria-pressed', 'true');
+    btn.setAttribute('aria-pressed', leafOn ? 'true' : 'false');
     btn.setAttribute('aria-label', 'Bật hoặc tắt hiệu ứng lá rơi');
     btn.setAttribute('data-aria-vi', 'Bật hoặc tắt hiệu ứng lá rơi');
     btn.setAttribute('data-aria-en', 'Toggle falling leaves');
@@ -341,8 +348,9 @@
       });
     });
 
-    var saved = null;
-    try { saved = localStorage.getItem('site-language'); } catch (e) {}
+    function readSavedLanguage() {
+      try { return localStorage.getItem('site-language') === 'en' ? 'en' : 'vi'; } catch (e) { return 'vi'; }
+    }
     // Always apply on load, even with no saved preference, and do it
     // immediately (no fade/delay). This guarantees [data-i18n] elements
     // get their innerHTML applied (escaped markup in data-vi/data-en
@@ -351,7 +359,17 @@
     // (e.g. via in-app browsers that don't share cookies/localStorage
     // with a normal browser session) would see raw escaped HTML as plain
     // text instead of rendered links.
-    applyLanguage(saved === 'en' ? 'en' : 'vi', false);
+    applyLanguage(readSavedLanguage(), false);
+    window.addEventListener('pageshow', function (e) {
+      if (!e.persisted) return;
+      var next = readSavedLanguage();
+      if (document.documentElement.lang !== next) applyLanguage(next, false);
+    });
+    window.addEventListener('storage', function (e) {
+      if (e.key !== 'site-language' && e.key !== null) return;
+      var next = readSavedLanguage();
+      if (document.documentElement.lang !== next) applyLanguage(next, false);
+    });
   })();
 
   // ===== CHẾ ĐỘ NỀN ĐỌC =====
@@ -401,10 +419,12 @@
       toggle.setAttribute('aria-expanded', 'false');
     }
     closeSettingsMenu = closeMenu;
+    window.SITE.closeSettingsMenu = closeMenu;
 
     function openMenu() {
       if (typeof closeMusicMenu === 'function') closeMusicMenu();
       if (window.SITE && typeof window.SITE.closeTocDrawer === 'function') window.SITE.closeTocDrawer();
+      if (window.SITE && typeof window.SITE.closeMapDrawer === 'function') window.SITE.closeMapDrawer();
       menu.classList.add('open');
       toggle.setAttribute('aria-expanded', 'true');
     }
@@ -476,7 +496,7 @@
     var ICON_PAUSE = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6.5" y="5" width="4" height="14" rx="1.2"/><rect x="13.5" y="5" width="4" height="14" rx="1.2"/></svg>';
 
     var audio = document.createElement('audio');
-    audio.preload = 'metadata';
+    audio.preload = 'none';
     audio.hidden = true;
     audio.setAttribute('playsinline', '');
     dock.appendChild(audio);
@@ -520,6 +540,7 @@
       }
     } catch (e) {}
 
+    audio.preload = (enabled || document.getElementById('stage')) ? 'metadata' : 'none';
     audio.muted = muted;
 
     function clamp(v, lo, hi) { return Math.max(lo, Math.min(hi, v)); }
@@ -636,6 +657,13 @@
       if (typeof closeSettingsMenu === 'function') closeSettingsMenu();
       if (window.SITE && typeof window.SITE.closeTocDrawer === 'function') window.SITE.closeTocDrawer();
       if (window.SITE && typeof window.SITE.closeDisplayPopover === 'function') window.SITE.closeDisplayPopover();
+      if (window.SITE && typeof window.SITE.closeMapDrawer === 'function') window.SITE.closeMapDrawer();
+      if (audio.preload === 'none') {
+        audio.preload = 'metadata';
+        if (audio.readyState === 0 && audio.src) {
+          try { audio.load(); } catch (e) {}
+        }
+      }
       isMusicOpen = true;
       dock.classList.add('open');
       fab.setAttribute('aria-expanded', 'true');
@@ -674,10 +702,9 @@
       }
       if (playBtn) {
         playBtn.classList.toggle('is-active', activeAttempt);
-        playBtn.setAttribute('aria-pressed', enabled ? 'true' : 'false');
+        playBtn.setAttribute('aria-pressed', activeAttempt ? 'true' : 'false');
       }
       if (modeBtn) {
-        var mi = MODE_INFO[mode];
         var tip = modeTip(mode, lang);
         if (modeBtn.getAttribute('data-mode-now') !== mode) {
           modeBtn.setAttribute('data-mode-now', mode);
@@ -757,7 +784,12 @@
     }
     function onFirstGesture(e) {
       if (!enabled || !awaitingGesture) { detachGestureResume(); return; }
-      if (clickedInside(e, popover)) return;
+      if (e.type === 'keydown' && (e.key === 'Escape' || e.key === 'Tab' || e.metaKey || e.ctrlKey || e.altKey)) return;
+      // Bỏ qua cú chạm trực tiếp vào hộp nhạc hoặc khu vực trình phát trên trang Âm nhạc để không tranh chấp với nút điều khiển.
+      if (clickedInside(e, dock)) return;
+      var stageEl = document.getElementById('stage');
+      if (stageEl && clickedInside(e, stageEl)) return;
+      if (e.target && e.target.closest && e.target.closest('.tracks')) return;
       detachGestureResume();
       startPlayback();
     }
@@ -772,6 +804,7 @@
     function startPlayback() {
       var mySeq = ++opSeq;
       cancelFade();
+      audio.preload = 'metadata';
       if (loadError || audio.error) {
         loadError = false;
         try { audio.load(); } catch (e) {}
@@ -915,6 +948,7 @@
       try { localStorage.setItem(KEY_TRACK, track.id); } catch (e) {}
       var targetSrc = audioBase + track.file + '?v=20261221-2'; // đổi số này mỗi khi thay tệp nhạc để trình duyệt tải bản mới
       loadError = false;
+      if (autoPlay) audio.preload = 'metadata';
       if (audio.getAttribute('data-track-id') !== track.id || audio.error) {
         audio.setAttribute('data-track-id', track.id);
         audio.src = targetSrc;
@@ -1064,7 +1098,7 @@
       step: function (d) { if (d < 0) goPrev(); else goNext(); },
       seek: function (ratio) {
         var dur = isFinite(audio.duration) && audio.duration > 0 ? audio.duration : 0;
-        if (dur) { audio.currentTime = clamp(ratio, 0, 1) * dur; updateProgress(); }
+        if (dur) { audio.currentTime = clamp(ratio, 0, 1) * dur; updateProgress(); syncMediaPosition(); }
       }
     };
 
@@ -1132,11 +1166,7 @@
 
     if (playBtn) {
       playBtn.addEventListener('click', function () {
-        if (enabled && awaitingGesture && audio.paused) {
-          startPlayback();
-        } else {
-          setMusicEnabled(!enabled, true);
-        }
+        setMusicEnabled(!isActive(), true);
       });
     }
 
@@ -1181,8 +1211,19 @@
       progressTrack.addEventListener('keydown', function (e) {
         var dur = isFinite(audio.duration) && audio.duration > 0 ? audio.duration : 0;
         if (!dur) return;
-        if (e.key === 'ArrowRight') { e.preventDefault(); audio.currentTime = clamp(audio.currentTime + 5, 0, dur); updateProgress(); }
-        else if (e.key === 'ArrowLeft') { e.preventDefault(); audio.currentTime = clamp(audio.currentTime - 5, 0, dur); updateProgress(); }
+        var nextTime = null;
+        if (e.key === 'ArrowRight') nextTime = clamp(audio.currentTime + 5, 0, dur);
+        else if (e.key === 'ArrowLeft') nextTime = clamp(audio.currentTime - 5, 0, dur);
+        else if (e.key === 'PageUp') nextTime = clamp(audio.currentTime + 15, 0, dur);
+        else if (e.key === 'PageDown') nextTime = clamp(audio.currentTime - 15, 0, dur);
+        else if (e.key === 'Home') nextTime = 0;
+        else if (e.key === 'End') nextTime = dur;
+        if (nextTime !== null) {
+          e.preventDefault();
+          audio.currentTime = nextTime;
+          updateProgress();
+          syncMediaPosition();
+        }
       });
     }
 
@@ -1217,13 +1258,15 @@
     function openDrawer(triggerEl) {
       if (typeof closeSettingsMenu === 'function') closeSettingsMenu();
       if (typeof closeMusicMenu === 'function') closeMusicMenu();
+      if (window.SITE && typeof window.SITE.closeMapDrawer === 'function') window.SITE.closeMapDrawer();
       lastTrigger = triggerEl || document.activeElement;
       if (typeof updateTocActive === 'function') updateTocActive();
       backdrop.hidden = false;
       drawer.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
       isOpen = true;
       syncTriggerStates(true);
-      if (closeBtn) closeBtn.focus();
+      if (closeBtn) closeBtn.focus({ preventScroll: true });
     }
 
     function closeDrawer(restoreFocus) {
@@ -1231,9 +1274,10 @@
       isOpen = false;
       backdrop.hidden = true;
       drawer.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
       syncTriggerStates(false);
       if (restoreFocus && lastTrigger && typeof lastTrigger.focus === 'function') {
-        lastTrigger.focus();
+        lastTrigger.focus({ preventScroll: true });
       }
     }
 
@@ -1252,15 +1296,32 @@
     backdrop.addEventListener('click', function () { closeDrawer(true); });
 
     document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape' && isOpen) {
+      if (!isOpen) return;
+      if (e.key === 'Escape') {
         e.preventDefault();
         closeDrawer(true);
+      } else if (e.key === 'Tab') {
+        var items = drawer.querySelectorAll('a[href], button:not(:disabled)');
+        if (!items.length) return;
+        var first = items[0];
+        var last = items[items.length - 1];
+        if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+        else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
       }
     });
 
+    window.addEventListener('pageshow', function (e) { if (e.persisted) closeDrawer(false); });
+
     drawer.addEventListener('click', function (e) {
       var anchor = e.target.closest && e.target.closest('a.drawer-chapter-btn');
-      if (anchor) closeDrawer(false);
+      if (!anchor) return;
+      closeDrawer(false);
+      var id = (anchor.getAttribute('href') || '').slice(1);
+      var target = id ? document.getElementById(id) : null;
+      if (target) {
+        if (!target.hasAttribute('tabindex')) target.setAttribute('tabindex', '-1');
+        target.focus({ preventScroll: true });
+      }
     });
 
     if (tocTargets.length) {

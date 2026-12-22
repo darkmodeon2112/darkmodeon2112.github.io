@@ -128,7 +128,7 @@
   border-block-start: 1px solid var(--orn-hair, var(--color-rule));
 }
 .story-item__top { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem .6rem; }
-.story-item__title { font: 600 clamp(1.42rem, 3vw, 1.88rem)/1.18 var(--font-display); }
+.story-item__title { margin: 0; font: 600 clamp(1.42rem, 3vw, 1.88rem)/1.18 var(--font-display); }
 .story-item__blurb { display: block; margin-block-start: .5rem; color: var(--color-ink-soft); text-wrap: pretty; }
 
 .about__identity { margin: .48rem 0 0; color: var(--color-ink-soft); font-size: .88rem; }

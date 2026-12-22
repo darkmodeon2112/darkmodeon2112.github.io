@@ -185,7 +185,7 @@
 
   function toRoman(num) {
     var romans = [
-      [10, 'X'], [9, 'IX'], [5, 'V'], [4, 'IV'], [1, 'I']
+      [50, 'L'], [40, 'XL'], [10, 'X'], [9, 'IX'], [5, 'V'], [4, 'IV'], [1, 'I']
     ];
     var res = '';
     for (var i = 0; i < romans.length; i++) {
@@ -281,19 +281,37 @@
   function applyTheme(theme, save) {
     if (theme !== 'light' && theme !== 'sepia' && theme !== 'dark') theme = 'light';
     state.theme = theme;
-    root.setAttribute('data-reader-theme', theme);
+    if (window.siteAppearance) {
+      window.siteAppearance.apply(theme, save);
+    } else {
+      root.setAttribute('data-reader-theme', theme);
+      if (save) {
+        try { localStorage.setItem(STORAGE_KEY_THEME, theme); } catch (e) {}
+      }
+    }
     themeButtons.forEach(function (btn) {
       var active = btn.getAttribute('data-theme-opt') === theme;
       btn.setAttribute('aria-pressed', active ? 'true' : 'false');
     });
-    if (save) {
-      try { localStorage.setItem(STORAGE_KEY_THEME, theme); } catch (e) {}
-    }
+  }
+
+  function syncThemeFromStorage() {
+    var saved = window.siteAppearance ? window.siteAppearance.storedTheme() : null;
+    applyTheme(saved || root.getAttribute('data-reader-theme') || 'light', false);
   }
 
   function initDisplayPrefs() {
-    var savedTheme = root.getAttribute('data-reader-theme') || 'light';
-    applyTheme(savedTheme, false);
+    syncThemeFromStorage();
+    window.addEventListener('pageshow', function (e) {
+      if (e.persisted) {
+        syncThemeFromStorage();
+        closeDrawer(false);
+        closeDisplayPopover();
+      }
+    });
+    window.addEventListener('storage', function (event) {
+      if (event.key === STORAGE_KEY_THEME || event.key === null) syncThemeFromStorage();
+    });
     if (window.siteAppearance) {
       window.siteAppearance.bindFontControls(function () {
         refreshProgressMetrics();
@@ -366,7 +384,8 @@
     var nextOpen = displayPopover.hidden;
     if (nextOpen) {
       if (typeof window.SITE.closeMusicMenu === 'function') window.SITE.closeMusicMenu();
-      closeDrawer();
+      if (typeof window.SITE.closeMapDrawer === 'function') window.SITE.closeMapDrawer();
+      closeDrawer(false);
     }
     displayPopover.hidden = !nextOpen;
     displayToggleBtn.setAttribute('aria-expanded', nextOpen ? 'true' : 'false');
@@ -381,6 +400,7 @@
     if (!tocDrawer || !drawerBackdrop) return;
     closeDisplayPopover();
     if (typeof window.SITE.closeMusicMenu === 'function') window.SITE.closeMusicMenu();
+    if (typeof window.SITE.closeMapDrawer === 'function') window.SITE.closeMapDrawer();
     drawerBackdrop.hidden = false;
     tocDrawer.setAttribute('aria-hidden', 'false');
     if (tocToggleBtn) tocToggleBtn.setAttribute('aria-expanded', 'true');
@@ -388,18 +408,18 @@
 
     var activeItem = drawerChapterList && drawerChapterList.querySelector('.drawer-chapter-btn.is-active');
     if (activeItem) activeItem.scrollIntoView({ block: 'nearest' });
-    if (tocCloseBtn) tocCloseBtn.focus();
+    if (tocCloseBtn) tocCloseBtn.focus({ preventScroll: true });
   }
 
-  function closeDrawer() {
+  function closeDrawer(restoreFocus) {
     if (!isDrawerOpen()) return;
     drawerBackdrop.hidden = true;
     tocDrawer.setAttribute('aria-hidden', 'true');
     if (tocToggleBtn) tocToggleBtn.setAttribute('aria-expanded', 'false');
     document.body.style.overflow = '';
-    if (tocToggleBtn) tocToggleBtn.focus();
+    if (restoreFocus !== false && tocToggleBtn) tocToggleBtn.focus({ preventScroll: true });
   }
-  window.SITE.closeTocDrawer = closeDrawer;
+  window.SITE.closeTocDrawer = function () { closeDrawer(false); };
 
   function drawerItemTitle(ch, idx, lang) {
     if (lang === 'en') {
@@ -624,7 +644,7 @@
     state.loadError = true;
     readerStatus.hidden = false;
     chapterShell.hidden = true;
-    statusTitle.textContent = langNow() === 'en' ? 'Unable to load story' : 'Không thể tải nội dung truyện';
+    statusTitle.textContent = langNow() === 'en' ? 'Unable to unfold manuscript' : 'Chưa thể mở bản thảo';
     statusDesc.textContent = message;
     retryBtn.hidden = false;
   }
@@ -696,10 +716,10 @@
     chapterShell.hidden = true;
     var lang = langNow();
     var u = unitInfo(lang);
-    statusTitle.textContent = lang === 'en' ? 'Opening manuscript…' : 'Đang lật mở bản thảo…';
+    statusTitle.textContent = lang === 'en' ? 'Unfolding the manuscript…' : 'Đang lật mở bản thảo…';
     statusDesc.innerHTML = lang === 'en'
-      ? ('Loading text from <code>' + escapeHtml(cfg.mdUrl) + '</code>.')
-      : ('Đang gom góp nội dung từ <code>' + escapeHtml(cfg.mdUrl) + '</code> (' + u.plural + ').');
+      ? ('Gathering the pages from <code>' + escapeHtml(cfg.mdUrl) + '</code>.')
+      : ('Đang gom góp từng trang chữ từ <code>' + escapeHtml(cfg.mdUrl) + '</code> (' + u.plural + ').');
     retryBtn.hidden = true;
 
     fetch(cfg.mdUrl)
@@ -714,13 +734,13 @@
             .then(applyLoadedMarkdown)
             .catch(function () {
               showLoadError(langNow() === 'en'
-                ? 'The browser blocked loading the local Markdown file over file://. Open the page via GitHub Pages or a local HTTP server.'
-                : 'Trình duyệt chặn tải file cục bộ qua giao thức file://. Hãy mở trang qua GitHub Pages hoặc một máy chủ HTTP cục bộ.');
+                ? 'The browser blocked reading the local manuscript over file://. Open this page via GitHub Pages or a local HTTP server.'
+                : 'Trình duyệt chặn mở bản thảo cục bộ qua giao thức file://. Hãy mở trang qua GitHub Pages hoặc một máy chủ HTTP cục bộ.');
             });
         }
         var msg = langNow() === 'en'
-          ? ('Error reading Markdown file (' + (err && err.message ? err.message : 'unknown') + ').')
-          : ('Đã xảy ra lỗi khi đọc tệp Markdown (' + (err && err.message ? err.message : 'không xác định') + ').');
+          ? ('Could not unfold the manuscript (' + (err && err.message ? err.message : 'unknown') + ').')
+          : ('Chưa thể mở bản thảo lúc này (' + (err && err.message ? err.message : 'không xác định') + ').');
         showLoadError(msg);
       });
   }
@@ -730,6 +750,9 @@
   var prevOnLangChange = window.SITE_PAGE.onLanguageChange;
   window.SITE_PAGE.onLanguageChange = function (lang) {
     if (typeof prevOnLangChange === 'function') prevOnLangChange(lang);
+    if (state.loadError && statusTitle) {
+      statusTitle.textContent = lang === 'en' ? 'Unable to unfold manuscript' : 'Chưa thể mở bản thảo';
+    }
     if (!state.chapters.length) return;
     updateDrawerLabels(lang);
     renderCurrentChapterHeaderAndBody(lang);
@@ -747,7 +770,7 @@
   if (tocToggleBtn) {
     tocToggleBtn.addEventListener('click', function () {
       closeDisplayPopover();
-      if (isDrawerOpen()) closeDrawer();
+      if (isDrawerOpen()) closeDrawer(true);
       else openDrawer();
     });
   }
@@ -767,13 +790,26 @@
     if (!inside) closeDisplayPopover();
   });
 
-  if (tocCloseBtn) tocCloseBtn.addEventListener('click', closeDrawer);
-  if (drawerBackdrop) drawerBackdrop.addEventListener('click', closeDrawer);
+  if (tocCloseBtn) tocCloseBtn.addEventListener('click', function () { closeDrawer(true); });
+  if (drawerBackdrop) drawerBackdrop.addEventListener('click', function () { closeDrawer(true); });
 
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape') {
-      if (isDrawerOpen()) closeDrawer();
-      else closeDisplayPopover();
+      if (isDrawerOpen()) {
+        e.preventDefault();
+        closeDrawer(true);
+      } else if (displayPopover && !displayPopover.hidden) {
+        e.preventDefault();
+        closeDisplayPopover();
+        if (displayToggleBtn) displayToggleBtn.focus({ preventScroll: true });
+      }
+    } else if (e.key === 'Tab' && isDrawerOpen()) {
+      var items = tocDrawer.querySelectorAll('a[href], button:not(:disabled)');
+      if (!items.length) return;
+      var first = items[0];
+      var last = items[items.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
     }
   });
 

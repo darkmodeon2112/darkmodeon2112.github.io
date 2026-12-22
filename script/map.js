@@ -21,39 +21,39 @@
   var COPY = {
     title: { vi: 'Bản đồ cõi viết', en: 'Map of the Writing Realm' },
     intro: {
-      vi: 'Nơi đây lưu giữ vài mảnh ký ức cũ và những cõi mộng đi qua con chữ. Chạm vào từng điểm dừng để khám phá hành trình.',
-      en: 'Here I keep a few old memories and the dreamlands that passed through words. Tap each stop to explore the journey.'
+      vi: 'Trên tấm hải đồ mực cũ này là những miền đất thần thoại và mảnh ký ức mình từng đi qua. Chạm vào từng bến dừng để tiếp bước hành trình.',
+      en: 'Upon this ink-worn chart lie the mythic realms and quiet memories I have walked through. Tap any waystation to continue the journey.'
     },
-    here: { vi: 'Bạn đang ở đây', en: 'You are here' },
+    here: { vi: 'Bạn đang dừng chân nơi đây', en: 'You are here' },
     motto: {
-      vi: 'Lạc đường cũng không sao, bản đồ vẫn ở đây.',
-      en: 'Getting lost is fine. The map stays right here.'
+      vi: 'Dẫu lạc bước giữa sương mù, tấm bản đồ này vẫn lặng lẽ chỉ lối về.',
+      en: 'Even if you stray into the mist, this chart stays quietly at hand.'
     },
     close: { vi: 'Đóng bản đồ', en: 'Close the map' }
   };
 
   var MAP = {
     path: '', vi: 'Trang chủ', en: 'Home',
-    noteVi: 'Nơi mình để lại mọi thứ đã viết.',
-    noteEn: 'Where I keep everything I’ve written.',
+    noteVi: 'Ngưỡng cửa cõi viết, nơi mọi ngọn đèn cùng thắp sáng.',
+    noteEn: 'The threshold of the writing realm, where every lantern is lit.',
     children: [
       {
         path: 'theworldofninecontinents/',
         vi: 'The World of Nine Continents', en: 'The World of Nine Continents',
-        noteVi: 'Chín đại lục, ma pháp và những tộc người sống ở đó.',
-        noteEn: 'Nine continents, magic, and the peoples who live there.',
+        noteVi: 'Biên niên sử chín đại lục, bảy chủng tộc và hơi thở tuần hoàn của đất trời.',
+        noteEn: 'Chronicle of nine continents, seven races, and the breathing cycle of earth and sky.',
         children: [
           {
             path: 'hanh-trinh-cua-lyra/',
             vi: 'Hành Trình Của Lyra', en: 'The Journey of Lyra',
-            noteVi: 'Khúc dạo đầu 18 chương về cô gái mồ côi và chú cún Pippi.',
-            noteEn: 'An 18-chapter prequel about an orphan girl and her pup, Pippi.',
+            noteVi: 'Khúc dạo đầu 18 chương theo dấu chân cô gái mồ côi và chú cún Pippi.',
+            noteEn: 'An 18-chapter overture following an orphan girl and her pup, Pippi.',
             children: [
               {
                 path: 'theworldofninecontinents/stories/lyra/',
                 vi: 'Theo chân Lyra', en: 'Follow Lyra',
-                noteVi: 'Đọc từ chương 1 đến chương 18.',
-                noteEn: 'Read chapters 1 to 18.'
+                noteVi: 'Mở trang bản thảo, đi trọn 18 chương từ đêm mưa Oakhaven.',
+                noteEn: 'Open the manuscript and walk all 18 chapters from Oakhaven’s rain.'
               }
             ]
           }
@@ -62,47 +62,47 @@
       {
         path: 'truyen-ngan/',
         vi: 'Truyện ngắn', en: 'Short Stories',
-        noteVi: 'Bốn truyện về gia đình, ly biệt và những đời người hữu hạn.',
-        noteEn: 'Four stories about family, parting, and finite lives.',
+        noteVi: 'Bốn lát cắt trầm lắng về ký ức, ly biệt và kiếp người hữu hạn.',
+        noteEn: 'Four quiet fragments of memory, parting, and finite mortal lives.',
         children: [
           {
             path: 'truyen-ngan/ky-nguyen-silicon/',
             vi: 'Kỷ Nguyên Silicon', en: 'The Silicon Age',
-            noteVi: 'Cuộc chạy đua AI bốn năm, bắt đầu từ một khung chat trắng.',
-            noteEn: 'Four years of the AI race, starting from a blank chat box.'
+            noteVi: 'Bốn năm nhân loại đánh thức ngọn lửa silicon từ một khung chữ trắng.',
+            noteEn: 'Four years of waking a silicon flame from a blank white window.'
           },
           {
             path: 'truyen-ngan/nhung-hon-dao-bang-muc-in/',
             vi: 'Những hòn đảo bằng mực in', en: 'Islands Made of Ink',
-            noteVi: 'Những hòn đảo chưa từng có mà hải đồ vẽ suốt nhiều thế kỷ.',
-            noteEn: 'Islands that never existed, drawn on sea charts for centuries.'
+            noteVi: 'Những vùng đất chưa từng hiện hữu mà hải đồ xưa vẽ suốt nhiều thế kỷ.',
+            noteEn: 'Phantom shores drawn on sea charts across centuries of longing.'
           },
           {
             path: 'truyen-ngan/tat-ca-chung-ta-deu-dang-tien-ve-phia-cai-chet-tat-yeu/',
             vi: 'Tất cả chúng ta đều đang tiến về phía cái chết tất yếu',
             en: 'We Are All Moving Toward Inevitable Death',
-            noteVi: 'Mười lăm mảnh đời trên một chuyến tàu đêm.',
-            noteEn: 'Fifteen lives on a night train.'
+            noteVi: 'Mười lăm mảnh vỡ phận người soi bóng trên một chuyến tàu đêm.',
+            noteEn: 'Fifteen finite souls mirroring one another aboard a night train.'
           },
           {
             path: 'truyen-ngan/ngon-hai-dang-cuoi-cung/',
             vi: 'Ngọn hải đăng cuối cùng', en: 'The Last Lighthouse',
-            noteVi: 'Bão số Chín, một ngọn đèn cũ và người con trở về.',
-            noteEn: 'Typhoon Nine, an old lamp, and the child who comes home.'
+            noteVi: 'Cơn bão số Chín, một ngọn đèn cũ và bước chân người con trở về.',
+            noteEn: 'Typhoon Nine, an old lamp, and a child returning through the storm.'
           }
         ]
       },
       {
         path: 'tac-gia/',
-        vi: 'Tác giả', en: 'The author',
-        noteVi: 'Tiểu sử và nhật ký sáng tác.',
-        noteEn: 'Biography and writing log.'
+        vi: 'Tác giả', en: 'The Author',
+        noteVi: 'Đôi dòng tự bạch và cuốn nhật ký của người ngồi chép chữ.',
+        noteEn: 'A quiet self-portrait and the chronicler’s writing log.'
       },
       {
         path: 'am-nhac/',
         vi: 'Âm nhạc', en: 'Music',
-        noteVi: 'Mười khúc nhạc đi cùng các trang viết.',
-        noteEn: 'Ten pieces of music that travel with the writing.'
+        noteVi: 'Mười khúc nhạc lặng lẽ đồng hành cùng những trang biên niên.',
+        noteEn: 'Ten melodies traveling quietly alongside the chronicle pages.'
       }
     ]
   };
@@ -236,6 +236,12 @@
 
   function open() {
     if (isOpen) return;
+    if (window.SITE) {
+      if (typeof window.SITE.closeSettingsMenu === 'function') window.SITE.closeSettingsMenu();
+      if (typeof window.SITE.closeMusicMenu === 'function') window.SITE.closeMusicMenu();
+      if (typeof window.SITE.closeDisplayPopover === 'function') window.SITE.closeDisplayPopover();
+      if (typeof window.SITE.closeTocDrawer === 'function') window.SITE.closeTocDrawer();
+    }
     isOpen = true;
     lastFocus = document.activeElement;
     backdrop.hidden = false;
