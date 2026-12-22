@@ -68,8 +68,8 @@
           {
             path: 'thesowerscycle/khuc-ca-hy-vong/',
             vi: 'Quyển I · Khúc Ca Hy Vọng', en: 'Volume I · Anthem of Hope',
-            noteVi: 'Mục lục 6 phần, 12 tập, 28 chương và 4 chương phụ — năm 2054.',
-            noteEn: 'Contents for 6 parts, 12 books, 28 chapters, and 4 interludes — 2054.',
+            noteVi: 'Mục lục 6 phần, 12 tập, 28 chương và 4 chương phụ - năm 2054.',
+            noteEn: 'Contents for 6 parts, 12 books, 28 chapters, and 4 interludes - 2054.',
             children: [
               {
                 path: 'thesowerscycle/khuc-ca-hy-vong/doc/',
@@ -82,8 +82,8 @@
           {
             path: 'thesowerscycle/khuc-ai-ca-cho-nhung-ke-vo-danh/',
             vi: 'Quyển II · Khúc Ai Ca Cho Những Kẻ Vô Danh', en: 'Volume II · Threnody of the Nameless',
-            noteVi: 'Mục lục 5 phần, 14 tập, 34 chương — mười ba năm sau Cánh Cổng.',
-            noteEn: 'Contents for 5 parts, 14 books, and 34 chapters — thirteen years after the Gate.',
+            noteVi: 'Mục lục 5 phần, 14 tập, 34 chương - mười ba năm sau Cánh Cổng.',
+            noteEn: 'Contents for 5 parts, 14 books, and 34 chapters - thirteen years after the Gate.',
             children: [
               {
                 path: 'thesowerscycle/khuc-ai-ca-cho-nhung-ke-vo-danh/doc/',

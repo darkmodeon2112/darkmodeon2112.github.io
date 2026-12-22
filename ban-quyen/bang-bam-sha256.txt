@@ -1,10 +1,11 @@
-# BẢNG BĂM SHA-256 / SHA-256 MANIFEST — darkmodeon2112.github.io
+# BẢNG BĂM SHA-256 / SHA-256 MANIFEST - darkmodeon2112.github.io
 # Chủ sở hữu / Owner: Nguyễn Duy Anh
 # Lập ngày / Generated: 2026-12-21
 # Commit nền (trước khi chỉnh thẻ ID3): 503b1b08eb3b3770d3bc3aff34a41282f4612c37
 # Cập nhật 21/12/2026: đồng bộ tên tác giả Nguyễn Duy Anh, tên miền darkmodeon2112.github.io, liên kết mới, thẻ ID3 cho cả 10 bản nhạc và tính lại toàn bộ bảng băm SHA-256.
 # Cập nhật 22/12/2026: rà soát sửa lỗi kỹ thuật, tối ưu SEO/truy cập, đồng bộ giọng văn giao diện/biên niên sử và cập nhật bảng băm SHA-256 (giữ nguyên toàn bộ tác phẩm và tệp âm thanh).
 # Cập nhật 22/12/2026 (2): tích hợp bộ ba Vòng Tuần Hoàn Người Gieo Hạt (Quyển I & II, biểu tượng, kiểu trình bày, trình đọc phân cấp, bản đồ cõi viết, sitemap) và cập nhật bảng băm SHA-256.
+# Cập nhật 22/12/2026 (3): thay toàn bộ dấu gạch ngang dài (U+2014) bằng dấu gạch nối "-" (chỉ đổi dấu câu, không đổi câu chữ) và cập nhật bảng băm SHA-256. Bản trước đó vẫn còn trong lịch sử commit.
 #
 # PHẦN A: băm của 3 bản nhạc ở trạng thái GỐC (trước khi bổ sung thẻ ID3, commit 503b1b0).
 # 423895c500406002a6ae857c749f4f0e411ab0236991c875a4af7676592656d0  audio/beyond-the-pale-horizon.mp3  (gốc / original)
@@ -60,12 +61,12 @@ bbdc890d2005e7c4ad1072a8e6020e68c8fe930f2eea304cc04dc3e65fe84354  audio/lanterns
 2a71098684c57bcb9059f4412fb3361e478d01283533b54702229a0022929c3c  favicon.ico
 25b57da525c8df03b911b37e9e23f2be3b0804f59489000f6be95ce590001400  favicon.svg
 1a1dbe176bc233b499d35a57db7513f2941c99ab9759f177830c9149be99005b  gitattributes.txt
-de4f976d56df6e42c7beeb5f245be40b93b271f8f20b5487067e80cc4f13959d  index.html
+786a7c1d36212ff49b9968b3bc5851648feb266066b9d2802706477e528e23a0  index.html
 a336e14624949369c6986e1662bc7023dab43e7b4d13ad853afb63e79a2af491  og-image.png
 4b4aa828f70e141757d0d2ea3bcbc322449a2749eee1e9f57c8a8042daf6dbc9  robots.txt
 262683f0e4023dfb5e0a0f0d2012c9e70cdf42defcaf31e6dad2f505a2f0f76f  script/appearance.js
 a0f78d12d64e33bc42b6a75f124d5115e817ab9c1750e90084b9dceaf2c041ee  script/leaves.js
-972e2f8accddd84940b639016bd7dad4fb3ba7d7d6c084a4f6d02c779bcae860  script/map.js
+544d34df3ae5e8d6cc12464dfa41268bc803adf966f4d6ee4cf0b97dfc66ff56  script/map.js
 b0f45fd06216f82ce6f457da7267ee5abe189951564f162f207869a576e67fdc  script/music-page.js
 3ea4c8a2a36d66bd2cb3e6ff2834874cffa8d233b3d3376ad49568d70827134b  script/reader.js
 e8183e0191a17e6a92a8017d8b7e4bf0edc0c8f70c4b1ab8e090cb67c31cb178  script/site.js
@@ -77,18 +78,18 @@ f3081473ac2ab90d33aa36ca2dbbdfd345c0b6bf9415629eac51337079dece04  style/music.cs
 3a4ee28e8273c3411941fc57f0f0399af2bbe6fb2871a4154becfd2d5feef460  style/ornament.css
 edf8d1ab425cf2675ffa75101a6911db19f45cbe50a0d2cd8e1607f7f425a33e  style/reader.css
 89096dcdca570925f9a3a82c826b644a25410e92c0c55800816d1c4bb298dc8a  style/site.css
-cfc21e9e79de5f54eb7bc8f3f9bfe29f074b5ac4ebcd7683b60a5e48d860058e  style/sowers.css
+4d8446ccaa6705b4e56429d5d3e93d46a48c8e3be18e68c1c1be3d1cd43321f4  style/sowers.css
 7e312d933e8f5297e7647e0c7f79d74b141517e2daca48b18e166332ee8a10b8  style/world.css
 dcaf0dfdc303ee72679db0e82a3e05e493a92ccf79bfaebd2f0612221ec99650  tac-gia/index.html
-80deb46868d802c6ce04875ca6c6a512c7dd3661001fcd973b02fdc4c75c677b  thesowerscycle/index.html
-2a22cfa360f221a5fdf8529ea2814c7244fed25e4c024ab7d1833ec6279144a5  thesowerscycle/khuc-ai-ca-cho-nhung-ke-vo-danh/doc/index.html
-016206e999f347c01a95eb19ec8f07f51f6a698cf4c774c5e03673900bf2c9b5  thesowerscycle/khuc-ai-ca-cho-nhung-ke-vo-danh/doc/khuc-ai-ca-cho-nhung-ke-vo-danh-offline.js
-9be78b281441aebb90d18354122c8e08554425541fcc4bbe0c4b5844066674fd  thesowerscycle/khuc-ai-ca-cho-nhung-ke-vo-danh/doc/khuc-ai-ca-cho-nhung-ke-vo-danh.md
-ed83160a4f1ddf8c2d320d949c6500a9aca83381b1dea52a7ce2188423d20ca2  thesowerscycle/khuc-ai-ca-cho-nhung-ke-vo-danh/index.html
-8ea7ca2a83630d2f32a906c00caa281b32bf1e574771d9752257b95a091252f1  thesowerscycle/khuc-ca-hy-vong/doc/index.html
-17345ddc69c6ee14bf4df92706a49e16cff78c16dcba82d935e865dcdf4f4c36  thesowerscycle/khuc-ca-hy-vong/doc/khuc-ca-hy-vong-offline.js
-9b4ccba4e195a49cecd286642c43ee1e7a319f62b3910840b89da03246790c8d  thesowerscycle/khuc-ca-hy-vong/doc/khuc-ca-hy-vong.md
-5530c81d78c151713ec0c451b3e5ceeac24eedcd658e9bad53e0373f3b33ed9b  thesowerscycle/khuc-ca-hy-vong/index.html
+213c4e10a866c9393edab3c403ed31b9234019dc9e7b247cf98b42d6ac5d36c3  thesowerscycle/index.html
+08970ecc9057e8094d3aba7c163def96c8a3ec354f8b3f28dcf9251d4416cee4  thesowerscycle/khuc-ai-ca-cho-nhung-ke-vo-danh/doc/index.html
+e8b1c490269dd0a89e3858d6e4ed86611b33d5756e02ab721d2748891177ff47  thesowerscycle/khuc-ai-ca-cho-nhung-ke-vo-danh/doc/khuc-ai-ca-cho-nhung-ke-vo-danh-offline.js
+b19aaf8fd7cbb0e053c4b92343f39da076e57956cc0050114710e2243929839f  thesowerscycle/khuc-ai-ca-cho-nhung-ke-vo-danh/doc/khuc-ai-ca-cho-nhung-ke-vo-danh.md
+773cf450e436bce02a11236bbf97367738f8f05559b298232d983be8f05e7e81  thesowerscycle/khuc-ai-ca-cho-nhung-ke-vo-danh/index.html
+6b65b2d25b277e5e08337db39a0e63bed584256a491627e30d3f80f8024a4643  thesowerscycle/khuc-ca-hy-vong/doc/index.html
+5dad5e9326cb1953f8101cbff4a50b273671c3cbbf8bb164d985f77c70c82439  thesowerscycle/khuc-ca-hy-vong/doc/khuc-ca-hy-vong-offline.js
+0bde6c491c2b30a6bd305c99def2deb290b3b32ba0a89f29c00fa8f787594191  thesowerscycle/khuc-ca-hy-vong/doc/khuc-ca-hy-vong.md
+e4371363633e9659d67e986db8636ee5fbc469efeb16172305a9f69067cbcb6c  thesowerscycle/khuc-ca-hy-vong/index.html
 c6acb5b3a8d5323337f390e706bac93f2253e14c6b5f87154652b49f8d5fcd34  theworldofninecontinents/hanh-trinh-cua-lyra/doc/index.html
 b9b8bc2a501f14126b368eb17f8a03b237ef8b381d77950655d0e79b852fa916  theworldofninecontinents/hanh-trinh-cua-lyra/doc/lyra-offline.js
 3ee883b56ab598cf0dcedff3b216de54d0828d36e0a7db6ab8ecacdb6a7e5419  theworldofninecontinents/hanh-trinh-cua-lyra/doc/lyra.md

@@ -290,7 +290,7 @@
   margin-block-start: .35rem;
 }
 
-/* Quyển III — hạt giống đang để ngỏ, tĩnh lặng, không tương tác */
+/* Quyển III - hạt giống đang để ngỏ, tĩnh lặng, không tương tác */
 .volume-card--seed {
   border-style: dashed;
   background-color: color-mix(in srgb, var(--paper-tint) 34%, var(--paper-raised));

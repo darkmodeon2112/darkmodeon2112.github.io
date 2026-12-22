@@ -2,13 +2,13 @@
 
 ## Phần I: TRO TÀN CỦA THẾ GIỚI CŨ
 
-### Tập 1 — MẦM XANH TRONG BÙN LẦY
+### Tập 1 - MẦM XANH TRONG BÙN LẦY
 
 #### Chương 1: Ánh Sáng Bình Minh
 
 Trước khi thế giới sụp đổ, người ta vẫn còn tin vào những đường biên giới vẽ trên giấy.
 
-Năm 2054, những đường kẻ ấy tan vỡ chỉ trong một mùa hè. Liên Hợp Quốc tan rã theo, mang đi cả ảo tưởng cuối cùng rằng loài người còn có thể ngồi chung một bàn để phân xử phải trái. Không ai nhớ rõ viên gạch nào rơi xuống trước tiên: một hiệp ước bị xé nát trong phòng họp kín, một tàu ngầm mất tích giữa biển khơi, hay một quả tên lửa "bắn nhầm" vào đúng nơi không được phép bắn nhầm. Khi bụi khói kịp lắng, bản đồ thế giới đã bị ba bàn tay khổng lồ xé làm ba mảnh. Liên Minh Quân Sự Hòa Bình khoác tấm áo "gìn giữ trật tự" lên những đoàn xe tăng tràn xuống phương Nam. Liên Minh Dân Chủ nhân danh tự do mà trút bom xuống những vùng đất chưa từng được hỏi ý kiến. Phần còn lại kết thành Khối Đồng Minh — một liên minh lỏng lẻo, nơi kẻ đứng cạnh nhau lúc nào cũng dè chừng chính đồng minh của mình.
+Năm 2054, những đường kẻ ấy tan vỡ chỉ trong một mùa hè. Liên Hợp Quốc tan rã theo, mang đi cả ảo tưởng cuối cùng rằng loài người còn có thể ngồi chung một bàn để phân xử phải trái. Không ai nhớ rõ viên gạch nào rơi xuống trước tiên: một hiệp ước bị xé nát trong phòng họp kín, một tàu ngầm mất tích giữa biển khơi, hay một quả tên lửa "bắn nhầm" vào đúng nơi không được phép bắn nhầm. Khi bụi khói kịp lắng, bản đồ thế giới đã bị ba bàn tay khổng lồ xé làm ba mảnh. Liên Minh Quân Sự Hòa Bình khoác tấm áo "gìn giữ trật tự" lên những đoàn xe tăng tràn xuống phương Nam. Liên Minh Dân Chủ nhân danh tự do mà trút bom xuống những vùng đất chưa từng được hỏi ý kiến. Phần còn lại kết thành Khối Đồng Minh - một liên minh lỏng lẻo, nơi kẻ đứng cạnh nhau lúc nào cũng dè chừng chính đồng minh của mình.
 
 Việt Nam không chọn phe nào. Trong mắt những kẻ đang tìm một bãi chiến trường, đó lại là cái tội khó dung thứ nhất.
 
@@ -34,7 +34,7 @@ Sáng hôm ấy cũng giống hàng trăm buổi sáng khác của năm 2055. Ma
 
 "Rồi, lỗ to rồi con ơi." Bà Lành bật cười, tiếng cười khàn đục nhưng còn nguyên nét tinh nghịch. "Thời buổi này hai nắm gạo quý hơn vàng, con biết không?"
 
-"Nhưng hạt giống thì không đo bằng gạo được, bà ạ." Mai khép nhẹ các ngón tay, giữ chặt nắm hạt nhỏ ấm dần trong lòng bàn tay. Giọng cô trầm xuống, chắc nịch — cái giọng bà Lành đã quá quen mỗi khi cháu nhắc tới đất đai, cây cỏ và những thứ tưởng chừng chết hẳn vẫn chờ ngày nảy mầm. "Một mai hết chiến tranh, con sẽ gieo lại hết những gì làng mình mất. Con sẽ trồng cho ao Gò Sen nở hoa lại, đúng như cái tên của nó."
+"Nhưng hạt giống thì không đo bằng gạo được, bà ạ." Mai khép nhẹ các ngón tay, giữ chặt nắm hạt nhỏ ấm dần trong lòng bàn tay. Giọng cô trầm xuống, chắc nịch - cái giọng bà Lành đã quá quen mỗi khi cháu nhắc tới đất đai, cây cỏ và những thứ tưởng chừng chết hẳn vẫn chờ ngày nảy mầm. "Một mai hết chiến tranh, con sẽ gieo lại hết những gì làng mình mất. Con sẽ trồng cho ao Gò Sen nở hoa lại, đúng như cái tên của nó."
 
 Bà Lành không đáp ngay. Bà nhìn khuôn mặt sạm nắng của cháu gái rất lâu, đôi vai gầy khẽ chùng xuống. Giữa thời buổi mà sống qua ngày đã chật vật, người già thường thấy sợ mỗi khi trẻ con còn dám tin vào ngày xa.
 
@@ -50,7 +50,7 @@ Với mấy đứa nhỏ còn sót lại trong làng, nắng sớm chỉ là n�
 
 Cô chưa từng kể điều ấy với ai, kể cả bà ngoại. Có những điều chỉ cần thốt thành lời là tan mất phép màu.
 
-Vào những đêm hiếm hoi không hú còi báo động, hai bà cháu ngồi thu lu bên ngọn đèn dầu. Bấc đèn cháy leo lét, khói đen vương mờ mặt ống khói thủy tinh. Bà Lành thường kể cho Mai nghe chuyện "ngày hôm qua" — miền ký ức trước năm 2054, khi lúa chín nặng bông rạp theo gió nồm, và dọc bờ sông chiều nào cũng rộn tiếng trẻ con lội nước thay cho tiếng rít lạnh gáy của phi cơ.
+Vào những đêm hiếm hoi không hú còi báo động, hai bà cháu ngồi thu lu bên ngọn đèn dầu. Bấc đèn cháy leo lét, khói đen vương mờ mặt ống khói thủy tinh. Bà Lành thường kể cho Mai nghe chuyện "ngày hôm qua" - miền ký ức trước năm 2054, khi lúa chín nặng bông rạp theo gió nồm, và dọc bờ sông chiều nào cũng rộn tiếng trẻ con lội nước thay cho tiếng rít lạnh gáy của phi cơ.
 
 "Hồi bà trạc tuổi con bây giờ," bà Lành mở đầu, mắt nhìn qua khung cửa mở ra khoảng sân tối, "làng mình có hội đua thuyền rằm tháng Bảy. Cả làng kéo ra bãi sông, trống chiêng vang dội cả khúc nước. Ông ngoại con chèo cho đội làng Đông, năm nào cũng thua liểng xiểng, vậy mà lên bờ vẫn cười toe toét như vừa giật giải nhất."
 
@@ -81,11 +81,11 @@ Ba ngày sau, bên bếp lửa bập bùng khói rơm, Mai rụt rè nói ra ý 
 
 Mai sững lại, đánh rơi cả chiếc đũa đang cầm. "Con không đi đâu hết. Sao con bỏ bà ở lại một mình được!"
 
-"Con không bỏ bà lại." Bà Lành ngắt lời, đặt bàn tay nhăn nheo, nóng ấm mùi khói bếp lên má cháu. "Con mang bà đi cùng đấy chứ — trong lòng con, trong từng hạt giống con gieo. Bà già rồi, Mai à. Đôi chân này không gánh nổi đường xa nữa. Nhưng đời con còn dài trước mặt. Cứ quanh quẩn bên bếp lửa này đợi ngày bà nhắm mắt, rồi sau đó con tính sao? Ngồi khóc một mình giữa đồng không mông quạnh à?"
+"Con không bỏ bà lại." Bà Lành ngắt lời, đặt bàn tay nhăn nheo, nóng ấm mùi khói bếp lên má cháu. "Con mang bà đi cùng đấy chứ - trong lòng con, trong từng hạt giống con gieo. Bà già rồi, Mai à. Đôi chân này không gánh nổi đường xa nữa. Nhưng đời con còn dài trước mặt. Cứ quanh quẩn bên bếp lửa này đợi ngày bà nhắm mắt, rồi sau đó con tính sao? Ngồi khóc một mình giữa đồng không mông quạnh à?"
 
 "Bà..."
 
-"Nghe bà nói hết đã." Giọng bà Lành nghiêm hẳn lại, nhưng đuôi mắt vẫn chùng xuống vẻ thương xót quen thuộc. "Bà không sợ chết, con ạ. Bà chỉ sợ con sống cả đời không dám bước qua lũy tre cái làng nhỏ xíu này, không dám tin ngoài kia vẫn còn chỗ xanh cây. Con cứ ước làm nhà thực vật học, muốn phủ xanh lại mấy cái hố bom. Ngồi ở đây thì làm sao mà phủ xanh nổi? Cứ đi đi — tìm thuốc cho bà cũng được, mà tìm con đường cho chính con cũng được."
+"Nghe bà nói hết đã." Giọng bà Lành nghiêm hẳn lại, nhưng đuôi mắt vẫn chùng xuống vẻ thương xót quen thuộc. "Bà không sợ chết, con ạ. Bà chỉ sợ con sống cả đời không dám bước qua lũy tre cái làng nhỏ xíu này, không dám tin ngoài kia vẫn còn chỗ xanh cây. Con cứ ước làm nhà thực vật học, muốn phủ xanh lại mấy cái hố bom. Ngồi ở đây thì làm sao mà phủ xanh nổi? Cứ đi đi - tìm thuốc cho bà cũng được, mà tìm con đường cho chính con cũng được."
 
 Đêm ấy, bên ngọn đèn dầu vàng vọt, bà Lành cúi xuống kéo từ gầm giường ra một chiếc hòm gỗ nhỏ. Nắp hòm đã lên nước bóng mịn sau bao năm tháng được nâng niu qua nhiều bàn tay. Bà đặt nó vào lòng Mai, chậm rãi và trân trọng.
 
@@ -99,7 +99,7 @@ Mai rời làng Gò Sen vào lúc sớm tinh mơ. Sương trắng giăng là là
 
 Bà Lành đứng tiễn cháu ngay đầu ngõ. Bà không khóc. Dáng người nhỏ thó đứng im giữa màn sương sớm, một tay giơ lên vẫy chậm rãi cho đến khi khúc quanh con đường đất đỏ che khuất hẳn bóng Mai.
 
-Mai không thể biết rằng đó là lần cuối cùng cô được nhìn thấy bà ngoại nguyên vẹn như thế, chưa bị tang thương phủ bóng. Trước khi rẽ vào vạt rừng thưa, cô ngoái lại nhìn đầu ngõ lần chót. Cổ họng cô thắt chặt vì buồn, nhưng sâu dưới lồng ngực lại cựa quậy một cảm giác khó gọi tên — hệt như hạt mầm lần đầu cảm thấy lớp đất nẻ phía trên vừa rạn ra, hé lối cho mình đội đất đi lên.
+Mai không thể biết rằng đó là lần cuối cùng cô được nhìn thấy bà ngoại nguyên vẹn như thế, chưa bị tang thương phủ bóng. Trước khi rẽ vào vạt rừng thưa, cô ngoái lại nhìn đầu ngõ lần chót. Cổ họng cô thắt chặt vì buồn, nhưng sâu dưới lồng ngực lại cựa quậy một cảm giác khó gọi tên - hệt như hạt mầm lần đầu cảm thấy lớp đất nẻ phía trên vừa rạn ra, hé lối cho mình đội đất đi lên.
 
 Con đường phía trước còn mờ mịt, chẳng ai biết sẽ dẫn về đâu. Nhưng trong ngực cô gái nhỏ, một đốm lửa âm ỉ đã bén rễ, bé nhỏ mà gan lì, giống vệt sáng đầu tiên rạng lên ở chân trời rất xa.
 
@@ -129,7 +129,7 @@ Mai giật mình quay phắt lại. Một vị sư già đứng cách cô mấy 
 
 "Con... con xin lỗi, con không cố ý tự tiện vào đây..." Mai lắp bắp, vội lùi lại một bước.
 
-"Tự tiện gì đâu." Vị sư già bật cười, tiếng cười nhẹ tênh như gió lùa qua vòm lá. "Đây là đất Phật, con ạ. Cửa chùa lúc nào cũng mở cho người cần chỗ dừng chân — dù là nghỉ đôi chân rã rời, hay trú tạm qua một cơn bão trong lòng." Ánh mắt ông lướt qua dáng vẻ tả tơi của Mai, dừng lại chốc lát nơi chiếc ba lô sờn cũ cô đang ôm chặt trước ngực, rồi ông khẽ gật đầu. "Bần tăng là Tịnh Không, trụ trì nơi này bốn mươi ba năm rồi. Con tên gì?"
+"Tự tiện gì đâu." Vị sư già bật cười, tiếng cười nhẹ tênh như gió lùa qua vòm lá. "Đây là đất Phật, con ạ. Cửa chùa lúc nào cũng mở cho người cần chỗ dừng chân - dù là nghỉ đôi chân rã rời, hay trú tạm qua một cơn bão trong lòng." Ánh mắt ông lướt qua dáng vẻ tả tơi của Mai, dừng lại chốc lát nơi chiếc ba lô sờn cũ cô đang ôm chặt trước ngực, rồi ông khẽ gật đầu. "Bần tăng là Tịnh Không, trụ trì nơi này bốn mươi ba năm rồi. Con tên gì?"
 
 "Dạ, con là Mai. Nguyễn Ngọc Mai."
 
@@ -139,7 +139,7 @@ Mai giật mình quay phắt lại. Một vị sư già đứng cách cô mấy 
 
 Giữa hai người buông xuống một khoảng lặng. Không chút gượng gạo, chỉ yên ả và nặng lòng, tựa hồ vị sư già vừa thầm niệm một lời cầu cho người đã khuất. Một lát sau, ông khẽ đưa đầu gậy trúc chỉ về phía cổng tam quan.
 
-"Vào đi, con. Con vừa đói vừa mỏi, chắc hẳn còn mang theo một câu chuyện dài. Bần tăng có sẵn nồi cháo nấm với ấm trà sen — đạm bạc thôi, nhưng ấm bụng. Có chuyện gì, ăn xong rồi hãy nói."
+"Vào đi, con. Con vừa đói vừa mỏi, chắc hẳn còn mang theo một câu chuyện dài. Bần tăng có sẵn nồi cháo nấm với ấm trà sen - đạm bạc thôi, nhưng ấm bụng. Có chuyện gì, ăn xong rồi hãy nói."
 
 Trong nhà trai yên tĩnh, bên chiếc bàn gỗ mộc dưới ánh nến chập chờn, Mai kể lại đầu đuôi hành trình: làng Gò Sen, cơn ho kiệt sức của bà Lành, và ước muốn đi tìm thuốc men hay ít nhất một lối thoát nào đó. Sư thầy Tịnh Không im lặng lắng nghe từ đầu tới cuối, không ngắt lời một câu. Thỉnh thoảng ông chỉ khẽ gật đầu, những ngón tay gầy guộc vẫn lần đều từng hạt trong chuỗi tràng hạt gỗ mun.
 
@@ -151,11 +151,11 @@ Mai cúi nhìn xuống bát cháo đã nguội, cổ họng nghẹn lại. Cô v
 
 "Chờ con? Ý thầy là sao ạ?"
 
-Sư thầy Tịnh Không đứng dậy, ra hiệu cho cô đi theo. Hai người băng qua mảnh vườn rau nhỏ, vòng ra phía sau chính điện. Ở chân vách núi có một cánh cửa gỗ dày nặng, mở thông vào một hang đá ăn sâu trong lòng núi — hậu điện của ngôi cổ tự. Khí hang ùa ra lạnh ngắt và ẩm ướt, thoang thoảng mùi đá cũ với rêu phong lâu năm. Sư thầy châm ngọn đuốc. Lửa bập bùng hắt những mảng sáng chập chờn lên vách hang cao vút. Mai ngước nhìn, sững người trước vô số đường chạm khắc phủ kín từ nền đá tới vòm trần: những đóa sen ngàn cánh đan xen, những vệt tia dài tỏa ra như rẽ mây, và chính giữa hang là một khối đá lớn hình bát giác. Mặt đá nhẵn bóng lạ thường, vây quanh bằng nhiều hàng chữ cổ Mai không sao đọc hiểu. Một góc phiến đá đã nứt vỡ, sứt mẻ theo năm tháng.
+Sư thầy Tịnh Không đứng dậy, ra hiệu cho cô đi theo. Hai người băng qua mảnh vườn rau nhỏ, vòng ra phía sau chính điện. Ở chân vách núi có một cánh cửa gỗ dày nặng, mở thông vào một hang đá ăn sâu trong lòng núi - hậu điện của ngôi cổ tự. Khí hang ùa ra lạnh ngắt và ẩm ướt, thoang thoảng mùi đá cũ với rêu phong lâu năm. Sư thầy châm ngọn đuốc. Lửa bập bùng hắt những mảng sáng chập chờn lên vách hang cao vút. Mai ngước nhìn, sững người trước vô số đường chạm khắc phủ kín từ nền đá tới vòm trần: những đóa sen ngàn cánh đan xen, những vệt tia dài tỏa ra như rẽ mây, và chính giữa hang là một khối đá lớn hình bát giác. Mặt đá nhẵn bóng lạ thường, vây quanh bằng nhiều hàng chữ cổ Mai không sao đọc hiểu. Một góc phiến đá đã nứt vỡ, sứt mẻ theo năm tháng.
 
 "Đây là Sấm Truyền Liên Hoa," sư thầy cất giọng khẽ khàng, sợ đánh động sự tĩnh mịch của lòng hang. "Khắc từ đời nào chính bần tăng cũng không rõ; người xưa truyền lại rằng nó có trước cả khi dựng chùa. Lời sấm nói về một 'Người Gieo Hạt' sẽ xuất hiện giữa đêm tối nhất của thế gian, mang theo ánh sáng hàn gắn vết thương giữa các cõi." Ông đưa đuốc soi sát phần đá vỡ, nơi hàng chữ khắc đột ngột cụt ngang bên mép đá nham nhở. "Chỉ tiếc đoạn cuối đã mất. Không ai biết vì sao nó vỡ, cũng chẳng ai biết nó ghi gì. Suốt bốn mươi ba năm trụ trì, bần tăng giữ căn phòng này, ngày ngày chờ đợi mà chính mình cũng chẳng rõ đang đợi ai."
 
-Mai chậm bước tiến lại gần khối đá bát giác. Trong lồng ngực cô bỗng dâng lên một nhịp rung quen thuộc — hệt như mỗi buổi trưa ngồi tựa gốc đa nhìn nắng lọt qua kẽ lá cháy, nhưng lần này mạnh mẽ và thôi thúc hơn gấp bội. Không kịp suy tính, cô đưa tay đặt lên mặt đá lạnh buốt.
+Mai chậm bước tiến lại gần khối đá bát giác. Trong lồng ngực cô bỗng dâng lên một nhịp rung quen thuộc - hệt như mỗi buổi trưa ngồi tựa gốc đa nhìn nắng lọt qua kẽ lá cháy, nhưng lần này mạnh mẽ và thôi thúc hơn gấp bội. Không kịp suy tính, cô đưa tay đặt lên mặt đá lạnh buốt.
 
 Ánh sáng bùng lên.
 
@@ -179,11 +179,11 @@ Một giọng nói vang lên. Nó không dội lại từ hướng nào cụ th�
 
 "Ai đang gọi vậy? Đây là đâu?" Mai quay tròn nhìn quanh, nhưng bốn bề chỉ thấy sen trắng nối nhau tới tận chân trời.
 
-"Con đã nghe thấy ta từ rất lâu rồi, dù chưa từng biết tên ta." Lời nói vừa dứt, hơi ấm dịu nhẹ lập tức bao quanh vai cô, êm ái như một vòng tay không hình hài. "Mỗi lần con ngồi dưới vệt nắng sớm và tin rằng ngày mai sẽ khác đi, ấy là lúc con đang đáp lại tiếng ta gọi. Thế giới của con đang rạn vỡ, Mai à. Không chỉ rạn vỡ bởi gươm súng con người chém giết nhau. Vết nứt nằm sâu hơn thế nhiều — nơi ranh giới giữa các cõi đang mỏng dần, và bóng tối từ phía bên kia đang tìm đường tràn sang."
+"Con đã nghe thấy ta từ rất lâu rồi, dù chưa từng biết tên ta." Lời nói vừa dứt, hơi ấm dịu nhẹ lập tức bao quanh vai cô, êm ái như một vòng tay không hình hài. "Mỗi lần con ngồi dưới vệt nắng sớm và tin rằng ngày mai sẽ khác đi, ấy là lúc con đang đáp lại tiếng ta gọi. Thế giới của con đang rạn vỡ, Mai à. Không chỉ rạn vỡ bởi gươm súng con người chém giết nhau. Vết nứt nằm sâu hơn thế nhiều - nơi ranh giới giữa các cõi đang mỏng dần, và bóng tối từ phía bên kia đang tìm đường tràn sang."
 
 "Con không hiểu... con chỉ là đứa con gái nhà quê, con làm được gì chứ..."
 
-"Con không cần hiểu hết ngay bây giờ." Giọng nói dịu dàng ngắt lời, không một chút trách cứ. "Chỉ cần nhớ lấy điều này: con mang trong mình nguồn ánh sáng cổ xưa hơn mọi cuộc chiến, cổ xưa hơn mọi đường biên giới con người từng vẽ. Nó đã ngủ yên qua bao thế hệ, đợi một đêm đủ tối để tỉnh giấc. Đêm ấy sắp tới rồi, Mai à. Khi nó ập xuống, con sẽ phải chọn — chọn gieo hạt ngay giữa tro tàn, dù biết rõ chẳng phải hạt nào cũng nảy mầm, và con đường ấy có thể lấy đi những người con yêu quý nhất."
+"Con không cần hiểu hết ngay bây giờ." Giọng nói dịu dàng ngắt lời, không một chút trách cứ. "Chỉ cần nhớ lấy điều này: con mang trong mình nguồn ánh sáng cổ xưa hơn mọi cuộc chiến, cổ xưa hơn mọi đường biên giới con người từng vẽ. Nó đã ngủ yên qua bao thế hệ, đợi một đêm đủ tối để tỉnh giấc. Đêm ấy sắp tới rồi, Mai à. Khi nó ập xuống, con sẽ phải chọn - chọn gieo hạt ngay giữa tro tàn, dù biết rõ chẳng phải hạt nào cũng nảy mầm, và con đường ấy có thể lấy đi những người con yêu quý nhất."
 
 Một cơn gió vô hình quét ngang biển sen. Hàng triệu cánh hoa lay động cùng lúc, ánh sáng gợn lên từng đợt sóng lăn tăn như mặt hồ dậy gió. Ngoài rìa cánh đồng xa tít, một đường nứt đen ngòm chợt xé toạc khoảng không. Trông nó giống một vết chém toác giữa tấm vải thực tại, rỉ ra thứ bóng đen đặc quánh, lạnh buốt, hoàn toàn khác với màn đêm thường thấy.
 
@@ -215,13 +215,13 @@ Ký ức rõ nét nhất Mai giữ được về mẹ là buổi sáng mẹ rờ
 
 "Mẹ hứa với con nghe." Mẹ rút từ túi áo ra chiếc kẹp tóc nhỏ hình bông hoa, cẩn thận cài lên mái tóc lơ thơ của Mai. "Lúc về, mẹ mua thật nhiều kẹo ngọt cho con, đúng loại con thích nhất. Con chờ mẹ được không?"
 
-Mai ngoan ngoãn gật đầu, dù bốn tuổi thì chẳng biết "vài tuần" dài bằng bao nhiêu buổi chiều. Cô chỉ nhớ mình đứng ở đầu ngõ — đúng chỗ mười bốn năm sau bà Lành sẽ đứng tiễn cô — nhìn lưng áo mẹ khuất dần sau rặng tre xanh, trong khi vai áo vẫn còn vương hơi ấm của cái ôm cuối.
+Mai ngoan ngoãn gật đầu, dù bốn tuổi thì chẳng biết "vài tuần" dài bằng bao nhiêu buổi chiều. Cô chỉ nhớ mình đứng ở đầu ngõ - đúng chỗ mười bốn năm sau bà Lành sẽ đứng tiễn cô - nhìn lưng áo mẹ khuất dần sau rặng tre xanh, trong khi vai áo vẫn còn vương hơi ấm của cái ôm cuối.
 
 Mấy tuần đầu, Mai đếm ngày bằng cách vạch những đường ngắn lên vách đất sau bếp. Cứ tối đến lại thêm một vạch. Cô đinh ninh hễ đủ mười bốn vạch thì mẹ sẽ bước qua đầu ngõ đúng hẹn. Thế nhưng mười bốn ngày trôi qua. Rồi hai mươi mốt ngày. Rồi tròn một tháng. Hàng vạch trên vách đất cứ nối dài mãi, còn con đường đất trước ngõ vẫn vắng tanh.
 
 "Bà ơi, sao mẹ chưa về?" Tối nào Mai cũng hỏi vậy. Qua từng tuần, tiếng hỏi nhỏ dần, rụt rè dần. Một đứa trẻ bốn tuổi chưa biết gọi tên mất mát, nhưng nó ngửi thấy sự nặng nề đang lặng lẽ phủ kín từng góc nhà.
 
-"Chắc mẹ con ngoài đó bận quá," lần nào bà Lành cũng đáp gọn một câu, cố giữ giọng đều đặn. Nhưng ngay cả khi còn bé xíu, Mai vẫn thấy ngón tay bà khẽ run lúc nói câu ấy — đúng cái run rẩy mà nhiều năm sau cô còn bắt gặp mỗi khi có người vô tình nhắc tới con gái bà.
+"Chắc mẹ con ngoài đó bận quá," lần nào bà Lành cũng đáp gọn một câu, cố giữ giọng đều đặn. Nhưng ngay cả khi còn bé xíu, Mai vẫn thấy ngón tay bà khẽ run lúc nói câu ấy - đúng cái run rẩy mà nhiều năm sau cô còn bắt gặp mỗi khi có người vô tình nhắc tới con gái bà.
 
 Có nhiều đêm, tưởng cháu đã ngủ say, bà Lành lại ngồi một mình ngoài bậu cửa gỗ. Bà nhìn chằm chằm dọc con đường đất dẫn ra quốc lộ, lưng còng in bóng mờ dưới ánh trăng suông. Mai nằm trên phản, giả vờ nhắm mắt nhưng vẫn hé nhìn ra. Phải tới lúc lớn khôn, cô mới thấu hiểu người đàn bà già nua ấy đêm nào cũng âm thầm ôm một vết thương sâu hơn nỗi chờ mẹ của đứa trẻ bốn tuổi gấp nhiều lần.
 
@@ -233,19 +233,19 @@ Mãi tới năm Mai lên sáu, khi cô bắt đầu đặt những câu hỏi kh
 
 "Vậy mẹ có còn sống không, bà?" Mai hỏi, giọng mảnh như một hơi thở.
 
-Bà Lành không đáp ngay. Bà kéo cháu vào lòng, ôm riết lấy thân hình nhỏ bé. Áp tai lên ngực bà, Mai nghe tiếng tim đập dồn dập — trong nhịp đập gấp gáp ấy có cả nỗi đau của người mẹ mất con lẫn nỗi sợ của người bà không muốn đẩy gánh nặng sang đứa cháu chưa kịp lớn.
+Bà Lành không đáp ngay. Bà kéo cháu vào lòng, ôm riết lấy thân hình nhỏ bé. Áp tai lên ngực bà, Mai nghe tiếng tim đập dồn dập - trong nhịp đập gấp gáp ấy có cả nỗi đau của người mẹ mất con lẫn nỗi sợ của người bà không muốn đẩy gánh nặng sang đứa cháu chưa kịp lớn.
 
 "Bà không biết..." cuối cùng bà cũng cất tiếng, giọng khàn đặc. "Nhưng bà chắc chắn một chuyện, Mai à. Dù mẹ con còn trên đời hay đã về với ông bà tổ tiên, con vẫn luôn được thương, được đợi, được nhớ tới. Tình thương không mất đi chỉ vì người ta không còn đứng cạnh nhau nữa."
 
-Từ đêm đó, Mai không hỏi về mẹ thêm một lần nào nữa. Không phải cô hết nhớ hay hết thắc mắc. Bằng sự nhạy cảm sớm hơn tuổi, cô hiểu mỗi câu hỏi thốt ra lại chất thêm một hòn đá lên đôi vai đã oằn quá lâu của bà ngoại. Mai tập cất nỗi nhớ mẹ vào một ngăn kín trong lòng. Sau này, cô cũng làm hệt như vậy với thứ ánh sáng lạ thường chập chờn trong giấc mơ và những linh cảm mơ hồ của mình — không phải để giấu giếm, mà để giữ yên cho tới đúng lúc cần mở ra.
+Từ đêm đó, Mai không hỏi về mẹ thêm một lần nào nữa. Không phải cô hết nhớ hay hết thắc mắc. Bằng sự nhạy cảm sớm hơn tuổi, cô hiểu mỗi câu hỏi thốt ra lại chất thêm một hòn đá lên đôi vai đã oằn quá lâu của bà ngoại. Mai tập cất nỗi nhớ mẹ vào một ngăn kín trong lòng. Sau này, cô cũng làm hệt như vậy với thứ ánh sáng lạ thường chập chờn trong giấc mơ và những linh cảm mơ hồ của mình - không phải để giấu giếm, mà để giữ yên cho tới đúng lúc cần mở ra.
 
-Mười ba năm sau ngày mẹ đi, khi Mai thành cô gái mười bảy tuổi, những đường biên giới trên bản đồ rốt cuộc cũng vỡ vụn. Tiếng oanh tạc đầu tiên vọng về từ các thành phố lớn, cuốn phăng cái thế giới cũ nơi người ta từng chỉ lo mùa lũ với cơn dịch. Cha cô — người từng hẹn dạy cô tập bơi ở khúc sông đầu làng — nhập ngũ vào đội công binh ngay những tháng đầu chiến sự. Chưa đầy một năm sau, ông mất tích trong một đợt dò gỡ bom mìn. Mất mát nối tiếp mất mát, cách nhau trọn một quãng đời thơ ấu. Vậy mà Mai vẫn đứng vững. Có lẽ vì bài học đầu tiên về chia ly đã gõ cửa đời cô quá sớm, ngay từ buổi sáng cuối thu năm lên bốn.
+Mười ba năm sau ngày mẹ đi, khi Mai thành cô gái mười bảy tuổi, những đường biên giới trên bản đồ rốt cuộc cũng vỡ vụn. Tiếng oanh tạc đầu tiên vọng về từ các thành phố lớn, cuốn phăng cái thế giới cũ nơi người ta từng chỉ lo mùa lũ với cơn dịch. Cha cô - người từng hẹn dạy cô tập bơi ở khúc sông đầu làng - nhập ngũ vào đội công binh ngay những tháng đầu chiến sự. Chưa đầy một năm sau, ông mất tích trong một đợt dò gỡ bom mìn. Mất mát nối tiếp mất mát, cách nhau trọn một quãng đời thơ ấu. Vậy mà Mai vẫn đứng vững. Có lẽ vì bài học đầu tiên về chia ly đã gõ cửa đời cô quá sớm, ngay từ buổi sáng cuối thu năm lên bốn.
 
 Nhiều năm nữa trôi qua. Đêm trước ngày rời làng Gò Sen đi tìm thuốc cho bà Lành, Mai ngồi một mình dưới gốc đa cổ thụ, nơi cô vẫn trốn ra mỗi lúc lòng nặng trĩu. Trong gió đêm xào xạc, ký ức buổi sáng cuối thu năm nào bất chợt trở về nguyên vẹn: lưng áo mẹ khuất sau rặng tre, chiếc kẹp hoa nhỏ, và câu hẹn "chỉ vài tuần thôi" mãi mãi bỏ ngỏ.
 
-Mai chợt nhận ra mình sắp bước lên đúng con đường mẹ từng chọn — con đường của những người đặt việc cứu lấy kẻ khác lên trên sự an toàn của bản thân. Ngẩng nhìn vòm lá sẫm màu rung nhẹ trong gió, cô lặng lẽ tự hẹn với lòng mình: dù đường xa phía trước dẫn tới đâu, cô sẽ không để lời hẹn trở về của mình biến thành thêm một nỗi chờ đợi dang dở nữa, nơi đầu ngõ của một ngôi làng đã chẳng còn lành lặn.
+Mai chợt nhận ra mình sắp bước lên đúng con đường mẹ từng chọn - con đường của những người đặt việc cứu lấy kẻ khác lên trên sự an toàn của bản thân. Ngẩng nhìn vòm lá sẫm màu rung nhẹ trong gió, cô lặng lẽ tự hẹn với lòng mình: dù đường xa phía trước dẫn tới đâu, cô sẽ không để lời hẹn trở về của mình biến thành thêm một nỗi chờ đợi dang dở nữa, nơi đầu ngõ của một ngôi làng đã chẳng còn lành lặn.
 
-### Tập 2 — ĐỨA CON CỦA LỬA
+### Tập 2 - ĐỨA CON CỦA LỬA
 
 #### Chương 3: Người Lạ Dưới Chân Vách Đá
 
@@ -277,7 +277,7 @@ Sư thầy Tịnh Không hiếm khi lớn tiếng. Nhưng lúc này, đứng nga
 
 "Con có biết đưa một quân nhân vào đây nguy hiểm tới mức nào không? Nếu đơn vị hắn lần theo dấu máu tìm tới, hay phe đối địch phát hiện chùa mình chứa chấp lính đánh thuê..."
 
-"Con biết, thưa thầy, con biết là nguy hiểm!" Mai đáp hổn hển, vẫn không chịu buông tay dù hai cánh tay đã mỏi nhừ, run lên bần bật. "Nhưng bỏ mặc ngoài đó, anh ấy sẽ chết mất. Thầy từng dạy con cửa chùa luôn rộng mở cho những ai cần chỗ trú chân, phải không ạ? Anh ấy đang cần một chỗ trú chân — trú chân cho mạng sống của mình."
+"Con biết, thưa thầy, con biết là nguy hiểm!" Mai đáp hổn hển, vẫn không chịu buông tay dù hai cánh tay đã mỏi nhừ, run lên bần bật. "Nhưng bỏ mặc ngoài đó, anh ấy sẽ chết mất. Thầy từng dạy con cửa chùa luôn rộng mở cho những ai cần chỗ trú chân, phải không ạ? Anh ấy đang cần một chỗ trú chân - trú chân cho mạng sống của mình."
 
 Sư thầy Tịnh Không nhìn chằm chằm vào khuôn mặt lấm lem mồ hôi của cô gái nhỏ. Rất lâu sau, cặp chân mày nhíu chặt của ông mới dần giãn ra. Cơn giận lắng xuống, nhường chỗ cho vẻ bất lực dở khóc dở cười. Người thầy chợt nhận ra học trò mình thấm bài học nhanh quá, nhanh tới độ quay ngược lại dùng chính lời ông để thuyết phục ông.
 
@@ -301,7 +301,7 @@ Người đàn ông nằm im, lồng ngực phập phồng theo từng hơi th�
 
 "Vô Ưu Cổ Tự. Một ngôi chùa," Mai đáp thật chậm, tách rõ từng chữ. "Anh bị thương nặng lắm. Em thấy anh nằm dưới chân vách đá phía sau chùa." Cô ngừng một nhịp rồi hỏi khẽ: "Anh có nhớ chuyện gì xảy ra không?"
 
-Người đàn ông khép mắt lại. Một thoáng tối sầm lướt qua gương mặt gầy gò — nỗi đau sắc hơn nhiều so với vết mảnh đạn trên vai.
+Người đàn ông khép mắt lại. Một thoáng tối sầm lướt qua gương mặt gầy gò - nỗi đau sắc hơn nhiều so với vết mảnh đạn trên vai.
 
 "Đơn vị... bị phục kích," anh ta nói đứt quãng. "Tất cả... chết hết. Tôi chạy. Không biết bao lâu."
 
@@ -341,7 +341,7 @@ Hai vị khách mới tìm đến chùa vào một buổi chiều mưa tầm tã
 
 Mưa quất rào rào xuống mái ngói âm dương, nước từ máng xối đổ thành từng dòng trắng xóa. Qua màn mưa mù mịt, hai bóng người ướt sũng lảo đảo bước vào cổng tam quan. Người thấp hơn phải gồng vai đỡ người cao lớn đang bước cà nhắc từng nhịp nặng nề.
 
-Người phụ nữ đi trước — sau này Mai mới biết tên đầy đủ là Sarah Bennett — trông như vừa thoát ra từ giữa trận địa. Chiếc áo khoác dã chiến rách toạc một mảng bên vai, mái tóc vàng bết chặt bùn đất dán sát gò má. Thế nhưng đôi mắt xanh của chị lại tỉnh táo đến sắc lạnh, thứ tỉnh táo quen thuộc ở những người từng phải quyết định ranh giới sống chết chỉ trong vài giây. Người đàn ông chị dìu theo là Alex Dubois. Anh cao lớn, gọng kính cận đã vỡ mất một bên tròng, cổ chân phải sưng vù vì bong gân nặng. Mỗi bước đặt xuống gạch sân, anh lại khẽ rên qua kẽ răng, vậy mà khi ngước thấy mái chùa cong cong hiện ra sau màn mưa, môi anh vẫn cố nhếch lên thành một nụ cười gượng.
+Người phụ nữ đi trước - sau này Mai mới biết tên đầy đủ là Sarah Bennett - trông như vừa thoát ra từ giữa trận địa. Chiếc áo khoác dã chiến rách toạc một mảng bên vai, mái tóc vàng bết chặt bùn đất dán sát gò má. Thế nhưng đôi mắt xanh của chị lại tỉnh táo đến sắc lạnh, thứ tỉnh táo quen thuộc ở những người từng phải quyết định ranh giới sống chết chỉ trong vài giây. Người đàn ông chị dìu theo là Alex Dubois. Anh cao lớn, gọng kính cận đã vỡ mất một bên tròng, cổ chân phải sưng vù vì bong gân nặng. Mỗi bước đặt xuống gạch sân, anh lại khẽ rên qua kẽ răng, vậy mà khi ngước thấy mái chùa cong cong hiện ra sau màn mưa, môi anh vẫn cố nhếch lên thành một nụ cười gượng.
 
 "Xin... xin lỗi..." Sarah thở hổn hển bằng tiếng Anh, rồi chuyển sang thứ tiếng Việt bập bẹ chị học vội suốt mấy tháng công tác. "Chúng tôi cần... giúp đỡ. Bạn tôi bị thương."
 
@@ -359,7 +359,7 @@ Ngồi cạnh chị, Alex chậm rãi đặt bàn tay to bản lên vai bạn. S
 
 "Cuộc chiến này," anh cất tiếng bằng thứ tiếng Anh chậm rãi, nặng âm sắc vùng Québec, "không còn phân biệt đâu là dân thường, đâu là binh lính nữa rồi. Ai cứu người, ai giết người cũng mặc. Với bọn họ, tất cả chỉ là mục tiêu."
 
-Suốt bữa ăn, Kaito ngồi thu mình ở góc bàn gỗ, gần như không đụng đũa. Nghe đến câu đó, anh khẽ ngẩng đầu. Ánh nhìn của hai người đàn ông — một kẻ từng bóp cò, một kẻ chỉ quen cầm thước vẽ — chạm nhau ngang qua ánh đèn dầu leo lét. Không ai lên tiếng trước, nhưng cả hai đều hiểu đối phương vừa đọc được gì trên mặt mình.
+Suốt bữa ăn, Kaito ngồi thu mình ở góc bàn gỗ, gần như không đụng đũa. Nghe đến câu đó, anh khẽ ngẩng đầu. Ánh nhìn của hai người đàn ông - một kẻ từng bóp cò, một kẻ chỉ quen cầm thước vẽ - chạm nhau ngang qua ánh đèn dầu leo lét. Không ai lên tiếng trước, nhưng cả hai đều hiểu đối phương vừa đọc được gì trên mặt mình.
 
 "Tôi biết," Kaito cất giọng, trầm và khô khốc. "Tôi từng bắn vào những chiếc xe cắm cờ trung lập. Chỉ huy bảo đó là 'mục tiêu nghi vấn'. Tôi không hỏi thêm nửa lời."
 
@@ -391,7 +391,7 @@ Mai lao tới quỳ xuống trước mặt anh. Ngón tay cô vừa chạm khẽ
 
 Nghe tiếng động mạnh, Sarah tập tễnh chạy tới, đứng khựng lại nơi ngưỡng cửa. Chỉ cần liếc qua dáng ngồi co cụm và nhịp thở gấp của Kaito, bản năng của một bác sĩ lập tức giúp chị nhận ra tình trạng của anh. Đây không phải cơn ác mộng thông thường.
 
-"Cơn hoảng loạn cấp tính đấy — flashback," Sarah hạ giọng nói nhanh với Mai. Chất giọng chị lập tức trở nên điềm tĩnh và dứt khoát, dù đôi mày vẫn chau lại đầy lo âu. "Đừng ôm ghì anh ấy, cũng đừng lay mạnh. Em chỉ cần nói thật chậm, thật rõ. Gọi tên anh ấy, kéo anh ấy về với nơi này, ngay lúc này."
+"Cơn hoảng loạn cấp tính đấy - flashback," Sarah hạ giọng nói nhanh với Mai. Chất giọng chị lập tức trở nên điềm tĩnh và dứt khoát, dù đôi mày vẫn chau lại đầy lo âu. "Đừng ôm ghì anh ấy, cũng đừng lay mạnh. Em chỉ cần nói thật chậm, thật rõ. Gọi tên anh ấy, kéo anh ấy về với nơi này, ngay lúc này."
 
 Mai gật đầu, hít một hơi sâu cho lồng ngực thôi đập loạn. Cô rút tay lại, không chạm vào anh nữa mà ngồi xếp bằng đối diện, giữ vừa đủ khoảng cách để anh không thấy mình bị dồn ép. Hơi lạnh từ nền gạch thấm qua vạt áo vải thô. Mai mở lời, giọng nhỏ nhẹ, đều đều như lời ru dỗ trẻ nhỏ.
 
@@ -405,7 +405,7 @@ Anh nhìn Mai, rồi cúi xuống nhìn hai bàn tay mình vẫn còn run lẩy 
 
 "Không sao đâu." Mai khẽ lắc đầu. Trong mắt cô không có lấy một tia thương hại, chỉ có sự thấu hiểu chân thành. "Ai cũng mang trên người những vết thương không nhìn thấy được, Kaito ạ. Bị thương thì có gì đâu mà phải xin lỗi."
 
-Ngoài ngưỡng cửa, Sarah lặng lẽ khép bớt cánh gỗ rồi quay lưng đi về phòng. Trong gian buồng chỉ còn ánh trăng nhạt chiếu qua song cửa, hai người cứ thế ngồi đối diện nhau, không ai nói thêm lời nào. Mai ngồi yên đó, hơi thở đều đặn và ấm áp, đủ để giữ cho cơn bão vừa đi qua trong lòng Kaito không còn cơ hội ập trở lại. Không một lời tỏ bày nào được thốt ra đêm ấy. Thế nhưng giữa hai con người từng tin rằng mình chẳng còn khả năng nương tựa vào ai nữa, một hạt mầm mới — không nằm trong chiếc hòm gỗ Mai vẫn giữ bên mình — đã âm thầm bén rễ.
+Ngoài ngưỡng cửa, Sarah lặng lẽ khép bớt cánh gỗ rồi quay lưng đi về phòng. Trong gian buồng chỉ còn ánh trăng nhạt chiếu qua song cửa, hai người cứ thế ngồi đối diện nhau, không ai nói thêm lời nào. Mai ngồi yên đó, hơi thở đều đặn và ấm áp, đủ để giữ cho cơn bão vừa đi qua trong lòng Kaito không còn cơ hội ập trở lại. Không một lời tỏ bày nào được thốt ra đêm ấy. Thế nhưng giữa hai con người từng tin rằng mình chẳng còn khả năng nương tựa vào ai nữa, một hạt mầm mới - không nằm trong chiếc hòm gỗ Mai vẫn giữ bên mình - đã âm thầm bén rễ.
 
 #### Chương 5: Lời Thề Nơi Chiến Hào Bỏ Hoang
 
@@ -431,7 +431,7 @@ Trên những vạt đất bỏ hoang quanh chùa, ngay cả bên rìa những h
 
 Chính giữa những buổi chiều lấm lem bùn đất ấy, Mai gặp bé Nhân.
 
-Thằng bé chừng bảy, tám tuổi. Dân làng thấy nó đi lang thang một mình ngoài rìa Xuân Hòa, người gầy khẳng khiu như cành củi khô, áo quần bám đầy bụi vôi. Nó có đôi mắt rất to, nhưng ánh nhìn trống hoác đến rợn người — cái nhìn của đứa trẻ đã chứng kiến quá nhiều thứ vượt khỏi sức chịu đựng của tuổi thơ. Lúc người ta tìm thấy, nó chỉ ngồi bó gối cạnh một bức tường đổ sập. Không khóc, không gọi ai. Chẳng ai rõ cha mẹ thằng bé đi đâu, còn sống hay đã nằm lại dưới đống gạch ngói ngổn ngang kia.
+Thằng bé chừng bảy, tám tuổi. Dân làng thấy nó đi lang thang một mình ngoài rìa Xuân Hòa, người gầy khẳng khiu như cành củi khô, áo quần bám đầy bụi vôi. Nó có đôi mắt rất to, nhưng ánh nhìn trống hoác đến rợn người - cái nhìn của đứa trẻ đã chứng kiến quá nhiều thứ vượt khỏi sức chịu đựng của tuổi thơ. Lúc người ta tìm thấy, nó chỉ ngồi bó gối cạnh một bức tường đổ sập. Không khóc, không gọi ai. Chẳng ai rõ cha mẹ thằng bé đi đâu, còn sống hay đã nằm lại dưới đống gạch ngói ngổn ngang kia.
 
 Suốt ba ngày đầu về chùa, thằng bé câm lặng như bóng. Mai là người đầu tiên khiến nó mở miệng. Cô không hỏi dồn, không vỗ về gượng ép. Mỗi chiều cô chỉ ra ngồi cạnh nó bên luống đất mới cuốc, lúi húi vùi hạt, thỉnh thoảng lại đặt vào lòng bàn tay gầy guộc của nó một hạt giống nhỏ để nó mân mê.
 
@@ -449,9 +449,9 @@ Gió thu xào xạc qua tán tre bên hàng rào. Rất lâu sau, thằng bé m�
 
 "Nhân, là lòng nhân ái phải không?" Mai mỉm cười, đưa tay phủi nhẹ mấy cọng cỏ khô vướng trên mái tóc cháy nắng bù xù của nó. "Tên đẹp lắm. Từ nay, hai chị em mình cùng đi gieo hạt nhé, Nhân."
 
-Từ hôm ấy, bé Nhân bám lấy Mai như hình với bóng. Không ai bảo ai, thằng bé trở thành thành viên nhỏ tuổi nhất trong mái nhà kỳ lạ giữa lòng Vô Ưu Cổ Tự. Quen hơi Mai rồi, nó dần dạn dĩ với cả ba người còn lại. Nó thích ngồi cạnh Sarah nghe chị dạy đọc từng chữ tiếng Anh vỡ lòng, phần vì chị luôn cất riêng miếng bánh quy cuối cùng trong túi áo cho nó. Nó khoái leo lên vai Alex mỗi buổi sáng để nhìn cho rõ mặt giếng đang xây dở. Ngay cả Kaito — người ban đầu cứ cứng đờ tay chân mỗi lần đứng gần trẻ nhỏ — cũng dần học được cách cúi lưng cõng nó chạy quanh sân chùa. Tối đến, anh tập kể mấy chuyện cổ tích Nhật Bản bằng thứ tiếng Việt lơ lớ, ngọng nghịu, khiến cả Nhân lẫn Mai ôm bụng cười khúc khích.
+Từ hôm ấy, bé Nhân bám lấy Mai như hình với bóng. Không ai bảo ai, thằng bé trở thành thành viên nhỏ tuổi nhất trong mái nhà kỳ lạ giữa lòng Vô Ưu Cổ Tự. Quen hơi Mai rồi, nó dần dạn dĩ với cả ba người còn lại. Nó thích ngồi cạnh Sarah nghe chị dạy đọc từng chữ tiếng Anh vỡ lòng, phần vì chị luôn cất riêng miếng bánh quy cuối cùng trong túi áo cho nó. Nó khoái leo lên vai Alex mỗi buổi sáng để nhìn cho rõ mặt giếng đang xây dở. Ngay cả Kaito - người ban đầu cứ cứng đờ tay chân mỗi lần đứng gần trẻ nhỏ - cũng dần học được cách cúi lưng cõng nó chạy quanh sân chùa. Tối đến, anh tập kể mấy chuyện cổ tích Nhật Bản bằng thứ tiếng Việt lơ lớ, ngọng nghịu, khiến cả Nhân lẫn Mai ôm bụng cười khúc khích.
 
-Cuối thu, tiết trời vùng núi chuyển lạnh rõ rệt. Đêm nào xong việc, cả năm người — thỉnh thoảng có thêm sư thầy Tịnh Không — lại chụm củi thông nhóm một bếp lửa nhỏ ngoài sân sau. Hiếm hoi lắm mới có những đêm bầu trời trong vắt, dày đặc sao, không bị quầng khói bom ngoài xa phủ đục.
+Cuối thu, tiết trời vùng núi chuyển lạnh rõ rệt. Đêm nào xong việc, cả năm người - thỉnh thoảng có thêm sư thầy Tịnh Không - lại chụm củi thông nhóm một bếp lửa nhỏ ngoài sân sau. Hiếm hoi lắm mới có những đêm bầu trời trong vắt, dày đặc sao, không bị quầng khói bom ngoài xa phủ đục.
 
 "Này, để tôi kể mọi người nghe ca mổ quái đản nhất đời tôi," một đêm nọ, Sarah mở chuyện. Sau nhiều tuần bớt chạy loạn, nét hóm hỉnh sắc sảo vốn có của chị đã trở lại. "Hồi tôi còn trực cấp cứu ở Chicago, có một gã say bí tỉ nuốt chửng cả chùm chìa khóa ô tô chỉ vì thua cược với lũ bạn nhậu."
 
@@ -461,13 +461,13 @@ Cuối thu, tiết trời vùng núi chuyển lạnh rõ rệt. Đêm nào xong 
 
 Cả nhóm phá lên cười giòn tan. Tiếng cười vang xa trên khoảng sân tối, dội nhẹ vào vách núi tĩnh mịch. Nghe âm thanh trong trẻo ấy, sống mũi Mai chợt cay xè. Cô không còn nhớ nổi đã bao nhiêu tháng rồi mình mới lại được nghe tiếng cười vô tư đến thế.
 
-"Còn cậu thì sao, Alex?" Mai quay sang hỏi. Cô nghiêng đầu tựa nhẹ lên vai Kaito — cử chỉ quen thuộc nảy sinh tự nhiên qua mấy tuần chung sống mà chính cô cũng không cần đắn đo. "Trước khi chiến tranh nổ ra, cậu mơ ước làm gì?"
+"Còn cậu thì sao, Alex?" Mai quay sang hỏi. Cô nghiêng đầu tựa nhẹ lên vai Kaito - cử chỉ quen thuộc nảy sinh tự nhiên qua mấy tuần chung sống mà chính cô cũng không cần đắn đo. "Trước khi chiến tranh nổ ra, cậu mơ ước làm gì?"
 
 Lửa củi thông nổ lép bép, hắt quầng sáng cam nhảy nhót trên gò má Alex. Một thoáng u ám lướt nhanh qua đôi mắt sau cặp kính rạn trước khi anh kịp giấu đi.
 
 "Tôi từng đính hôn," anh đáp chậm rãi, giọng trầm hẳn xuống. "Với một cô gái tên là Camille. Chúng tôi tính xây một căn nhà nhỏ ở ngoại ô Montréal, có mảnh vườn nhỏ, nuôi thêm một con chó lớn. Toàn mấy giấc mơ bình thường thôi."
 
-Anh cúi nhìn hai bàn tay mình — những vết chai dày lên vì gạch vữa mấy tháng nay hằn rõ dưới ánh lửa.
+Anh cúi nhìn hai bàn tay mình - những vết chai dày lên vì gạch vữa mấy tháng nay hằn rõ dưới ánh lửa.
 
 "Camille mất trong một đợt oanh tạc, ngay năm đầu tiên chiến tranh nổ ra. Hôm đó cô ấy đang đứng lớp ở trường tiểu học..." Alex bỏ lửng câu nói, hít một hơi dài cho lắng cơn nghẹn. "Từ dạo ấy, tôi đi xây dựng. Tôi tự nhủ: mình không cứu nổi Camille, thì chí ít cũng cố cứu lấy vài bức tường, vài mái nhà khỏi sụp xuống."
 
@@ -475,7 +475,7 @@ Quanh bếp lửa lặng đi. Không ai nói lời an ủi sáo rỗng. Sarah ch
 
 "Còn anh Kaito, anh có ước mơ không?" Bé Nhân đang rúc trong lòng Mai, hai mi mắt díp lại vì buồn ngủ, vẫn cố cất giọng non nớt phá tan sự nặng nề.
 
-Kaito im lặng hồi lâu, mắt dõi theo những tàn lửa đỏ bay xoay tròn lên nền trời tối. Rồi bất ngờ, anh cất tiếng hát. Đó là một điệu dân ca Nhật Bản cổ. Giọng anh trầm, hơi khàn nhưng ấm áp lạ thường. Không ai quanh bếp lửa hiểu nghĩa của những âm tiết xa lạ kia, vậy mà nỗi nhớ nhà da diết thấm trong từng nốt trầm bổng lại len thẳng vào lòng người nghe. Hát dứt câu cuối, anh khẽ cười — nụ cười hiếm hoi và hiền hòa hẳn đi.
+Kaito im lặng hồi lâu, mắt dõi theo những tàn lửa đỏ bay xoay tròn lên nền trời tối. Rồi bất ngờ, anh cất tiếng hát. Đó là một điệu dân ca Nhật Bản cổ. Giọng anh trầm, hơi khàn nhưng ấm áp lạ thường. Không ai quanh bếp lửa hiểu nghĩa của những âm tiết xa lạ kia, vậy mà nỗi nhớ nhà da diết thấm trong từng nốt trầm bổng lại len thẳng vào lòng người nghe. Hát dứt câu cuối, anh khẽ cười - nụ cười hiếm hoi và hiền hòa hẳn đi.
 
 "Đó là khúc hát ru mẹ anh hay hát cho Yuki ngủ," anh giải thích. "Ước mơ của anh à? Đơn giản thôi. Anh muốn về nhà, muốn tận mắt thấy Yuki lớn lên bình an. Và anh mong một ngày nào đó, mảnh đất này..." anh đưa tay chỉ về phía dãy núi đen sẫm ngoài kia, "...không còn cần đến những kẻ như anh nữa. Những kẻ chỉ biết cầm súng."
 
@@ -489,13 +489,13 @@ Kaito quay hẳn sang nhìn cô. Trong đôi mắt đen sẫm phản chiếu đ�
 
 Nhưng Mai sớm hiểu ra rằng, giữa thời chiến, những đêm bình yên như thế chẳng bao giờ ở lại lâu.
 
-Sang tháng sau, tin dữ theo chân từng đoàn người tị nạn ghé chùa xin nước uống ngày một dồn dập. Một cánh quân của Liên Minh Quân Sự Hòa Bình đang càn quét xuống phía nam. Đi đến đâu, chúng đốt phá những ngôi làng bị gán tội chứa chấp "phần tử kháng chiến" — mà kỳ thực phần lớn chỉ là nông dân bám ruộng, không nỡ bỏ mồ mả tổ tiên. Làng Xuân Hòa, nơi có cái giếng nước Alex vừa xây xong, nằm chắn ngay trục tiến quân của chúng.
+Sang tháng sau, tin dữ theo chân từng đoàn người tị nạn ghé chùa xin nước uống ngày một dồn dập. Một cánh quân của Liên Minh Quân Sự Hòa Bình đang càn quét xuống phía nam. Đi đến đâu, chúng đốt phá những ngôi làng bị gán tội chứa chấp "phần tử kháng chiến" - mà kỳ thực phần lớn chỉ là nông dân bám ruộng, không nỡ bỏ mồ mả tổ tiên. Làng Xuân Hòa, nơi có cái giếng nước Alex vừa xây xong, nằm chắn ngay trục tiến quân của chúng.
 
 Tối hôm ấy, quanh đống lửa không còn ai cười đùa. Cả nhóm ngồi sát nhau hơn, khuôn mặt ai cũng sạm đi vì lo âu.
 
 "Chúng ta không thể ngồi khoanh tay đứng nhìn," Alex lên tiếng trước tiên, giọng cứng rắn khác thường. "Xuân Hòa chẳng có nổi một đội tự vệ ra hồn. Toán quân đó kéo vào, dân làng sẽ bị thảm sát sạch, y hệt ba ngôi làng phía bắc tháng trước."
 
-"Cậu tính làm gì, Alex?" Sarah chau mày, giọng căng thẳng. "Ở đây chỉ có bốn người — tính cả sư thầy với bé Nhân là sáu — cùng đúng một khẩu súng ngắn cũ rích Kaito mang theo lúc bị thương. Chúng ta đâu phải một đội quân!"
+"Cậu tính làm gì, Alex?" Sarah chau mày, giọng căng thẳng. "Ở đây chỉ có bốn người - tính cả sư thầy với bé Nhân là sáu - cùng đúng một khẩu súng ngắn cũ rích Kaito mang theo lúc bị thương. Chúng ta đâu phải một đội quân!"
 
 "Đúng là không phải," Kaito tiếp lời, giọng trầm và chắc nịch. "Nhưng tôi nghe vài người tị nạn kể có mấy nhóm kháng chiến địa phương đang ém quân trong dãy núi gần đây. Họ thiếu người có kinh nghiệm huấn luyện, thiếu thầy thuốc chữa thương, lại thiếu cả người biết thiết kế công sự phòng thủ."
 
@@ -517,7 +517,7 @@ Từ đầu buổi, sư thầy Tịnh Không chỉ ngồi lặng nơi mép vòng
 
 Đêm khuya, gió núi thổi tạt làm tàn than bay lất phất. Dưới vòm trời đầy sao hiếm hoi, bốn người trẻ tuổi đứng dậy, xếp thành vòng tròn quanh đống lửa đang tàn dần. Một cô gái Việt Nam mồ côi mang trong mình thứ ánh sáng kỳ lạ từ phiến đá cổ. Một người lính đánh thuê Nhật Bản đi tìm đường chuộc lỗi. Một nữ bác sĩ Mỹ có trái tim gan dạ hơn những gì chị tự nhận. Và một kỹ sư Canada xây từng bức tường để chống lại nỗi trống rỗng sau mất mát. Họ nắm chặt tay nhau giữa hơi ấm còn vương của bếp lửa, thề sẽ không bỏ rơi nhau, bất kể con đường phía trước dẫn về đâu.
 
-Đêm ấy, họ chưa thể nào biết được chặng đường sắp tới sẽ dài, khốc liệt và đẫm máu đến chừng nào — cũng như chẳng thể ngờ lời thề mộc mạc bên bếp lửa chùa Vô Ưu lại là nốt dạo đầu cho một hành trình vượt xa mọi dự tính của tuổi trẻ.
+Đêm ấy, họ chưa thể nào biết được chặng đường sắp tới sẽ dài, khốc liệt và đẫm máu đến chừng nào - cũng như chẳng thể ngờ lời thề mộc mạc bên bếp lửa chùa Vô Ưu lại là nốt dạo đầu cho một hành trình vượt xa mọi dự tính của tuổi trẻ.
 
 ---
 
@@ -525,7 +525,7 @@ Từ đầu buổi, sư thầy Tịnh Không chỉ ngồi lặng nơi mép vòng
 
 ## Phần II: LỬA THỬ VÀNG
 
-### Tập 3 — KHI ĐẤT MẸ RỈ MÁU
+### Tập 3 - KHI ĐẤT MẸ RỈ MÁU
 
 #### Chương 6: Tin Dữ Giữa Màn Sương
 
@@ -597,11 +597,11 @@ Mai ghì chặt cuốn sổ vào ngực, quỳ lặng giữa bãi đất cháy s
 
 Kaito quỳ xuống bên cạnh cô. Anh không nói lời nào, chỉ vòng tay ôm lấy đôi vai gầy đang run lên từng chặp, khẽ ấn đầu cô tựa vào ngực mình để cô khóc cạn những giọt nước mắt cuối cùng. Cách đó vài bước, Sarah và Alex đứng yên trong gió lạnh. Cả hai đều hiểu có những vết thương quá sâu mà mọi lời an ủi đều trở nên thừa thãi; đứng ở đây, lặng lẽ làm điểm tựa cho cô, là liều thuốc duy nhất họ có thể trao.
 
-Hoàng hôn buông xuống, nhuộm rực cả vòm trời phía trên làng Gò Sen một màu đỏ ối. Thứ sắc đỏ chói gắt ấy cứ gợi cho Mai nhớ đến máu, đến lửa, đến tất cả những gì bị tước sạch chỉ sau một đêm bom rơi. Cả bốn người lặng lẽ vun một nấm đất nhỏ bên miệng hố bom làm mộ tượng trưng, rồi lấy hai thanh gỗ cháy sém nhặt từ đống đổ nát buộc thành cây thánh giá đơn sơ cắm lên đầu mộ. Mai quỳ trước nấm đất mới, rút từ trong túi ra một nhúm hạt sen — những hạt sen cuối cùng còn sót lại từ chiếc hòm gia truyền — cẩn thận ấn từng hạt xuống lớp đất đen quanh chân mộ.
+Hoàng hôn buông xuống, nhuộm rực cả vòm trời phía trên làng Gò Sen một màu đỏ ối. Thứ sắc đỏ chói gắt ấy cứ gợi cho Mai nhớ đến máu, đến lửa, đến tất cả những gì bị tước sạch chỉ sau một đêm bom rơi. Cả bốn người lặng lẽ vun một nấm đất nhỏ bên miệng hố bom làm mộ tượng trưng, rồi lấy hai thanh gỗ cháy sém nhặt từ đống đổ nát buộc thành cây thánh giá đơn sơ cắm lên đầu mộ. Mai quỳ trước nấm đất mới, rút từ trong túi ra một nhúm hạt sen - những hạt sen cuối cùng còn sót lại từ chiếc hòm gia truyền - cẩn thận ấn từng hạt xuống lớp đất đen quanh chân mộ.
 
 "Con hứa sẽ quay lại..." cô thì thầm với gió chiều, với mảnh đất quê nhà, với hương hồn người bà thương quý. "Một ngày nào đó, khi chiến tranh chấm dứt, nơi đây sẽ lại nở hoa, đúng như tên làng mình. Bà chờ con nhé."
 
-Buổi chiều tang thương ấy, chẳng ai trong bốn người có thể ngờ được chuyện gì đợi mình phía trước. Chỉ ba tháng sau, thứ quyết tâm vừa tôi luyện bên miệng hố bom này sẽ bị đẩy tới tận giới hạn cuối cùng. Chính Kaito — người đang ghì chặt cô vào lòng lúc này, đang vụng về thì thầm những câu dỗ dành bằng thứ tiếng Việt còn lơ lớ — sẽ nằm bất động trên lằn ranh sinh tử. Khi ấy, Mai sẽ phải tự trả lời câu hỏi nghiệt ngã nhất đời mình: liệu tình yêu và niềm tin bướng bỉnh vào ngày mai có đủ sức kéo một con người trở về từ vực sâu cái chết hay không.
+Buổi chiều tang thương ấy, chẳng ai trong bốn người có thể ngờ được chuyện gì đợi mình phía trước. Chỉ ba tháng sau, thứ quyết tâm vừa tôi luyện bên miệng hố bom này sẽ bị đẩy tới tận giới hạn cuối cùng. Chính Kaito - người đang ghì chặt cô vào lòng lúc này, đang vụng về thì thầm những câu dỗ dành bằng thứ tiếng Việt còn lơ lớ - sẽ nằm bất động trên lằn ranh sinh tử. Khi ấy, Mai sẽ phải tự trả lời câu hỏi nghiệt ngã nhất đời mình: liệu tình yêu và niềm tin bướng bỉnh vào ngày mai có đủ sức kéo một con người trở về từ vực sâu cái chết hay không.
 
 #### Chương 7: Ngôi Nhà Không Bao Giờ Xây Xong
 
@@ -627,17 +627,17 @@ Chiếc nhẫn đã nằm yên trong ngăn kéo bàn làm việc của Alex trò
 
 Lúc chuyện xảy ra, anh đang cách Montréal gần sáu trăm cây số. Anh đứng giữa công trường ngổn ngang ở Thunder Bay, nơi tổ chức phi chính phủ anh cộng tác đang khảo sát một cây cầu cũ cần gia cố trước mùa đông. Gió lạnh thổi ràn rạt qua giàn giáo sắt, làm mấy tờ bản vẽ kỹ thuật trên kẹp bìa đập lật phật. Hai giờ chiều, điện thoại trong túi áo khoác đổ chuông. Một dãy số lạ hiện lên màn hình. Đầu dây bên kia là giọng một đồng nghiệp của Camille, run lẩy bẩy và đứt quãng từng hơi, cố ghìm lại để thốt ra những câu mà trên đời chẳng ai từng chuẩn bị tinh thần để nghe.
 
-Đợt oanh tạc đầu tiên của cuộc chiến chưa từng được tuyên bố chính thức — thứ sau này người ta gọi bằng cái tên lạnh tanh "sự cố mở màn" — đã dội trúng một dãy tòa nhà gần trung tâm thành phố. Giữa khu phố đó có ngôi trường tiểu học nơi Camille đang đứng lớp chiều hôm ấy. Không ai kịp hiểu vì sao. Không lời tuyên chiến, không còi báo động. Chỉ có tiếng nổ xé trời, bụi trắng mù mịt, rồi im bặt.
+Đợt oanh tạc đầu tiên của cuộc chiến chưa từng được tuyên bố chính thức - thứ sau này người ta gọi bằng cái tên lạnh tanh "sự cố mở màn" - đã dội trúng một dãy tòa nhà gần trung tâm thành phố. Giữa khu phố đó có ngôi trường tiểu học nơi Camille đang đứng lớp chiều hôm ấy. Không ai kịp hiểu vì sao. Không lời tuyên chiến, không còi báo động. Chỉ có tiếng nổ xé trời, bụi trắng mù mịt, rồi im bặt.
 
 Alex không nhớ nổi đêm đó mình đã lái xe về Montréal bằng cách nào. Ký ức anh chỉ rõ lại từ lúc đứng trước hàng rào chắn cảnh sát dựng quanh khu đổ nát. Đèn hiệu xanh đỏ nhấp nháy hắt xuống mặt đường ướt lạnh, bụi vữa xám phủ mờ hai tay áo khoác của anh. Trước mắt anh là phần còn sót lại của tòa nhà nơi mỗi chiều thứ Sáu anh vẫn đỗ xe đón Camille sau giờ tan trường. Giờ nó chỉ còn là một đống bê tông vỡ vụn bốc khói, khét lẹt mùi cháy xém. Anh đứng bất động ngoài dải băng chắn suốt đêm cho tới khi trời mờ sáng. Cuối cùng, một nhân viên cứu hộ phải bước tới dìu anh ra ngoài vì hai chân anh đã cứng đờ, không còn tự đứng vững nổi nữa.
 
 Không có tang lễ theo đúng nghĩa. Chẳng còn lại gì đủ để chôn cất, cũng chẳng có một nấm đất nào làm điểm tựa cho nỗi đau tìm lối thoát ra. Điều đó giống hệt những gì Voss sẽ phải nếm trải ở một nơi khác, một thời điểm khác, khi con trai ông mất tích không dấu vết nơi Nam Cực xa xôi. Nhà trường chỉ kịp tổ chức một buổi lễ tưởng niệm nhỏ. Những bó hoa trắng xếp kín trước tấm ảnh Camille đang cười, còn mùi hương hoa lạnh lẫn vào mùi áo khoác ẩm hơi mưa trong căn phòng chật người. Chiếc nhẫn bạc giản dị vẫn nằm nguyên trong túi áo ngực Alex, chưa bao giờ có cơ hội được trao đi.
 
-Những tuần sau đó, Alex làm việc như một cái máy. Anh quay lại Thunder Bay, tiếp tục khảo sát cây cầu cũ, tiếp tục đặt bút ký các bản báo cáo kỹ thuật. Nhìn từ bên ngoài, đời sống của anh vẫn vận hành đều đặn và bình thường. Nhưng bên trong, mọi thứ đã sụp đổ hoàn toàn — không bằng một tiếng nổ long trời, mà bằng thứ im lặng đặc quánh, đáng sợ hơn nhiều.
+Những tuần sau đó, Alex làm việc như một cái máy. Anh quay lại Thunder Bay, tiếp tục khảo sát cây cầu cũ, tiếp tục đặt bút ký các bản báo cáo kỹ thuật. Nhìn từ bên ngoài, đời sống của anh vẫn vận hành đều đặn và bình thường. Nhưng bên trong, mọi thứ đã sụp đổ hoàn toàn - không bằng một tiếng nổ long trời, mà bằng thứ im lặng đặc quánh, đáng sợ hơn nhiều.
 
 Người tìm đến anh sau cùng là một người bạn cũ từ thời đại học, lúc này đang điều phối cho một tổ chức cứu trợ nhân đạo quốc tế. Hay tin, anh ta bay thẳng tới Thunder Bay chỉ để ngồi cùng Alex một buổi tối. Hai người không nói gì nhiều. Trước khi đứng dậy, người bạn đặt lên bàn một tờ rơi tuyển tình nguyện viên kỹ sư cho các khu vực chịu ảnh hưởng chiến tranh.
 
-"Tôi không đến để bảo cậu quên đi," người bạn lên tiếng, giọng cẩn trọng. "Tôi biết chẳng có gì khiến cậu quên nổi. Tôi chỉ nghĩ, biết đâu đôi tay từng vẽ ngôi nhà cho hai người giờ có thể dùng để xây lại những ngôi nhà cho người khác — những người cũng đang mất sạch tất cả giống cậu."
+"Tôi không đến để bảo cậu quên đi," người bạn lên tiếng, giọng cẩn trọng. "Tôi biết chẳng có gì khiến cậu quên nổi. Tôi chỉ nghĩ, biết đâu đôi tay từng vẽ ngôi nhà cho hai người giờ có thể dùng để xây lại những ngôi nhà cho người khác - những người cũng đang mất sạch tất cả giống cậu."
 
 Alex không trả lời ngay. Anh nhặt tờ rơi lên, nhìn thật lâu dưới quầng đèn bàn mờ nhạt. Bàn tay còn lại anh đặt lên túi áo ngực, chạm vào viền bạc mảnh nằm im sát lồng ngực suốt bao tuần qua.
 
@@ -730,7 +730,7 @@ Một quầng sáng vàng nhạt, mờ ảo nhưng rõ rệt, khẽ tỏa ra t�
 
 Chẳng có phép màu chói lòa nào như chuyện cổ tích. Không sấm sét, không tiếng nổ kỳ dị, cũng chẳng có vết thương nào liền miệng ngay tức khắc. Chỉ có thứ hơi ấm mỏng manh như ngọn nến che gió, thấm chậm qua lớp gạc vào làn da lạnh buốt của Kaito. Có thể là thật, cũng có thể chỉ là cảm giác của một người đã thức trắng, nhưng nhịp thở đứt quãng trên cáng bỗng đều hơn đôi chút, và gò má trắng bệch của anh khẽ ửng lên chút sắc hồng rất nhạt.
 
-Đứng ngay cửa lều, Sarah nhìn thấy tất cả. Mắt chị mở lớn, hơi thở chững lại một nhịp. Chị không gọi, không bước vào, chỉ lặng lẽ thả tấm bạt xuống rồi lùi ra ngoài để giữ yên khoảng lặng kỳ lạ ấy. Song một câu hỏi đã kịp bén rễ trong đầu chị — câu hỏi mà lúc này Sarah chưa hề biết sẽ sớm trở thành tâm điểm của mọi biến cố phía trước.
+Đứng ngay cửa lều, Sarah nhìn thấy tất cả. Mắt chị mở lớn, hơi thở chững lại một nhịp. Chị không gọi, không bước vào, chỉ lặng lẽ thả tấm bạt xuống rồi lùi ra ngoài để giữ yên khoảng lặng kỳ lạ ấy. Song một câu hỏi đã kịp bén rễ trong đầu chị - câu hỏi mà lúc này Sarah chưa hề biết sẽ sớm trở thành tâm điểm của mọi biến cố phía trước.
 
 Kaito tỉnh dậy lúc trời hửng sáng. Vài vệt nắng đầu ngày xiên qua khe hở tấm bạt, rọi xuống gương mặt Mai đang gục ngủ bên mép cáng, các ngón tay vẫn nắm chặt không rời tay anh.
 
@@ -744,17 +744,17 @@ Mai giật mình ngẩng đầu. Thấy mắt anh mở tỉnh táo, ánh nhìn �
 
 Mai bật cười giữa hai hàng nước mắt, tiếng cười vừa vụng vừa nghẹn. Cô cúi thấp thêm chút nữa. Lần đầu tiên, không còn rụt rè hay né tránh, cô đặt lên môi anh một nụ hôn nhẹ. Nụ hôn rất ngắn, nhưng gói trọn những điều cả hai đã giữ kín suốt bao tháng ngày đi qua lửa đạn.
 
-"Em yêu anh," cô thì thầm khi rời môi. Hai má vẫn ướt đầm, nhưng mắt cô trong sáng lạ thường — nét rạng rỡ đã tắt lịm kể từ ngày cô rời làng Gò Sen. "Em yêu anh, Kaito Ishikawa. Em sẽ không để anh rời xa em nữa, dù cuộc chiến này còn kéo dài đến bao giờ."
+"Em yêu anh," cô thì thầm khi rời môi. Hai má vẫn ướt đầm, nhưng mắt cô trong sáng lạ thường - nét rạng rỡ đã tắt lịm kể từ ngày cô rời làng Gò Sen. "Em yêu anh, Kaito Ishikawa. Em sẽ không để anh rời xa em nữa, dù cuộc chiến này còn kéo dài đến bao giờ."
 
 Cơ thể còn yếu rã rời, Kaito vẫn gom chút sức ít ỏi siết nhẹ tay cô. Suốt thời gian dài anh đã cố ghìm tình cảm ấy xuống tận đáy lòng, sợ rằng giữa thời chiến, thương một người chỉ là cách tự chuốc lấy mất mát. Giờ thì lớp vỏ phòng bị ấy không còn cần nữa.
 
 "Anh cũng yêu em," anh đáp, giọng khàn đặc mà chắc nịch. "Từ cái ngày em cúi xuống nhìn anh dưới chân vách đá, mà không bỏ chạy như bất kỳ ai khác lẽ ra đã làm."
 
-Bên ngoài lều phẫu thuật, nắng sớm đã trải dài trên những bờ đất sạt lở, đẩy lùi lớp khói khét còn vương từ đêm giao tranh. Trận Xuân Hòa để lại tổn thất nặng nề cho cả hai phía, nhưng phòng tuyến vẫn đứng vững — một chiến thắng nhỏ nhoi, phải đổi bằng quá nhiều máu giữa cơn bão chiến tranh chưa chịu dừng lại trên khắp đất nước.
+Bên ngoài lều phẫu thuật, nắng sớm đã trải dài trên những bờ đất sạt lở, đẩy lùi lớp khói khét còn vương từ đêm giao tranh. Trận Xuân Hòa để lại tổn thất nặng nề cho cả hai phía, nhưng phòng tuyến vẫn đứng vững - một chiến thắng nhỏ nhoi, phải đổi bằng quá nhiều máu giữa cơn bão chiến tranh chưa chịu dừng lại trên khắp đất nước.
 
 Và giữa khoảng đất cày xới còn khét mùi thuốc đạn ấy, một tình yêu đã kịp bén rễ. Mỏng manh trước gió lửa, nhưng lầm lì và bền bỉ chẳng kém gì những hạt giống Mai vẫn lặng lẽ vùi xuống đất mỗi ngày.
 
-### Tập 4 — HẠT GIỐNG CỦA BÌNH MINH
+### Tập 4 - HẠT GIỐNG CỦA BÌNH MINH
 
 #### Chương 9: Ngày Súng Ngừng Gầm
 
@@ -770,7 +770,7 @@ Sóng nhiễu làm giọng phát thanh viên đứt quãng liên hồi, nhưng t
 
 "Chắc chỉ là cái cớ chính trị thôi," Sarah nhún vai, dù giọng chị nghe không hẳn đã tin vào lời mình vừa nói. "Mấy ông lớn cần một lý do nghe cho đẹp mặt để rút lui trong danh dự, sau khi đã nướng không biết bao nhiêu mạng người và tiền của mà chẳng đi tới đâu."
 
-Mai không góp lời đoán non đoán già. Lồng ngực cô có thứ gì đó vừa cựa quậy, mong manh đến mức cô sợ chỉ cần thở mạnh là nó tan mất. Chiến tranh... hết thật rồi sao? Sau ngần ấy tang tóc — cha, mẹ, bà ngoại, ngôi làng cũ, cả quãng tuổi thơ bị cắt ngang — liệu hai chữ bình yên có thực sự trở lại được không?
+Mai không góp lời đoán non đoán già. Lồng ngực cô có thứ gì đó vừa cựa quậy, mong manh đến mức cô sợ chỉ cần thở mạnh là nó tan mất. Chiến tranh... hết thật rồi sao? Sau ngần ấy tang tóc - cha, mẹ, bà ngoại, ngôi làng cũ, cả quãng tuổi thơ bị cắt ngang - liệu hai chữ bình yên có thực sự trở lại được không?
 
 Ngồi sát bên cạnh, Kaito lặng lẽ siết tay cô dưới gầm bàn. Mai ngoảnh sang. Trong đôi mắt trầm tĩnh của anh, cô gặp đúng câu hỏi còn treo lơ lửng trong đầu mình: *Bây giờ thì sao?*
 
@@ -778,7 +778,7 @@ Mấy ngày sau đó trôi qua dở thực dở mơ. Khắp vùng râm ran tin �
 
 Với Kaito, Sarah và Alex, câu hỏi còn nặng nề hơn một bậc: chiến tranh chấm dứt rồi, họ có trở về quê hương mình hay không?
 
-Bức thư tìm tới vào một buổi chiều oi bức. Phong bì nhàu nhĩ, chi chít dấu chuyển tiếp của Hội Chữ Thập Đỏ quốc tế — tổ chức vừa nối lại được vài tuyến liên lạc mỏng manh sau ngày đình chiến. Kaito đón lá thư trên tay, đầu ngón tay anh hơi run khi nhận ra nét chữ nắn nót quen thuộc đề tên người nhận. Nét chữ của Yuki.
+Bức thư tìm tới vào một buổi chiều oi bức. Phong bì nhàu nhĩ, chi chít dấu chuyển tiếp của Hội Chữ Thập Đỏ quốc tế - tổ chức vừa nối lại được vài tuyến liên lạc mỏng manh sau ngày đình chiến. Kaito đón lá thư trên tay, đầu ngón tay anh hơi run khi nhận ra nét chữ nắn nót quen thuộc đề tên người nhận. Nét chữ của Yuki.
 
 Anh mang thư ra ngồi một mình dưới tán cây bồ đề góc sân. Mai dừng lại cách đó vài bước, không dám cắt ngang. Cô chỉ lặng lẽ nhìn những nét căng thẳng trên gương mặt anh chùng dần, rồi giãn ra, cho tới khi một vệt nước mắt lặng lẽ trượt xuống gò má rám nắng mà anh chẳng buồn đưa tay quệt.
 
@@ -822,7 +822,7 @@ Nền hòa bình mới lập còn mỏng manh, vết tích đổ nát vẫn tr�
 
 Sarah mở rộng trạm xá thành một bệnh viện khu vực đúng nghĩa. Ban ngày chị khám chữa cho dân quanh vùng, buổi tối lại chong đèn mở lớp, đào tạo lứa y tá và bác sĩ trẻ người Việt đầu tiên sau chiến tranh để công việc này còn nối dài nhiều năm sau.
 
-Kaito xếp lại quãng đời lính đánh thuê sau lưng. Anh đứng ra huấn luyện đội dân phòng địa phương — không còn để đánh nhau, mà để giữ yên cho xóm làng và rà phá bom mìn còn nằm lẫn dưới lớp đất cày. Từng thửa ruộng chết chóc dần được cắm cờ sạch mìn, trả lại cho lưỡi cuốc của nông dân.
+Kaito xếp lại quãng đời lính đánh thuê sau lưng. Anh đứng ra huấn luyện đội dân phòng địa phương - không còn để đánh nhau, mà để giữ yên cho xóm làng và rà phá bom mìn còn nằm lẫn dưới lớp đất cày. Từng thửa ruộng chết chóc dần được cắm cờ sạch mìn, trả lại cho lưỡi cuốc của nông dân.
 
 Còn Mai, cô trở về làng Gò Sen, giữ trọn điều đã thầm khấn trước nấm mộ tượng trưng của bà ngoại. Nhờ bàn tay cả nhóm và bà con sống sót quay về dựng lại xóm cũ, mảnh đất từng đen sạm mùi khét bắt đầu đổi màu. Suốt mấy tháng liền họ nạo vét bùn cháy, dẫn nước mương về khơi lại con ao đầu làng. Đến ngày nước trong trở lại, chính tay Mai lội xuống bùn, ấn từng hạt sen đầu tiên xuống đáy ao.
 
@@ -844,13 +844,13 @@ Nhiều đêm, Kaito vẫn giật mình choàng dậy, lưng áo ướt đẫm m
 
 "Anh không cần xin lỗi vì cơ thể mình nhớ những chuyện nó đã trải qua," Mai đáp nhẹ, lặp lại điều Sarah từng dặn cô từ lâu. "Đó không phải yếu đuối đâu, Kaito à. Nó là một vết thương thôi, y như vết sẹo dưới bụng anh vậy, chỉ khác là mắt thường không nhìn thấy được."
 
-Sarah lúc nào cũng vững vàng nhất khi trấn an người khác, nhưng nỗi đau của riêng chị lại lặng lẽ hơn nhiều. Không ít đêm chị ngồi một mình trong bệnh xá tới tận khuya, chẳng làm gì cả. Chị chỉ mở tờ giấy ghi năm cái tên — năm đồng nghiệp đã ngã xuống trong vụ tấn công đoàn xe cứu trợ — đặt ngay ngắn trên mặt bàn rồi nhìn chằm chằm vào từng nét mực. Chị luôn mang tờ giấy đó trong túi áo ngực, như một bản án tự treo lên người.
+Sarah lúc nào cũng vững vàng nhất khi trấn an người khác, nhưng nỗi đau của riêng chị lại lặng lẽ hơn nhiều. Không ít đêm chị ngồi một mình trong bệnh xá tới tận khuya, chẳng làm gì cả. Chị chỉ mở tờ giấy ghi năm cái tên - năm đồng nghiệp đã ngã xuống trong vụ tấn công đoàn xe cứu trợ - đặt ngay ngắn trên mặt bàn rồi nhìn chằm chằm vào từng nét mực. Chị luôn mang tờ giấy đó trong túi áo ngực, như một bản án tự treo lên người.
 
 "Tại sao tôi sống còn họ thì không?" Một đêm muộn, chị bất ngờ quay sang hỏi Mai. Lớp vỏ đùa cợt thường ngày biến đâu mất, giọng chị khẽ run. "Tôi không giỏi hơn họ. Tôi cũng chẳng xứng đáng hơn họ. Chỉ là... tôi ngồi ghế trước, còn họ ngồi ghế sau. Chỉ là may rủi thôi, Mai à. Cả mạng sống này của tôi đặt trên một sự may rủi vô nghĩa."
 
 Mai không có câu trả lời tròn trịa cho câu hỏi ấy. Chẳng ai có cả. Cô chỉ kéo ghế ngồi sát bên Sarah, áp bàn tay mình lên mu bàn tay chị rồi để yên như thế. Kaito từng dạy cô rằng có những lúc người đang đau không cần lời khuyên giải; họ chỉ cần biết mình không phải ngồi một mình với nỗi đau ấy.
 
-"Chị không cần phải xứng đáng mới được sống, chị Sarah à," mãi lâu sau Mai mới khẽ lên tiếng. "Chị cứ sống sao cho phần đời ở lại này có ý nghĩa là đủ. Mà chị làm được rồi đấy thôi — nhìn xem từ ngày về đây, chị đã giữ lại bao nhiêu sinh mạng rồi."
+"Chị không cần phải xứng đáng mới được sống, chị Sarah à," mãi lâu sau Mai mới khẽ lên tiếng. "Chị cứ sống sao cho phần đời ở lại này có ý nghĩa là đủ. Mà chị làm được rồi đấy thôi - nhìn xem từ ngày về đây, chị đã giữ lại bao nhiêu sinh mạng rồi."
 
 Alex lại chạm mặt bóng ma của riêng anh theo lối khác. Nỗi mất mát về Camille từng bị đè xuống dưới guồng quay tất bật của việc dựng hầm, đào hào thời chiến. Nay nhịp sống chậm lại, sức nặng ấy mới trồi lên rõ rệt. Có những buổi chiều anh lặng lẽ biến khỏi công trường. Mọi người lại tìm thấy anh ngồi một mình ngoài bờ sông, mắt nhìn trân trân ra mặt nước, hai ngón tay xoay đều chiếc nhẫn bạc giản dị vẫn cất trong túi áo ngực.
 
@@ -874,7 +874,7 @@ Sư thầy Tịnh Không lặng lẽ nhìn cả nhóm tập cách mang vác nh�
 
 Đêm cuối thu năm ấy, bầu trời quang mây lạ thường, vầng trăng tròn vành vạnh treo ngay trên ngọn tre đầu làng. Kaito dắt Mai ra bờ ao sen. Những đóa hoa cuối mùa vẫn còn nở rải rác trên mặt nước đen bóng, hương sen quyện vào hơi sương se lạnh.
 
-"Anh không có nhẫn, không có hoa hồng, cũng chẳng có thứ gì đắt giá để tặng em," anh nói. Giọng anh hơi run vì hồi hộp — một dáng vẻ Mai chưa từng thấy ở người lính từng đối mặt với đạn pháo mà không chớp mắt. "Anh chỉ có cái này thôi."
+"Anh không có nhẫn, không có hoa hồng, cũng chẳng có thứ gì đắt giá để tặng em," anh nói. Giọng anh hơi run vì hồi hộp - một dáng vẻ Mai chưa từng thấy ở người lính từng đối mặt với đạn pháo mà không chớp mắt. "Anh chỉ có cái này thôi."
 
 Anh đặt vào lòng bàn tay cô một chiếc vòng nhỏ, tết thủ công từ những cọng sen khô. Hóa ra nhiều đêm qua anh đã âm thầm nhặt cọng sen về phơi rồi ngồi tết từng mắt một. Chính giữa vòng xâu một hạt sen duy nhất được khoan lỗ tỉ mỉ, bóng mịn như một viên hạt gỗ quý.
 
@@ -886,7 +886,7 @@ Nước mắt lăn dài trên hai gò má Mai, nhưng nụ cười cô bật ra 
 
 "Em đồng ý," cô thì thầm, giọng vỡ ra vì xúc động. "Em đồng ý, Kaito. Dù bóng tối nào ập đến."
 
-Họ không tổ chức đám cưới linh đình. Buổi đầu hậu chiến chẳng ai còn dư dả cho cỗ bàn hay nghi lễ rình rang. Dưới sự chứng giám của sư thầy Tịnh Không, của Sarah, Alex, bé Nhân cùng bà con trong làng đã coi họ như người một nhà, Mai và Kaito trao nhau lời thề ước giản dị ngay bên bờ ao sen. Gió thu thổi qua mang theo hương hoa dịu mát — mùi hương từ những mầm sống cô đã một tay vực dậy từ đất cháy.
+Họ không tổ chức đám cưới linh đình. Buổi đầu hậu chiến chẳng ai còn dư dả cho cỗ bàn hay nghi lễ rình rang. Dưới sự chứng giám của sư thầy Tịnh Không, của Sarah, Alex, bé Nhân cùng bà con trong làng đã coi họ như người một nhà, Mai và Kaito trao nhau lời thề ước giản dị ngay bên bờ ao sen. Gió thu thổi qua mang theo hương hoa dịu mát - mùi hương từ những mầm sống cô đã một tay vực dậy từ đất cháy.
 
 Thế nhưng, ngay giữa những ngày tháng bình lặng ấy, vài dấu hiệu bất an đầu tiên đã bắt đầu len lỏi tới. Chúng rời rạc và xa xôi đến mức thoạt đầu chẳng ai để tâm nhiều.
 
@@ -900,7 +900,7 @@ Còn Mai, cô bắt đầu gặp những giấc mơ khác hẳn. Không còn là
 
 *"**Nó đang đến gần hơn, Mai à,**"* giọng nói ấy thì thầm trong giấc mơ mới nhất, chỉ cách đây vài đêm. *"**Đêm tối nhất chưa hề qua đi. Nó chỉ mới bắt đầu.**"*
 
-Mai giữ kín những giấc mơ ấy trong lòng, không kể với ai, kể cả Kaito. Cô không nỡ làm rạn vỡ quãng bình yên mong manh mà cả nhóm phải trả bằng quá nhiều máu và nước mắt mới chạm tay tới được. Song sâu thẳm bên trong, một linh cảm lạnh buốt vẫn bám lấy cô không rời. Quãng lặng này chỉ là khoảng nghỉ ngắn ngủi trước một cơn bão dữ dội hơn mọi cuộc giao tranh họ từng biết — một cơn bão không nảy sinh từ lòng thù hận giữa người với người, mà trồi lên từ một nơi sâu hơn, xa hơn, nơi tận cùng băng giá của thế giới.
+Mai giữ kín những giấc mơ ấy trong lòng, không kể với ai, kể cả Kaito. Cô không nỡ làm rạn vỡ quãng bình yên mong manh mà cả nhóm phải trả bằng quá nhiều máu và nước mắt mới chạm tay tới được. Song sâu thẳm bên trong, một linh cảm lạnh buốt vẫn bám lấy cô không rời. Quãng lặng này chỉ là khoảng nghỉ ngắn ngủi trước một cơn bão dữ dội hơn mọi cuộc giao tranh họ từng biết - một cơn bão không nảy sinh từ lòng thù hận giữa người với người, mà trồi lên từ một nơi sâu hơn, xa hơn, nơi tận cùng băng giá của thế giới.
 
 ---
 
@@ -926,11 +926,11 @@ Cô sẽ kể về đám trẻ con làng Xuân Hòa. Hồi đầu, thấy Kaito 
 
 Chúng túm vạt áo anh, nài nỉ anh dạy những thế võ "ninja". Kaito dở khóc dở cười. Anh ngồi thụp xuống lối đất bụi mờ nắng chiều, xòe hai bàn tay trống, chậm rãi giải thích bằng tiếng Việt rằng mình chưa từng học võ, chỉ là một người lính bình thường. Đám trẻ gật gù chẳng tin lấy một chữ. Chúng chắp tay tôn anh làm "sư phụ", rồi bắt chước từng cử chỉ của anh với sự nghiêm túc tuyệt đối của tuổi thơ. Anh giãn vai, chúng cũng giãn vai. Anh nheo mắt nhìn cuối đồng, cả lũ đồng loạt nheo mắt nhìn theo.
 
-Và Mai sẽ kể về những buổi tối khi việc cả ngày đã gác lại. Cả xóm làng — không còn chỉ nhóm nhỏ của Mai nữa, mà cả một cộng đồng đang hồi sinh — tụ tập quanh những đống lửa trại đốt to giữa sân. Khói củi khô thơm ấm, tàn lửa đỏ bay lên nền trời quang, mấy chén nước chè nóng chuyền tay nhau.
+Và Mai sẽ kể về những buổi tối khi việc cả ngày đã gác lại. Cả xóm làng - không còn chỉ nhóm nhỏ của Mai nữa, mà cả một cộng đồng đang hồi sinh - tụ tập quanh những đống lửa trại đốt to giữa sân. Khói củi khô thơm ấm, tàn lửa đỏ bay lên nền trời quang, mấy chén nước chè nóng chuyền tay nhau.
 
 Ven rìa lửa, tiếng đàn bầu ngân dài, quyện vào điệu dân ca Nhật Bản êm êm từ giọng hát trầm của Kaito. Hai giai điệu từ hai miền đất xa lắc gặp nhau giữa gió đêm mà chẳng cần phiên dịch. Rồi tiếng cười vỡ òa khi Sarah kể chuyện tiếu lâm còn Alex hăng hái dịch sang tiếng Việt. Lần nào anh cũng dịch sai be bét, lộn dấu lung tung khiến câu chuyện trệch sang nghĩa ngớ ngẩn, làm cả đám đông cười to hơn nữa vì chính sự vụng về ấy.
 
-Giữa vòng người ấm áp, bé Nhân — giờ đã bạo dạn hơn nhiều — chạy ù ra khoảng đất sáng lửa, biểu diễn những điệu múa ngộ nghĩnh tự sáng tác. Hai má bé ửng đỏ vì hơi nóng, đôi chân trần nhảy nhót rối rít giữa tiếng vỗ tay rần rần của cả xóm.
+Giữa vòng người ấm áp, bé Nhân - giờ đã bạo dạn hơn nhiều - chạy ù ra khoảng đất sáng lửa, biểu diễn những điệu múa ngộ nghĩnh tự sáng tác. Hai má bé ửng đỏ vì hơi nóng, đôi chân trần nhảy nhót rối rít giữa tiếng vỗ tay rần rần của cả xóm.
 
 "Đây mới là thứ chúng ta thực sự chiến đấu để giành lại," một buổi tối như vậy, Alex ghé lại gần Mai, mắt vẫn dõi theo vòng lửa rộn tiếng cười. Giọng anh khàn đi vì xúc động. "Không phải những tuyên ngôn hoa mỹ về tự do hay công lý. Chỉ là... những buổi tối bình thường như thế này. Nơi người ta có thể cười mà không sợ tiếng cười của mình bị át đi bởi tiếng bom."
 
@@ -980,7 +980,7 @@ Chị đưa tay vào túi áo ngực, rút ra một tờ giấy đã sờn cũ, 
 
 Mai nhìn xuống mảnh giấy, ngẩng lên nhìn chị, không giấu nổi vẻ ngạc nhiên: "Nhưng bác sĩ Rojas còn sống mà. Chị vừa nói thế."
 
-"Ông ấy còn sống về mặt cơ thể," Sarah đáp. Giọng chị chợt vỡ ra — vết nứt đầu tiên suốt từ đầu câu chuyện. Chị cụp mắt nhìn mấy hàng chữ mờ dưới trăng. "Nhưng kể từ ngày mất cánh tay phải, ông ấy chưa bao giờ cầm lại con dao mổ nữa. Người bác sĩ phẫu thuật giỏi nhất chị từng biết, ba mươi năm hành nghề, từng cứu sống hàng nghìn người, giờ chỉ ngồi lặng trong một căn phòng nhỏ ở Barcelona. Ông ấy không nói chuyện với ai, kể cả gia đình mình. Có những cách người ta chết đi mà thân xác vẫn còn thở, Mai à. Chị đưa tên ông ấy vào danh sách, vì con người ông ấy từng là — người từng hát dân ca sau tay lái, người từng giành giật bao sinh mạng — đã chết cùng chuyến xe sáng hôm ấy, dù trái tim ông ấy vẫn còn đập."
+"Ông ấy còn sống về mặt cơ thể," Sarah đáp. Giọng chị chợt vỡ ra - vết nứt đầu tiên suốt từ đầu câu chuyện. Chị cụp mắt nhìn mấy hàng chữ mờ dưới trăng. "Nhưng kể từ ngày mất cánh tay phải, ông ấy chưa bao giờ cầm lại con dao mổ nữa. Người bác sĩ phẫu thuật giỏi nhất chị từng biết, ba mươi năm hành nghề, từng cứu sống hàng nghìn người, giờ chỉ ngồi lặng trong một căn phòng nhỏ ở Barcelona. Ông ấy không nói chuyện với ai, kể cả gia đình mình. Có những cách người ta chết đi mà thân xác vẫn còn thở, Mai à. Chị đưa tên ông ấy vào danh sách, vì con người ông ấy từng là - người từng hát dân ca sau tay lái, người từng giành giật bao sinh mạng - đã chết cùng chuyến xe sáng hôm ấy, dù trái tim ông ấy vẫn còn đập."
 
 Gió đêm lại thổi qua mặt ao sen. Những gợn sóng nhỏ lan ra rồi tan biến vào bóng bờ đá. Mai ngồi nghe, chợt hiểu vì sao Sarah lại có những thói quen kỳ lạ đến vậy. Chị luôn kiểm tra hai lần từng hộp thuốc, dây buộc và bình nước trước mỗi chuyến đi. Chị không bao giờ để bất cứ ai ngồi một mình phía sau nếu hàng ghế trước còn nhích thêm được một chỗ. Mỗi khi có người bị thương đưa về bệnh xá, chị đứng trụ bên bàn mổ đến kiệt sức, mắt trũng sâu vẫn nhất quyết tự tay khâu nốt mũi chỉ cuối cùng. Mỗi ca cấp cứu giữ lại được một mạng người, với chị, giống như đặt thêm một viên gạch nhỏ để lấp dần khoảng trống mà bốn cái tên kia để lại.
 
@@ -990,11 +990,11 @@ Sarah gập tờ giấy lại theo đúng bốn nếp cũ, đầu ngón tay mi�
 
 Mai không nói thêm gì. Cô chỉ ngồi xích lại gần hơn, để vai mình tựa nhẹ vào vai Sarah, mặc cho tiếng côn trùng lại rả rích rộ lên trong đám cỏ ướt ven bờ. Chính Sarah đã dạy cô điều ấy qua bao đêm thức trắng bên giường bệnh: đôi khi, thứ một người cần không phải lời an ủi, mà chỉ đơn giản là không phải mang nỗi đau ấy một mình giữa đêm khuya.
 
-Từ đêm đó trở đi, mỗi khi thấy Sarah rút tờ giấy gấp tư ra khỏi túi áo ngực, Mai không bao giờ hỏi nữa. Kể cả lúc chị cầm bút ghi thêm một cái tên mới ở dòng dưới cùng — dù đó là một người lạ chỉ vừa đi qua đời họ chẳng bao lâu như ông Dương — Mai vẫn lặng lẽ ngồi bên cạnh, giơ cao ngọn đèn dầu cho chị. Cô hiểu thứ Sarah mang sát bên ngực không đơn thuần là một danh sách người khuất. Đó là một lời thề, được viết lại và đọc lại mỗi lần chị đứng trước ranh giới mong manh giữa sự sống và cái chết — ranh giới mà chị đã phải trả cái giá đắt nhất mới thấu hiểu: đôi khi, nó chỉ cách nhau đúng một hàng ghế.
+Từ đêm đó trở đi, mỗi khi thấy Sarah rút tờ giấy gấp tư ra khỏi túi áo ngực, Mai không bao giờ hỏi nữa. Kể cả lúc chị cầm bút ghi thêm một cái tên mới ở dòng dưới cùng - dù đó là một người lạ chỉ vừa đi qua đời họ chẳng bao lâu như ông Dương - Mai vẫn lặng lẽ ngồi bên cạnh, giơ cao ngọn đèn dầu cho chị. Cô hiểu thứ Sarah mang sát bên ngực không đơn thuần là một danh sách người khuất. Đó là một lời thề, được viết lại và đọc lại mỗi lần chị đứng trước ranh giới mong manh giữa sự sống và cái chết - ranh giới mà chị đã phải trả cái giá đắt nhất mới thấu hiểu: đôi khi, nó chỉ cách nhau đúng một hàng ghế.
 
 ## Phần III: NHỮNG VẾT NỨT
 
-### Tập 5 — NGHỊCH LÝ NAM CỰC
+### Tập 5 - NGHỊCH LÝ NAM CỰC
 
 #### Chương 11: Hồ Sơ Tuyệt Mật
 
@@ -1012,7 +1012,7 @@ Suốt hai ngày liền sau đó, người đàn ông vật vã trong cơn mê s
 
 *"**Vết nứt... nó nhìn thấy tôi... đừng nhìn vào mắt nó... Chỉ huy ra lệnh bắn... bắn cả dân thường... để giữ bí mật...**"*
 
-Sang đêm thứ ba, cơn sốt cuối cùng cũng dịu xuống. Trong gian bệnh xá chỉ còn ánh đèn nhỏ hắt vàng lên vách vôi ẩm, Mai vẫn ngồi canh bên mép giường — thói quen cô giữ từ lâu với bất cứ bệnh nhân nặng nào đưa tới đây. Khi cô vừa vắt lại chiếc khăn ướt chuẩn bị lau trán cho ông, đôi mắt trũng sâu kia bất chợt mở ra.
+Sang đêm thứ ba, cơn sốt cuối cùng cũng dịu xuống. Trong gian bệnh xá chỉ còn ánh đèn nhỏ hắt vàng lên vách vôi ẩm, Mai vẫn ngồi canh bên mép giường - thói quen cô giữ từ lâu với bất cứ bệnh nhân nặng nào đưa tới đây. Khi cô vừa vắt lại chiếc khăn ướt chuẩn bị lau trán cho ông, đôi mắt trũng sâu kia bất chợt mở ra.
 
 Nhìn thấy gương mặt cô trước mắt, bàn tay gầy khẳng khiu của người đàn ông chợt vươn tới, chộp chặt lấy cổ tay Mai. Sức siết mạnh đến khó tin so với một thân thể vừa ở sát cửa tử.
 
@@ -1076,11 +1076,11 @@ Cô khựng lại một nhịp. Trước mắt cô thoáng hiện cánh đồng 
 
 "Vì em tin đây không đơn thuần là một hiện tượng khoa học kỳ quái cần giấu giếm," Mai nói tiếp, ngẩng đầu nhìn từng người một. "Đây chính là điều em đã được báo trước từ rất lâu, qua những giấc mơ em chưa từng dám kể với ai."
 
-Cả ba người đều quay phắt sang nhìn cô, sững sờ trước lời thú nhận bất ngờ ấy. Alex mở miệng định hỏi nhưng lại dừng. Sarah nheo mắt, vẻ ngạc nhiên nhanh chóng chuyển sang trầm ngâm. Riêng Kaito chỉ nhìn thẳng vào Mai. Trong mắt anh chẳng hề có chút hoài nghi nào — chỉ có sự thấu hiểu lặng lẽ của người đã cùng cô đi qua quá nhiều điều vượt khỏi lẽ thường, sẵn sàng đặt trọn niềm tin vào bất cứ điều gì cô vừa cất thành lời.
+Cả ba người đều quay phắt sang nhìn cô, sững sờ trước lời thú nhận bất ngờ ấy. Alex mở miệng định hỏi nhưng lại dừng. Sarah nheo mắt, vẻ ngạc nhiên nhanh chóng chuyển sang trầm ngâm. Riêng Kaito chỉ nhìn thẳng vào Mai. Trong mắt anh chẳng hề có chút hoài nghi nào - chỉ có sự thấu hiểu lặng lẽ của người đã cùng cô đi qua quá nhiều điều vượt khỏi lẽ thường, sẵn sàng đặt trọn niềm tin vào bất cứ điều gì cô vừa cất thành lời.
 
 "Nếu vậy..." Alex lên tiếng, đẩy nhẹ gọng kính lên sống mũi. Giọng anh trầm hẳn xuống nhưng dứt khoát. "Có lẽ đã đến lúc chúng ta tự đi tìm sự thật tận gốc rễ. Không nghe qua lời kể của người khác nữa, mà tận mắt kiểm chứng."
 
-Ngoài khung cửa sổ, mưa đầu đông vẫn rơi rả rích không dứt trên mái hiên. Trong gian bệnh xá nồng mùi thuốc sát trùng và hơi đất ẩm, chẳng ai nói thêm câu nào. Nhưng cả bốn người đều hiểu, ngay đêm nay, một chặng đường mới đã lặng lẽ mở ra trước mắt — xa xôi và hiểm ác hơn mọi trận chiến họ từng bước qua.
+Ngoài khung cửa sổ, mưa đầu đông vẫn rơi rả rích không dứt trên mái hiên. Trong gian bệnh xá nồng mùi thuốc sát trùng và hơi đất ẩm, chẳng ai nói thêm câu nào. Nhưng cả bốn người đều hiểu, ngay đêm nay, một chặng đường mới đã lặng lẽ mở ra trước mắt - xa xôi và hiểm ác hơn mọi trận chiến họ từng bước qua.
 
 #### Chương 12: Băng Trôi Trên Biển Ấm
 
@@ -1148,7 +1148,7 @@ Sarah đưa mắt nhìn quanh một lượt, từ bóng lưng thẳng tắp củ
 
 Dưới ánh đèn dầu leo lét trong căn phòng nhỏ, một kế hoạch nghe như điên rồ cứ thế thành hình, chắc chắn không gì lay chuyển nổi. Từ một ngôi làng nhỏ ven biển miền Trung Việt Nam, bốn con người sắp sửa dấn thân tới tận rìa băng giá của thế giới. Nơi sự thật về số phận nhân loại đang ẩn mình dưới tầng băng vĩnh cửu rạn nứt từng ngày.
 
-### Tập 6 — CON TÀU HY VỌNG
+### Tập 6 - CON TÀU HY VỌNG
 
 #### Chương 13: Đêm Trước Ngày Ra Khơi
 
@@ -1156,7 +1156,7 @@ Kiếm một con tàu đủ sức vượt hàng chục nghìn hải lý xuống 
 
 May mắn là hai năm lăn lộn giúp đỡ các xóm làng ven biển không hề trôi đi vô ích. Chính đám ngư dân làng chài đã đưa cả nhóm tìm đến lão Bân. Họ là những người đầu tiên phát hiện khối băng quái dị ngoài khơi, cũng là những người từng được Sarah băng bó, cứu chữa không biết bao lần suốt năm tháng chiến tranh.
 
-Xưởng đóng tàu của lão nằm khuất cuối vịnh, sát mép nước lên mùi bùn mặn và dầu nhớt cũ. Trước chiến tranh, nơi này từng rộn tiếng đục gỗ, tiếng búa gõ tôn suốt ngày đêm. Giờ quanh triền đà chỉ còn ngổn ngang sắt vụn han gỉ, dây xích đóng rêu khô và mấy mái tôn thủng lỗ chỗ. Thế nhưng neo lặng lẽ bên cầu gỗ mục vẫn còn một con tàu đánh cá cỡ trung mang tên "Biển Đông". Con tàu bị bỏ không từ ngày chủ cũ của nó — con trai duy nhất của lão Bân — ra khơi vào năm chiến sự ác liệt nhất rồi biệt tăm mãi mãi.
+Xưởng đóng tàu của lão nằm khuất cuối vịnh, sát mép nước lên mùi bùn mặn và dầu nhớt cũ. Trước chiến tranh, nơi này từng rộn tiếng đục gỗ, tiếng búa gõ tôn suốt ngày đêm. Giờ quanh triền đà chỉ còn ngổn ngang sắt vụn han gỉ, dây xích đóng rêu khô và mấy mái tôn thủng lỗ chỗ. Thế nhưng neo lặng lẽ bên cầu gỗ mục vẫn còn một con tàu đánh cá cỡ trung mang tên "Biển Đông". Con tàu bị bỏ không từ ngày chủ cũ của nó - con trai duy nhất của lão Bân - ra khơi vào năm chiến sự ác liệt nhất rồi biệt tăm mãi mãi.
 
 "Nó nằm bãi tròn mười năm rồi," lão Bân nói, giọng khàn đục khi dẫn cả bốn người đi dọc mạn tàu loang lổ sơn bong. Bàn tay chai sần, gân guốc của ông lướt chậm qua lớp vỏ thép lạnh ngắt, dịu nhẹ như đang phủi bụi trên một món kỷ vật cất sâu trong rương. "Thằng Tùng nhà tôi tự tay đóng lấy. Nó tính xong tàu sẽ chạy ra khỏi cái vũng nhỏ này, đi xem biển ngoài kia rộng cỡ nào. Chưa kịp đi hết giấc mơ thì..."
 
@@ -1164,7 +1164,7 @@ Xưởng đóng tàu của lão nằm khuất cuối vịnh, sát mép nước l
 
 "Chúng cháu không dám chắc sẽ đưa nó về nguyên vẹn đâu, bác ạ," Alex lên tiếng, giọng nhỏ và lễ phép. "Chuyến này nhiều hiểm nguy lắm."
 
-Lão Bân đứng lặng hồi lâu, chậm rãi đưa mắt nhìn từng người một. Ông nhìn ánh mắt trong mà cứng cỏi, không chút né tránh của Mai. Ông nhìn Kaito — dáng đứng thẳng thớm, ít lời của một người lính cũ đã thôi cầm súng vì đồng tiền để chọn đứng về lẽ phải. Rồi ánh nhìn ông dừng lại ở Sarah và Alex, hai người ngoại quốc đã chịu ở lại bám trụ giữa mảnh đất đổ nát chẳng phải quê hương mình chỉ vì thương con người nơi đây.
+Lão Bân đứng lặng hồi lâu, chậm rãi đưa mắt nhìn từng người một. Ông nhìn ánh mắt trong mà cứng cỏi, không chút né tránh của Mai. Ông nhìn Kaito - dáng đứng thẳng thớm, ít lời của một người lính cũ đã thôi cầm súng vì đồng tiền để chọn đứng về lẽ phải. Rồi ánh nhìn ông dừng lại ở Sarah và Alex, hai người ngoại quốc đã chịu ở lại bám trụ giữa mảnh đất đổ nát chẳng phải quê hương mình chỉ vì thương con người nơi đây.
 
 Khóe mắt nhăn nheo của ông lão giãn ra, rồi ông gật đầu dứt khoát.
 
@@ -1178,7 +1178,7 @@ Mai chia đôi thời gian của mình. Ban ngày cô cạo gỉ, khuân vác, p
 
 "Chị sẽ về mà, đúng không?"
 
-Bé Nhân hỏi khe khẽ vào một tối muộn, khi Mai kéo lại tấm chăn mỏng cho cậu trong gian phòng nhỏ ở chùa — nơi cậu sẽ ở lại nương tựa sư thầy Tịnh Không. Giọng thằng bé run lên, hai mí mắt mọng nước nhưng vẫn cố mím môi không chịu khóc thành tiếng.
+Bé Nhân hỏi khe khẽ vào một tối muộn, khi Mai kéo lại tấm chăn mỏng cho cậu trong gian phòng nhỏ ở chùa - nơi cậu sẽ ở lại nương tựa sư thầy Tịnh Không. Giọng thằng bé run lên, hai mí mắt mọng nước nhưng vẫn cố mím môi không chịu khóc thành tiếng.
 
 Mai cúi xuống ôm gọn lấy cậu, áp môi lên mái tóc khét nắng còn vương mùi lá cỏ. Cô ngập ngừng một nhịp. Chỉ cần gật đầu buông một câu dỗ dành chắc nịch, thằng bé sẽ yên tâm ngủ ngay, nhưng cổ họng cô không nỡ nói dối nó.
 
@@ -1196,7 +1196,7 @@ Ngoài ngưỡng cửa gỗ, sư thầy Tịnh Không đã đứng lặng nhìn 
 
 Đêm đã về khuya, trăng hạ tuần dội xuống mặt sân gạch thứ sắc bạc loãng, trải mỏng lên mấy đóa sen tàn cuối mùa ngoài ao. Sương xuống đẫm lá, tỏa mùi bùn non lẫn hương sen nhè nhẹ.
 
-"Con đang lo cho chuyến đi sắp tới," sư thầy cất tiếng — không phải câu hỏi thăm dò, mà là lời nói điềm nhiên của người đã nhìn thấu ruột gan.
+"Con đang lo cho chuyến đi sắp tới," sư thầy cất tiếng - không phải câu hỏi thăm dò, mà là lời nói điềm nhiên của người đã nhìn thấu ruột gan.
 
 Mai đứng dựa bên lan can gỗ, hai bàn tay đan chặt vào nhau đến lạnh đầu ngón. Lần đầu tiên sau ba tuần quay cuồng chuẩn bị, cô để nỗi hoang mang mình nén kỹ bật ra thành lời.
 
@@ -1222,13 +1222,13 @@ Sư thầy đặt bàn tay gầy guộc, ấm áp lên vai cô, sức nặng tuy
 
 "Em có hối hận không?" Kaito hỏi khẽ, giọng trầm ấm sát bên tai. Ngón tay anh chải chậm qua lọn tóc dài của Mai khi đầu cô đang gối lên vòm ngực anh. "Về quyết định lần này ấy."
 
-Mai không đáp ngay. Cô khép mắt, lắng tai nghe tiếng tim đập đều đặn dưới lớp áo vải thô — nhịp đập bình yên mà hai năm qua cô luôn gìn giữ quý giá nhất đời mình.
+Mai không đáp ngay. Cô khép mắt, lắng tai nghe tiếng tim đập đều đặn dưới lớp áo vải thô - nhịp đập bình yên mà hai năm qua cô luôn gìn giữ quý giá nhất đời mình.
 
 "Không," cuối cùng cô nói, giọng nhỏ mà chắc nịch. "Em không hối hận. Nhưng em sợ lắm, Kaito à. Sợ hơn bất cứ lần nào trước đây. Sợ hơn cả đêm em kéo anh lên dưới chân vách đá, hơn cả đêm anh đổ máu ở Xuân Hòa."
 
 Kaito trở mình quay sang đối diện với cô trong khoảng tối mờ ảo của mái lều, bàn tay có vết sẹo cũ nâng nhẹ cằm cô lên. Một vệt trăng mỏng lọt qua khe vải, đủ để anh nhìn rõ từng nét lo âu trong mắt cô.
 
-"Anh cũng sợ," anh thú thật — một câu nói thẳng thắn hiếm hoi từ người đàn ông từng quen chôn giấu mọi nỗi sợ xuống đáy lòng để giữ mạng qua những năm tháng trận mạc. "Nhưng anh nghĩ... hai đứa cùng sợ vẫn còn dễ thở hơn nhiều so với bình an mà chỉ có một mình. Ngày mai ra sao anh không đoán trước được. Chỉ mong em nhớ cho: được ở cạnh em, được thương em, đó là chuyện đáng sống nhất cả đời anh. Đáng hơn mọi nhiệm vụ, hơn hết thảy những thứ vinh quang rỗng tuếch anh từng chạy theo hồi còn làm gã lính đánh thuê vô hồn."
+"Anh cũng sợ," anh thú thật - một câu nói thẳng thắn hiếm hoi từ người đàn ông từng quen chôn giấu mọi nỗi sợ xuống đáy lòng để giữ mạng qua những năm tháng trận mạc. "Nhưng anh nghĩ... hai đứa cùng sợ vẫn còn dễ thở hơn nhiều so với bình an mà chỉ có một mình. Ngày mai ra sao anh không đoán trước được. Chỉ mong em nhớ cho: được ở cạnh em, được thương em, đó là chuyện đáng sống nhất cả đời anh. Đáng hơn mọi nhiệm vụ, hơn hết thảy những thứ vinh quang rỗng tuếch anh từng chạy theo hồi còn làm gã lính đánh thuê vô hồn."
 
 Mai rướn người áp trán vào trán anh. Hơi thở hai người quấn lấy nhau, ấm sực giữa cái lạnh se sắt của gió biển về khuya.
 
@@ -1240,7 +1240,7 @@ Họ không nói thêm lời nào nữa, chỉ vòng tay siết chặt lấy nha
 
 Ráng trời ngày ra khơi nhuộm một màu cam gắt hiếm gặp, trải dài xuống mặt vịnh còn đang lặng gió. Hơi muối sớm quyện mùi rong biển và mùi sơn chống rỉ vẫn còn hăng hắc từ thân tàu vừa sửa xong.
 
-Cả cầu tàu nhỏ chật kín người đến tiễn. Không chỉ dân làng chài quanh vịnh, mà còn có bà con lặn lội từ Xuân Hòa, từ Gò Sen và cả chục xóm lân cận. Suốt hai năm qua, bốn người trẻ này đã để lại dấu chân ở khắp những nơi đó — khi thì thùng thuốc giữa mùa dịch, lúc lại là vài ngày dựng vội mái nhà sau bão. Người ta dúi vào tay họ những giỏ cam chín, mấy gói xôi nếp bọc lá chuối còn nóng bỏng tay, cùng vài lá bùa bình an thắt vội từ tàu dừa non. Chẳng ai nói lời lớn lao. Lòng biết ơn nằm cả trong hơi nóng của nắm xôi và những bàn tay chai sần nắm chặt rồi buông vội.
+Cả cầu tàu nhỏ chật kín người đến tiễn. Không chỉ dân làng chài quanh vịnh, mà còn có bà con lặn lội từ Xuân Hòa, từ Gò Sen và cả chục xóm lân cận. Suốt hai năm qua, bốn người trẻ này đã để lại dấu chân ở khắp những nơi đó - khi thì thùng thuốc giữa mùa dịch, lúc lại là vài ngày dựng vội mái nhà sau bão. Người ta dúi vào tay họ những giỏ cam chín, mấy gói xôi nếp bọc lá chuối còn nóng bỏng tay, cùng vài lá bùa bình an thắt vội từ tàu dừa non. Chẳng ai nói lời lớn lao. Lòng biết ơn nằm cả trong hơi nóng của nắm xôi và những bàn tay chai sần nắm chặt rồi buông vội.
 
 Bé Nhân túm lấy vạt áo nâu sồng của sư thầy Tịnh Không. Cậu mím chặt môi giữ lời hứa không khóc trước mặt Mai, nhưng hai viền mắt đã đỏ ửng, hàng mi dính bết nước. Mai ngồi thụp xuống ngang tầm cậu, vòng tay ôm gọn tấm lưng gầy.
 
@@ -1252,7 +1252,7 @@ Sư thầy Tịnh Không đặt bàn tay gầy ấm lên đỉnh đầu cô, kh�
 
 "Đi bình an, các con," ông nói, giọng trầm và tĩnh. "Có chuyện gì, cửa chùa vẫn mở. Cả lòng bần tăng cũng thế."
 
-Lão Bân đứng sát mạn tàu "Biển Đông" — con tàu cũ của người con trai không bao giờ trở về sau chiến tranh. Bàn tay sần sùi của lão vỗ hai cái lên lớp vỏ tôn dày rồi mới lùi ra sau. Mắt lão hoe đỏ, khóe môi vẫn ráng kéo thành một nụ cười.
+Lão Bân đứng sát mạn tàu "Biển Đông" - con tàu cũ của người con trai không bao giờ trở về sau chiến tranh. Bàn tay sần sùi của lão vỗ hai cái lên lớp vỏ tôn dày rồi mới lùi ra sau. Mắt lão hoe đỏ, khóe môi vẫn ráng kéo thành một nụ cười.
 
 "Đi thay thằng Tùng nhà tôi," giọng lão khàn đục. "Cho nó biết biển ngoài kia rộng tới đâu."
 
@@ -1262,7 +1262,7 @@ Mai đứng tựa lan can mũi tàu, gió biển đánh rối mái tóc dài. C�
 
 "Mình làm được chứ, anh?" cô hỏi, giọng nhỏ lại giữa tiếng máy nổ.
 
-"Được." Kaito siết nhẹ các ngón tay cô. Cái nhìn của anh điềm tĩnh và thẳng tắp — ánh nhìn của một người từng cầm súng vì tiền, vì mệnh lệnh, nhưng nay đã tìm ra thứ xứng đáng để mình đánh cược cả mạng sống.
+"Được." Kaito siết nhẹ các ngón tay cô. Cái nhìn của anh điềm tĩnh và thẳng tắp - ánh nhìn của một người từng cầm súng vì tiền, vì mệnh lệnh, nhưng nay đã tìm ra thứ xứng đáng để mình đánh cược cả mạng sống.
 
 Tít trên cao, khuất sau vệt mây bạc mỏng trên nền trời xanh ngắt, không ai trong số họ trông thấy một chấm đen nhỏ xíu. Nó giữ nguyên độ cao, lặng lẽ bám theo vệt bọt trắng của con tàu ngay từ khoảnh khắc "Biển Đông" tách bến.
 
@@ -1278,7 +1278,7 @@ Dưới khoang, Mai và Sarah vừa kiểm lại các thùng thuốc vừa chuy�
 
 "Em thấy mình sẵn sàng rồi, chị Sarah," Mai khẽ nói, ngón tay vân vê mép hộp bông băng. "Qua chừng ấy chuyện, em nghĩ mình cũng có quyền mơ về một đời bình thường. Một mái nhà. Một gia đình."
 
-"Không ai xứng đáng hơn em đâu." Sarah đặt bàn tay ấm lên mu bàn tay cô, siết nhẹ. Khóe mắt chị giãn ra một nét vui nhẹ nhõm — thứ niềm vui chị chưa từng kịp bày tỏ trọn vẹn suốt những tháng ngày chạy giặc quay cuồng.
+"Không ai xứng đáng hơn em đâu." Sarah đặt bàn tay ấm lên mu bàn tay cô, siết nhẹ. Khóe mắt chị giãn ra một nét vui nhẹ nhõm - thứ niềm vui chị chưa từng kịp bày tỏ trọn vẹn suốt những tháng ngày chạy giặc quay cuồng.
 
 Đến trưa, cả bốn người tụ họp trên boong tàu, mở những gói xôi lá chuối bà con dúi cho lúc sáng. Alex kể lại lần đầu tập chèo thuyền ở Montréal rồi suýt lật úp cả chiếc xuồng xuống hồ trước mặt đại gia đình. Chuyện buồn cười tới mức Sarah phải ôm bụng gập người. Kaito ngồi sát bên Mai, tay vẫn giữ lấy tay cô. Anh chỉ lặng lẽ mỉm cười, ánh mắt chậm rãi quét qua gương mặt từng người bạn, qua nắng gắt trên gò má Mai, qua mặt biển xanh lơ trải rộng bốn phía. Anh nhìn như muốn cất kỹ từng chi tiết ấy vào trí nhớ. Chẳng ai biết chỉ vài tiếng nữa thôi, buổi trưa yên ả này sẽ là mảnh ký ức duy nhất Mai còn bám víu nổi suốt những tháng ngày u ám phía trước.
 
@@ -1292,7 +1292,7 @@ Lúc ấy Mai đang ở khoang dưới cùng Sarah, kiểm lại khóa gài củ
 
 Âm thanh ập đến trước cả hình bóng. Một tiếng rít xé ngang vòm trời, khác hẳn tiếng động cơ phản lực gầm rú mà Mai đã quen nghe suốt những năm chiến tranh. Nó mảnh, sắc và rung ở một tần số quái gở khiến hai hàm răng cô chợt ê buốt.
 
-"CÓ MÁY BAY!" Tiếng Alex từ trên boong dội xuống, lạc hẳn đi vì kinh hoàng. "Nó đang—"
+"CÓ MÁY BAY!" Tiếng Alex từ trên boong dội xuống, lạc hẳn đi vì kinh hoàng. "Nó đang-"
 
 Một tiếng nổ chát chúa nuốt chửng nửa câu còn lại.
 
@@ -1330,13 +1330,13 @@ Không một tiếng đáp. Chỉ còn tiếng sóng vỗ vào mạn gỗ, tiế
 
 Họ tìm kiếm suốt nhiều giờ sau đó. Cả nhóm cứ bơi vòng quanh chỗ con tàu vừa chìm, lặn xuống bất cứ nơi nào có thể, gào gọi tên Kaito cho đến khi cổ họng rát bỏng, tứ chi rã rời. Sarah dù bản thân cũng bị thương vẫn gắng giữ Alex nổi trên mảnh ván vỡ. Mai thì không biết lấy sức lực từ đâu, cứ hít một hơi rồi lại chúi đầu lặn xuống, mở căng mắt giữa làn nước mặn xót rát để rà từng khoảng tối dưới mặt sóng.
 
-Ngay tại tâm vụ nổ — chỗ Kaito vừa đứng cùng Alex chỉ vài phút trước — lại có một dấu vết kỳ quái. Không một giọt máu. Không mảnh thi thể hay mẩu vải áo nào. Trên những phần ván còn nổi sát khu vực đó chỉ hằn một đường cháy sém tròn vành vạnh, gọn ghẽ đến lạnh người, khác hẳn vết xé nham nhở của bom đạn thông thường. Cứ như thứ gì đó đã chẳng hề nổ tung, mà bị khoét gọn rồi cuốn sạch vào một khoảng không vô hình.
+Ngay tại tâm vụ nổ - chỗ Kaito vừa đứng cùng Alex chỉ vài phút trước - lại có một dấu vết kỳ quái. Không một giọt máu. Không mảnh thi thể hay mẩu vải áo nào. Trên những phần ván còn nổi sát khu vực đó chỉ hằn một đường cháy sém tròn vành vạnh, gọn ghẽ đến lạnh người, khác hẳn vết xé nham nhở của bom đạn thông thường. Cứ như thứ gì đó đã chẳng hề nổ tung, mà bị khoét gọn rồi cuốn sạch vào một khoảng không vô hình.
 
 Nhưng giữa cơn hoảng loạn, chẳng ai đủ tỉnh táo để để ý chi tiết lạ lùng ấy. Điều duy nhất còn đọng trong đầu họ là Kaito đã bặt tăm giữa đại dương, và cơ hội tìm thấy anh còn sống cứ cạn dần theo từng phút nắng tắt.
 
-Chập tối buông xuống. Ba người sống sót đã kiệt sức, không còn đủ hơi quẫy thêm một nhịp tay. Đúng lúc ấy, một chiếc thuyền đánh cá nhỏ của ngư dân địa phương — họ thấy cột khói đen bốc cao từ xa nên vội cho máy chạy ra kiểm tra — đã phát hiện cả ba đang ôm ghì lấy nhau giữa đống mảnh vỡ trôi nổi.
+Chập tối buông xuống. Ba người sống sót đã kiệt sức, không còn đủ hơi quẫy thêm một nhịp tay. Đúng lúc ấy, một chiếc thuyền đánh cá nhỏ của ngư dân địa phương - họ thấy cột khói đen bốc cao từ xa nên vội cho máy chạy ra kiểm tra - đã phát hiện cả ba đang ôm ghì lấy nhau giữa đống mảnh vỡ trôi nổi.
 
-Khi được kéo lên sàn thuyền, Mai không còn đủ sức để khóc nữa. Cô nằm bất động trên tấm ván tanh mùi cá, đôi mắt mở trừng trừng nhìn lên vòm trời đêm vừa lấm tấm những ngôi sao đầu tiên. Vẫn bầu trời ấy — bầu trời cô từng tin là nơi ươm mầm hy vọng — giờ trước mắt cô chỉ còn là một khoảng không rộng hoác, lạnh ngắt và tàn nhẫn.
+Khi được kéo lên sàn thuyền, Mai không còn đủ sức để khóc nữa. Cô nằm bất động trên tấm ván tanh mùi cá, đôi mắt mở trừng trừng nhìn lên vòm trời đêm vừa lấm tấm những ngôi sao đầu tiên. Vẫn bầu trời ấy - bầu trời cô từng tin là nơi ươm mầm hy vọng - giờ trước mắt cô chỉ còn là một khoảng không rộng hoác, lạnh ngắt và tàn nhẫn.
 
 "Kaito..." môi cô mấp máy, tiếng gọi nhỏ đến mức tan biến ngay giữa gió biển đang nổi lên. "Anh đâu rồi..."
 
@@ -1346,7 +1346,7 @@ Khi được kéo lên sàn thuyền, Mai không còn đủ sức để khóc n�
 
 ## Phần IV: TRO TÀN THỨ HAI
 
-### Tập 7 — TRONG BÓNG TỐI CỦA MẤT MÁT
+### Tập 7 - TRONG BÓNG TỐI CỦA MẤT MÁT
 
 #### Chương 15: Không Một Dấu Vết
 
@@ -1366,11 +1366,11 @@ Suốt đêm được vớt ngoài khơi, hình ảnh ấy vẫn bám riết l�
 
 Đêm ấy, ghe cá tấp vào một xóm chài nhỏ ven bờ chờ trời sáng. Mai không chợp mắt nổi một phút. Cô ngồi bó gối sát mép nước, nhìn đăm đăm ra khoảng biển đen thẫm nơi con tàu "Biển Đông" vừa chìm mấy tiếng trước. Tiếng sóng vỗ đều đều vào mũi ghe gỗ, nhưng trong đầu cô chỉ tua đi tua lại một khung hình duy nhất: dáng Kaito đứng trên boong tàu, quay lại mỉm cười với cô đúng một giây trước khi chớp trắng chói lòa nuốt chửng mọi thứ.
 
-Chân trời vừa hửng sáng, Mai đã nài nỉ chủ ghe đưa quay lại chỗ cũ. Sarah — xương sườn rạn nứt, vết rách sâu trên trán vẫn chưa kịp khâu kín — cũng khăng khăng trèo lên ghe đi cùng. Chị không đành lòng để Mai đối diện một mình với mặt biển lúc ban ngày.
+Chân trời vừa hửng sáng, Mai đã nài nỉ chủ ghe đưa quay lại chỗ cũ. Sarah - xương sườn rạn nứt, vết rách sâu trên trán vẫn chưa kịp khâu kín - cũng khăng khăng trèo lên ghe đi cùng. Chị không đành lòng để Mai đối diện một mình với mặt biển lúc ban ngày.
 
-Dưới nắng sớm gắt gỏng, vùng biển nơi con tàu chìm hiện ra trần trụi và tàn khốc hơn nhiều so với những gì màn đêm che giấu. Mảnh vỡ trôi dạt rải rác trên mặt sóng. Có những thanh gỗ cháy đen thành than, bên cạnh lại có mấy chiếc thùng nhựa gần như nguyên vẹn lạ lùng — cứ như vụ nổ có mắt để chọn thứ nào cần xóa sổ và thứ nào được chừa lại. Mai lại trườn xuống nước, lặn hết lượt này đến lượt khác. Mỗi cú trồi đầu lên thở là một nhịp thót ngực, rồi lại hụt hẫng. Cô cứ lặn mãi cho đến khi mười đầu ngón tay tím tái, run bần bật vì lạnh, vì đuối sức và vì một nỗi sợ cô không dám gọi thành tên.
+Dưới nắng sớm gắt gỏng, vùng biển nơi con tàu chìm hiện ra trần trụi và tàn khốc hơn nhiều so với những gì màn đêm che giấu. Mảnh vỡ trôi dạt rải rác trên mặt sóng. Có những thanh gỗ cháy đen thành than, bên cạnh lại có mấy chiếc thùng nhựa gần như nguyên vẹn lạ lùng - cứ như vụ nổ có mắt để chọn thứ nào cần xóa sổ và thứ nào được chừa lại. Mai lại trườn xuống nước, lặn hết lượt này đến lượt khác. Mỗi cú trồi đầu lên thở là một nhịp thót ngực, rồi lại hụt hẫng. Cô cứ lặn mãi cho đến khi mười đầu ngón tay tím tái, run bần bật vì lạnh, vì đuối sức và vì một nỗi sợ cô không dám gọi thành tên.
 
-Gần trưa, mặt trời đứng bóng, rọi thẳng xuống mặt nước. Mai bơi đúng vào tâm vụ nổ — chỗ lẽ ra phải ngổn ngang nhất. Thế nhưng làn nước ở khoảng ấy lại trong vắt khác thường, soi thấu tận lớp cát đáy. Chẳng có gì cả. Không mảnh ván gãy, không vệt máu loang, không lấy một sợi vải từ chiếc áo Kaito vẫn mặc. Chỉ có một khoảng nước trống hoác, lặng phắc đến rợn người, cứ như cả khoảnh không gian ấy đã bị bàn tay nào đó lặng lẽ gọt sạch.
+Gần trưa, mặt trời đứng bóng, rọi thẳng xuống mặt nước. Mai bơi đúng vào tâm vụ nổ - chỗ lẽ ra phải ngổn ngang nhất. Thế nhưng làn nước ở khoảng ấy lại trong vắt khác thường, soi thấu tận lớp cát đáy. Chẳng có gì cả. Không mảnh ván gãy, không vệt máu loang, không lấy một sợi vải từ chiếc áo Kaito vẫn mặc. Chỉ có một khoảng nước trống hoác, lặng phắc đến rợn người, cứ như cả khoảnh không gian ấy đã bị bàn tay nào đó lặng lẽ gọt sạch.
 
 Mai trồi lên mặt nước lần cuối. Lần này cô không hít hơi lặn xuống nữa. Cô thả ngửa người nổi giữa biển khơi mênh mông, để tiếng khóc bị dồn nén suốt bao tiếng đồng hồ cuối cùng bật vỡ. Đó không còn là tiếng nức nở thường thấy, mà là tiếng gào xé cổ, khàn đặc và đứt quãng như tiếng kêu của con thú trúng đạn. Âm thanh dội dài qua mặt nước phẳng lặng, khiến mấy người ngư dân đứng trên ghe cũng phải quay mặt đi chỗ khác, không đành lòng nhìn thẳng.
 
@@ -1406,11 +1406,11 @@ Cả căn phòng lặng phắc. Gió đêm lùa qua khe cửa gỗ mang theo hơ
 
 "Mai à," Sarah hạ giọng, cân nhắc từng chữ. Chị không nỡ dập tắt tia lửa vừa nhen lên trên gương mặt cô em gái, nhưng cũng sợ để cô ôm một ảo vọng có thể cứa vào tim sâu hơn nữa. "Tụi mình chưa có lấy một bằng chứng khoa học nào. Đó mới chỉ là giả thuyết thôi."
 
-"Em biết." Mai siết chặt hai bàn tay đặt trên đầu gối, các đốt ngón tay hơi trắng đi. "Nhưng chị Sarah nghĩ mà xem, suốt hai năm nay em đã sống cùng những giấc mơ kỳ lạ. Chúng đều đúng, đều báo trước những chuyện chẳng logic nào giải thích nổi. Từ đêm tàu chìm tới giờ, em chưa mơ thấy Kaito lấy một lần. Nếu ảnh chết rồi, em nghĩ mình sẽ cảm nhận được — giống hệt cái cách em linh cảm thấy bà ngoại mất trước cả khi tin dữ về tới nơi. Đằng này em không thấy sự trống rỗng đó, chị Sarah ạ. Em chỉ cảm thấy một khoảng im lặng. Một khoảng cách rất xa. Giống như ảnh bị tách đi xa lắm, nhưng vẫn còn đâu đó."
+"Em biết." Mai siết chặt hai bàn tay đặt trên đầu gối, các đốt ngón tay hơi trắng đi. "Nhưng chị Sarah nghĩ mà xem, suốt hai năm nay em đã sống cùng những giấc mơ kỳ lạ. Chúng đều đúng, đều báo trước những chuyện chẳng logic nào giải thích nổi. Từ đêm tàu chìm tới giờ, em chưa mơ thấy Kaito lấy một lần. Nếu ảnh chết rồi, em nghĩ mình sẽ cảm nhận được - giống hệt cái cách em linh cảm thấy bà ngoại mất trước cả khi tin dữ về tới nơi. Đằng này em không thấy sự trống rỗng đó, chị Sarah ạ. Em chỉ cảm thấy một khoảng im lặng. Một khoảng cách rất xa. Giống như ảnh bị tách đi xa lắm, nhưng vẫn còn đâu đó."
 
 Không ai trong phòng tìm được lời nào để phản bác trực giác ấy. Chẳng phải vì họ tin mù quáng, mà bởi sau hai năm tận mắt chứng kiến từ phiến đá bát giác phát sáng dưới lòng đất cho tới những giọng nói kỳ bí trong giấc mơ của Mai, chẳng ai còn dám khẳng định ranh giới giữa điều có thể và không thể nằm ở đâu nữa.
 
-Đêm xuống sâu. Alex đã chìm vào giấc ngủ nhờ thuốc giảm đau. Sarah cũng gục xuống chiếc giường xếp cạnh đó sau nhiều ngày trắng đêm trực bệnh xá. Mai một mình đẩy cửa bước ra sân chùa. Dưới tán cây râm mát, bé Nhân đang ngồi bó gối đợi cô trên bậc thềm đá — mới từng ấy tuổi mà cậu bé đã sớm học được cách đọc vị nỗi buồn trên gương mặt người lớn.
+Đêm xuống sâu. Alex đã chìm vào giấc ngủ nhờ thuốc giảm đau. Sarah cũng gục xuống chiếc giường xếp cạnh đó sau nhiều ngày trắng đêm trực bệnh xá. Mai một mình đẩy cửa bước ra sân chùa. Dưới tán cây râm mát, bé Nhân đang ngồi bó gối đợi cô trên bậc thềm đá - mới từng ấy tuổi mà cậu bé đã sớm học được cách đọc vị nỗi buồn trên gương mặt người lớn.
 
 "Chị có tìm thấy chú Kaito không?" cậu bé khẽ hỏi, giọng non nớt mà chứa đựng một nỗi lo già dặn quá tuổi.
 
@@ -1424,9 +1424,9 @@ Mai cúi nhìn cậu bé. Lần đầu tiên kể từ ngày con tàu chìm xu�
 
 "Đúng rồi, Nhân ạ," cô thì thầm, vòng tay ôm cậu chặt hơn. "Chính xác là vậy."
 
-Ngẩng lên vòm trời đầy sao trên mái chùa cổ, Mai thấy có một thứ gì đó vừa lắng xuống và cứng cáp hẳn trong lồng ngực. Không phải nỗi đau đã nguôi — còn quá sớm để nói đến chuyện đó — mà là một ý chí rành mạch, lạnh và sắc: cô sẽ không ngừng lần theo sự thật, dù nó dẫn cô đi tới đâu, dù phải chạm mặt những thế lực nguy hiểm nhất trên đời.
+Ngẩng lên vòm trời đầy sao trên mái chùa cổ, Mai thấy có một thứ gì đó vừa lắng xuống và cứng cáp hẳn trong lồng ngực. Không phải nỗi đau đã nguôi - còn quá sớm để nói đến chuyện đó - mà là một ý chí rành mạch, lạnh và sắc: cô sẽ không ngừng lần theo sự thật, dù nó dẫn cô đi tới đâu, dù phải chạm mặt những thế lực nguy hiểm nhất trên đời.
 
-Bởi tình yêu cô dành cho Kaito, cũng giống những hạt giống bà ngoại từng trao vào tay cô thuở trước, vẫn xứng đáng được gieo xuống lòng đất — bất kể có ngày nảy mầm hay không.
+Bởi tình yêu cô dành cho Kaito, cũng giống những hạt giống bà ngoại từng trao vào tay cô thuở trước, vẫn xứng đáng được gieo xuống lòng đất - bất kể có ngày nảy mầm hay không.
 
 #### Chương 16: Lời Sấm Truyền Dang Dở
 
@@ -1440,7 +1440,7 @@ Sư thầy Tịnh Không đã ngồi xếp bằng chờ sẵn trước phiến �
 
 Sư thầy Tịnh Không khẽ gật đầu. Trong đôi mắt đã mờ đục dấu tuổi tác, nét tự hào xen lẫn nỗi âu lo của người thầy nhìn học trò bước qua một ngưỡng cửa mà chính ông cũng chẳng nắm hết đầu cuối.
 
-"Suốt bốn mươi ba năm nghiền ngẫm những nét chạm này," ông chậm rãi nói, "bần tăng hiểu ra Sấm Truyền Liên Hoa không chỉ là một bài tiên tri. Nó là một cánh cửa — cầu nối giữa người mang nguồn sáng và một thực tại rộng lớn vượt xa mọi ngôn từ. Đêm đầu tiên chạm vào mặt đá, con chỉ vô tình đẩy hé khe cửa ấy. Đêm nay, bần tăng nghĩ con phải tự mình bước qua."
+"Suốt bốn mươi ba năm nghiền ngẫm những nét chạm này," ông chậm rãi nói, "bần tăng hiểu ra Sấm Truyền Liên Hoa không chỉ là một bài tiên tri. Nó là một cánh cửa - cầu nối giữa người mang nguồn sáng và một thực tại rộng lớn vượt xa mọi ngôn từ. Đêm đầu tiên chạm vào mặt đá, con chỉ vô tình đẩy hé khe cửa ấy. Đêm nay, bần tăng nghĩ con phải tự mình bước qua."
 
 Mai hít sâu một hơi mùi đất ẩm và sáp nến, khép mắt lại, rồi áp chặt cả hai lòng bàn tay lên bề mặt đá lạnh ngắt.
 
@@ -1448,7 +1448,7 @@ Lần này không còn cơn choáng váng bất ngờ nào nữa. Cô thả lỏ
 
 Rồi mặt đá, tiếng thở của sư thầy, cả bốn bức tường hang cùng tan biến.
 
-Mai đứng giữa cánh đồng sen quen thuộc, nhưng cảnh sắc đã khác hẳn những lần trước. Vòm trời dịu sáng nay bị xé dọc ngang bởi những vệt đen sẫm, loang dài như vết nứt trên mặt gương khổng lồ. Đường rạn đen kịt ngoài rìa cánh đồng — thứ trước kia cô mới chỉ thấy le lói tận chân trời — nay đã há rộng ra, chiếm trọn một phần ba tầm mắt. Khoảng đen đặc quánh ấy hút cạn mọi tia sáng chạm vào viền nó.
+Mai đứng giữa cánh đồng sen quen thuộc, nhưng cảnh sắc đã khác hẳn những lần trước. Vòm trời dịu sáng nay bị xé dọc ngang bởi những vệt đen sẫm, loang dài như vết nứt trên mặt gương khổng lồ. Đường rạn đen kịt ngoài rìa cánh đồng - thứ trước kia cô mới chỉ thấy le lói tận chân trời - nay đã há rộng ra, chiếm trọn một phần ba tầm mắt. Khoảng đen đặc quánh ấy hút cạn mọi tia sáng chạm vào viền nó.
 
 "Con đã tới." Giọng nói quen thuộc vang lên từ bốn phía, nhưng lần này mang nhịp điệu gấp gáp, căng thẳng hơn hẳn. "Con mang theo nỗi đau lớn quá, Mai à. Ta cảm thấy nó rất rõ, hệt một vết chém còn đang rỉ máu trong ngực con."
 
@@ -1460,13 +1460,13 @@ Một khoảng lặng kéo dài, nặng trĩu đến mức hơi thở trong cổ
 
 "Vậy con có cứu được anh ấy không? Con có kéo anh ấy về được không?" Mai bước thẳng về phía vết nứt đen ngòm. Một cơn liều lĩnh đẩy chân cô tiến lên, mặc cho từng sợi tóc gáy đang dựng đứng cảnh báo hiểm nguy.
 
-"Có lẽ," giọng nói đáp, chẳng hứa chắc cũng không dập tắt. "Nhưng lối đi ấy hiểm ác lắm, Mai à. Sức mạnh trong người con vẫn còn non, chưa đủ sức chạm vào ngưỡng cửa giữa hai cõi mà không phải trả giá đắt. Con cần thêm thời gian để học cách làm chủ nó. Và con buộc phải đến tận nơi vết nứt lớn nhất đang mở toang — Cánh Cổng nguyên thủy ở Nam Cực. Chỉ ở đó, sức mạnh của con mới đủ tầm với tới chỗ cậu ấy bị giữ lại."
+"Có lẽ," giọng nói đáp, chẳng hứa chắc cũng không dập tắt. "Nhưng lối đi ấy hiểm ác lắm, Mai à. Sức mạnh trong người con vẫn còn non, chưa đủ sức chạm vào ngưỡng cửa giữa hai cõi mà không phải trả giá đắt. Con cần thêm thời gian để học cách làm chủ nó. Và con buộc phải đến tận nơi vết nứt lớn nhất đang mở toang - Cánh Cổng nguyên thủy ở Nam Cực. Chỉ ở đó, sức mạnh của con mới đủ tầm với tới chỗ cậu ấy bị giữ lại."
 
 Mai gật đầu, chân đứng vững trước luồng gió lạnh tỏa ra từ vết rạn. "Con sẽ đến đó. Dù phải đánh đổi bằng gì, con cũng sẽ đi."
 
 Không gian lặng đi một nhịp. Khi giọng nói vang lên lần nữa, trong âm sắc ấy thoáng chút day dứt khó gọi tên.
 
-"Trước khi bước vào con đường này, có một chuyện nữa con cần biết." Giữa khoảng không trước mặt Mai chợt hiện lên mấy nét sáng nhợt, phác hình hai đóa sen — một trắng, một đen — chậm rãi xoay quanh nhau không dứt. "Lời sấm ngôi chùa của con canh giữ không hề trọn vẹn, bởi nó chưa từng còn nguyên vẹn. Nó nhắc tới 'Người Gieo Hạt' — chính là con. Nhưng nó còn nhắc đến một 'ánh sáng thứ hai', một tồn tại song hành buộc chặt vào đường đời con. Bản chất của ánh sáng ấy ra sao, chính ta cũng không tường tận được, vì tương lai này vẫn đang tự thành hình."
+"Trước khi bước vào con đường này, có một chuyện nữa con cần biết." Giữa khoảng không trước mặt Mai chợt hiện lên mấy nét sáng nhợt, phác hình hai đóa sen - một trắng, một đen - chậm rãi xoay quanh nhau không dứt. "Lời sấm ngôi chùa của con canh giữ không hề trọn vẹn, bởi nó chưa từng còn nguyên vẹn. Nó nhắc tới 'Người Gieo Hạt' - chính là con. Nhưng nó còn nhắc đến một 'ánh sáng thứ hai', một tồn tại song hành buộc chặt vào đường đời con. Bản chất của ánh sáng ấy ra sao, chính ta cũng không tường tận được, vì tương lai này vẫn đang tự thành hình."
 
 "Ánh sáng thứ hai?" Mai nhíu mày. "Người đang nói về Kaito sao?"
 
@@ -1486,17 +1486,17 @@ Mai hít sâu cho đỡ run rồi kể lại rành mạch từng chi tiết. Cà
 
 Mai chống tay đứng dậy. Vẻ thẫn thờ, rệu rã suốt mười ngày qua đã rút sạch khỏi gương mặt cô.
 
-"Con sẽ quay lại Nam Cực," giọng cô vang rõ giữa hậu điện tĩnh mịch. "Lần này không chỉ để phơi bày sự thật cho thiên hạ biết, mà còn để kéo Kaito trở về. Nhưng lần này..." cô dừng lại một nhịp, ánh nhìn sắc lạnh và tỉnh táo hẳn — không còn bóng dáng cô gái làng quê ngây thơ thuở mới rời Gò Sen, "...tụi con phải chuẩn bị kỹ gấp nhiều lần. Kẻ đánh bom con tàu đã biết tụi con đang nhắm tới chúng. Lần sau, tụi con không thể bước ra biển tay không phòng bị như thế nữa."
+"Con sẽ quay lại Nam Cực," giọng cô vang rõ giữa hậu điện tĩnh mịch. "Lần này không chỉ để phơi bày sự thật cho thiên hạ biết, mà còn để kéo Kaito trở về. Nhưng lần này..." cô dừng lại một nhịp, ánh nhìn sắc lạnh và tỉnh táo hẳn - không còn bóng dáng cô gái làng quê ngây thơ thuở mới rời Gò Sen, "...tụi con phải chuẩn bị kỹ gấp nhiều lần. Kẻ đánh bom con tàu đã biết tụi con đang nhắm tới chúng. Lần sau, tụi con không thể bước ra biển tay không phòng bị như thế nữa."
 
-Sư thầy Tịnh Không khẽ gật đầu. Nhìn nụ cười thấm mệt mà ấm áp của ông, Mai chợt nhận ra cô của hôm nay đã bỏ lại rất xa hình bóng cô gái rụt rè bước qua cổng tam quan hai năm trước. Mất mát, máu và tình yêu đã tôi rèn cô lại — không phải thành một chiến binh cầm súng, mà thành một ngọn lửa gan góc chẳng dễ gì thổi tắt.
+Sư thầy Tịnh Không khẽ gật đầu. Nhìn nụ cười thấm mệt mà ấm áp của ông, Mai chợt nhận ra cô của hôm nay đã bỏ lại rất xa hình bóng cô gái rụt rè bước qua cổng tam quan hai năm trước. Mất mát, máu và tình yêu đã tôi rèn cô lại - không phải thành một chiến binh cầm súng, mà thành một ngọn lửa gan góc chẳng dễ gì thổi tắt.
 
 Việc còn lại của cô bây giờ là tìm cách giữ cho ngọn lửa ấy đủ sáng để soi đường tới đích, mà không thiêu rụi chính mình ngay giữa hành trình.
 
-### Tập 8 — SỰ THẬT BỊ CHÔN VÙI
+### Tập 8 - SỰ THẬT BỊ CHÔN VÙI
 
 #### Chương 17: Người Của Bóng Tối Kháng Chiến
 
-Kiếm được một đồng minh đủ sức đứng chắn trước thế lực tầm cỡ Bộ Chỉ Huy Liên Hợp không phải chuyện một sớm một chiều. Thế nhưng đầu mối đầu tiên lại đến từ chính lão Bân — ông chủ xưởng đóng tàu vừa mất đi con tàu "Biển Đông" trong vụ đánh bom ngoài khơi.
+Kiếm được một đồng minh đủ sức đứng chắn trước thế lực tầm cỡ Bộ Chỉ Huy Liên Hợp không phải chuyện một sớm một chiều. Thế nhưng đầu mối đầu tiên lại đến từ chính lão Bân - ông chủ xưởng đóng tàu vừa mất đi con tàu "Biển Đông" trong vụ đánh bom ngoài khơi.
 
 Hôm Mai, Sarah cùng Alex tìm lại xưởng cũ để dò hỏi xem còn chiếc tàu nào khả dĩ không, Alex đã chống nạng đi lại được dù một bên chân vẫn bọc lớp bột trắng nặng nề. Nghe họ trình bày, lão Bân ngồi trầm ngâm rất lâu bên ấm trà nguội, rồi hạ thấp giọng hẳn xuống.
 
@@ -1516,7 +1516,7 @@ Cuộc hẹn diễn ra lúc nửa đêm tại một bến cảng bỏ hoang nằ
 
 "Thế sao ông vẫn đánh lại họ?"
 
-Giọng nói cất lên làm Mai khẽ giật mình. Trong một tích tắc, đầu óc cô lại tự vẽ ra dáng đứng của Kaito — một thói quen nhói buốt cô vẫn chưa dứt bỏ nổi. Người vừa hỏi là Alex. Anh chống chắc hai chiếc nạng gỗ dưới nách, sắc mặt còn xanh xao vì vết thương nhưng giọng vẫn sắc gọn.
+Giọng nói cất lên làm Mai khẽ giật mình. Trong một tích tắc, đầu óc cô lại tự vẽ ra dáng đứng của Kaito - một thói quen nhói buốt cô vẫn chưa dứt bỏ nổi. Người vừa hỏi là Alex. Anh chống chắc hai chiếc nạng gỗ dưới nách, sắc mặt còn xanh xao vì vết thương nhưng giọng vẫn sắc gọn.
 
 "Nếu ông tin mọi chuyện đều vô ích, việc gì ông vẫn gầy dựng cả một mạng lưới chống lại họ?"
 
@@ -1530,7 +1530,7 @@ Hùng nắm chặt bàn tay bên hông. Các khớp ngón tay siết mạnh đ�
 
 Mai nhìn chằm chằm vào nắm tay gồng cứng của ông, cổ họng bỗng đắng ngắt. Hoàn cảnh của cô và ông khác nhau ở từng chi tiết, nhưng chạm tới phần lõi lại giống nhau đến lạnh người. Cả hai đều đang lần tìm một người thân yêu bị bí mật của Bộ Chỉ Huy Liên Hợp nuốt chửng không dấu vết.
 
-"Vậy ông hiểu tụi tôi hơn ai hết," cô nói nhỏ mà rõ từng tiếng. "Tụi tôi không lội ra biển chỉ vì mấy câu lý tưởng suông đâu, ông Hùng à. Người tôi thương — Kaito — anh ấy biến mất trong vụ đánh bom tàu của tụi tôi. Không thi thể. Không một mảnh dấu vết. Y hệt em gái ông."
+"Vậy ông hiểu tụi tôi hơn ai hết," cô nói nhỏ mà rõ từng tiếng. "Tụi tôi không lội ra biển chỉ vì mấy câu lý tưởng suông đâu, ông Hùng à. Người tôi thương - Kaito - anh ấy biến mất trong vụ đánh bom tàu của tụi tôi. Không thi thể. Không một mảnh dấu vết. Y hệt em gái ông."
 
 Đại úy Hùng đứng im, mắt ghim chặt vào Mai rất lâu. Dần dần, nét đề phòng lạnh lẽo trong ánh nhìn ông dịu lại. Không phải thứ thiện cảm vồn vã, mà là cái nhìn ngang hàng, có phần miễn cưỡng nhưng thật lòng, giữa những kẻ cùng mang vết thương chung một thủ phạm.
 
@@ -1546,7 +1546,7 @@ Mai nhìn chằm chằm vào nắm tay gồng cứng của ông, cổ họng b�
 
 Những tuần tiếp theo chứng minh mạng lưới của Hùng lợi hại vượt xa mọi tính toán ban đầu của cả nhóm.
 
-Ông kiếm được một con tàu mới đóng bằng thép dày, máy khỏe hơn hẳn chiếc cũ. Thợ của ông sơn sửa, ngụy trang nó thành tàu nghiên cứu hải dương học tư nhân, kèm đủ bộ giấy tờ giả mạo tinh vi đến từng con dấu. Quan trọng hơn nữa, Hùng mở tung kho hồ sơ tình báo ông đã âm thầm góp nhặt suốt mười tám tháng ròng trong hành trình truy tìm tung tích em gái. Trên mặt bàn gỗ ngổn ngang bản đồ tuyến tuần tra của hải quân Bộ Chỉ Huy Liên Hợp quanh vùng biển Nam Cực, tọa độ các trạm quan sát trọng yếu — và đè lên trên cùng là một cái tên.
+Ông kiếm được một con tàu mới đóng bằng thép dày, máy khỏe hơn hẳn chiếc cũ. Thợ của ông sơn sửa, ngụy trang nó thành tàu nghiên cứu hải dương học tư nhân, kèm đủ bộ giấy tờ giả mạo tinh vi đến từng con dấu. Quan trọng hơn nữa, Hùng mở tung kho hồ sơ tình báo ông đã âm thầm góp nhặt suốt mười tám tháng ròng trong hành trình truy tìm tung tích em gái. Trên mặt bàn gỗ ngổn ngang bản đồ tuyến tuần tra của hải quân Bộ Chỉ Huy Liên Hợp quanh vùng biển Nam Cực, tọa độ các trạm quan sát trọng yếu - và đè lên trên cùng là một cái tên.
 
 "Tiến sĩ Elena Marsh," Hùng nói, đầu ngón tay thô ráp gõ xuống một tấm ảnh chụp lén từ xa đã hơi nhòe hạt. Trong ảnh là một người phụ nữ trung niên khoác áo ấm nghiên cứu dày cộp, đứng giữa nền tuyết trắng trước dãy nhà kim loại của một trạm quan sát ở Nam Cực.
 
@@ -1560,7 +1560,7 @@ Mai cúi sát xuống tấm ảnh mờ, hai ngón tay siết nhẹ mép giấy �
 
 Mai ngẩng lên, đưa mắt nhìn một vòng căn phòng họp tạm bợ nồng mùi dầu đèn và giấy cũ. Dưới quầng lửa vàng le lói, Sarah đang cúi đầu ghi chép cẩn thận từng tọa độ vào cuốn sổ tay nhỏ. Alex nghiêng người lần theo những đường chì trên bản đồ hải trình mới, dù một bên cánh tay vẫn còn treo trong dây băng trắng. Đối diện anh, Hùng chậm rãi chỉ tay qua từng điểm đổ bộ, giọng điềm tĩnh và rành mạch như một người chỉ huy đã thuộc lòng bàn cờ.
 
-Giữa căn phòng chật hẹp ấy, Mai chợt nghe trong lòng mình có thứ gì đó vừa đứng vững trở lại — thứ cô tưởng đã theo con tàu "Biển Đông" chìm hẳn xuống đáy đại dương. Lần này nó không còn mong manh hay liều lĩnh mù quáng như buổi ra khơi đầu tiên nữa. Nó bám rễ vào một kế hoạch rõ ràng, vào những người đồng hành đáng tin, và vào thứ quyết tâm đã đi qua mất mát nên chẳng dễ gì sụp đổ nữa.
+Giữa căn phòng chật hẹp ấy, Mai chợt nghe trong lòng mình có thứ gì đó vừa đứng vững trở lại - thứ cô tưởng đã theo con tàu "Biển Đông" chìm hẳn xuống đáy đại dương. Lần này nó không còn mong manh hay liều lĩnh mù quáng như buổi ra khơi đầu tiên nữa. Nó bám rễ vào một kế hoạch rõ ràng, vào những người đồng hành đáng tin, và vào thứ quyết tâm đã đi qua mất mát nên chẳng dễ gì sụp đổ nữa.
 
 #### Chương 18: Ngọn Lửa Thắp Lại
 
@@ -1584,7 +1584,7 @@ Ngoài giờ tập cùng cả nhóm, Mai dành phần lớn thời gian trong h�
 
 "Nó không phải thứ vũ khí để con gồng lên mà đánh trả, Mai à," ông nhắc đi nhắc lại mỗi khi cô nhíu mày ép sức khiến vầng sáng tắt phụt. "Nó là sợi dây nối con với sự sống, với những gì con thương quý. Càng coi nó như con dao hay khẩu súng, nó càng trượt khỏi tay con. Hãy để nó chảy tự nhiên, hệt như lúc con vùi hạt xuống đất ẩm."
 
-Mai thôi không gồng nữa. Cô nhắm mắt, nhớ mùi bùn ao sen sau mưa, nhớ hơi ấm bàn tay Kaito đêm gió lộng. Dần dần, cô gọi được dòng sáng ấm ấy hiện lên theo ý muốn. Nó vẫn còn yếu và hay chập chờn — đủ hắt sắc vàng dịu lên bức tường đá tối om, đủ làm dịu cơn nhức buốt của một vết trầy nhỏ — nhưng còn xa mới đủ sức chạm đến ngưỡng cửa giữa hai cõi, nơi Kaito đang bị giam giữ.
+Mai thôi không gồng nữa. Cô nhắm mắt, nhớ mùi bùn ao sen sau mưa, nhớ hơi ấm bàn tay Kaito đêm gió lộng. Dần dần, cô gọi được dòng sáng ấm ấy hiện lên theo ý muốn. Nó vẫn còn yếu và hay chập chờn - đủ hắt sắc vàng dịu lên bức tường đá tối om, đủ làm dịu cơn nhức buốt của một vết trầy nhỏ - nhưng còn xa mới đủ sức chạm đến ngưỡng cửa giữa hai cõi, nơi Kaito đang bị giam giữ.
 
 Đêm trước ngày khởi hành lần thứ hai, sư thầy Tịnh Không cho gọi riêng Mai vào hậu điện. Nhiều đêm qua, ông đã thức trắng ở đây bên mấy ngọn nến sáp chảy dài, cặm cụi soi từng nét đục đã mòn vẹt trên phiến đá cổ.
 
@@ -1598,7 +1598,7 @@ Mai cau mày, lặp thầm từng chữ trong đầu. "Con chưa hiểu câu ấ
 
 "Bần tăng cũng không dám chắc hết," sư thầy khẽ lắc đầu. "Chỉ biết đó là lời nhắc: đừng vội tin vào lớp vỏ bên ngoài của bất cứ ai hay thứ gì con gặp phía trước. Kẻ thù đôi khi mang gương mặt rất quen. Còn người đứng cùng chiến tuyến lại có thể bước ra từ nơi con ít ngờ nhất."
 
-Một cơn ho khan đột ngột ngắt ngang lời ông. Ông đưa ống tay áo nâu che miệng, bờ vai gầy rung nhẹ. Mai nhìn rõ gò má hốc hác và quầng mắt trũng sâu của ông dưới ánh nến chập chờn — dấu hiệu suy kiệt đã hiện ra suốt mấy tuần gần đây nhưng ông luôn giấu kỹ sau vẻ điềm nhiên thường nhật.
+Một cơn ho khan đột ngột ngắt ngang lời ông. Ông đưa ống tay áo nâu che miệng, bờ vai gầy rung nhẹ. Mai nhìn rõ gò má hốc hác và quầng mắt trũng sâu của ông dưới ánh nến chập chờn - dấu hiệu suy kiệt đã hiện ra suốt mấy tuần gần đây nhưng ông luôn giấu kỹ sau vẻ điềm nhiên thường nhật.
 
 "Thầy có sao không? Mấy hôm nay con thấy thầy yếu đi nhiều lắm," cô hỏi, bàn tay bất giác đặt lên đầu gối.
 
@@ -1614,7 +1614,7 @@ Bé Nhân đã cao lên một chút, dáng đứng cũng bớt rụt rè hẳn �
 
 Sống mũi Mai cay xè. Cô ngồi xuống, ôm gọn thằng bé vào lòng, hít vội mùi nắng và mùi đất vườn vương trên mái tóc nó. "Chị sẽ cố hết sức, Nhân à. Ở nhà nhớ nghe lời sư thầy, đừng bỏ bẵng mấy luống rau của chị nghe chưa."
 
-Con tàu mới mang tên *Ánh Bình Minh* — cái tên chính Mai chọn, như một tiếng đáp trả lặng lẽ gửi về vùng biển xám lạnh đang chờ họ ở cực Nam. Máy tàu nổ trầm, chân vịt khuấy bọt trắng rồi đẩy mũi thép chậm rãi tách khỏi cầu cảng giữa sắc trời rạng đông mờ đục.
+Con tàu mới mang tên *Ánh Bình Minh* - cái tên chính Mai chọn, như một tiếng đáp trả lặng lẽ gửi về vùng biển xám lạnh đang chờ họ ở cực Nam. Máy tàu nổ trầm, chân vịt khuấy bọt trắng rồi đẩy mũi thép chậm rãi tách khỏi cầu cảng giữa sắc trời rạng đông mờ đục.
 
 Sarah đứng tựa lan can mũi tàu, gió sớm thổi tung mái tóc đã điểm vài sợi bạc. Ngón tay chị miết nhẹ mảnh giấy gấp tư trong túi áo ngực. Năm cái tên của những đồng nghiệp đã khuất giờ đã có thêm dòng chữ thứ sáu chị mới nắn nót ghi vào: ông Dương.
 
@@ -1624,7 +1624,7 @@ Alex đứng cạnh Mai bên mạn tàu, bàn tay trái đeo nẹp đặt hờ l
 
 "Lần này chúng ta sẽ làm được," anh nói, giọng rắn rỏi dù gương mặt vẫn còn nét mỏi mệt sau vết thương. "Vì chúng ta không còn đơn độc nữa."
 
-Mai khẽ gật đầu. Cô đặt tay lên ngực mình, nghe nhịp tim đều đặn dưới lớp áo khoác dày. Ở đó có hình bóng Kaito, có lời dặn của bà ngoại từ những năm tháng cũ, và có cả những sinh mạng vô tội đã ngã xuống — cùng những người có thể còn phải trả giá nếu sự thật nơi cực Nam tiếp tục bị chôn chặt dưới băng dày.
+Mai khẽ gật đầu. Cô đặt tay lên ngực mình, nghe nhịp tim đều đặn dưới lớp áo khoác dày. Ở đó có hình bóng Kaito, có lời dặn của bà ngoại từ những năm tháng cũ, và có cả những sinh mạng vô tội đã ngã xuống - cùng những người có thể còn phải trả giá nếu sự thật nơi cực Nam tiếp tục bị chôn chặt dưới băng dày.
 
 Sau lái, dải đất liền Việt Nam mờ dần rồi tan hẳn vào màn sương trắng. Phía trước mũi tàu, đại dương trải ra thẫm màu, lạnh buốt. Giữa muôn trùng sóng gió dẫn tới vùng băng giá Nam Cực kia có những cái bẫy sẵn sàng nuốt chửng họ, nhưng cũng có con đường duy nhất dẫn đến cuộc đoàn tụ mà Mai đã thề sẽ đi tới tận hơi thở cuối cùng.
 
@@ -1634,11 +1634,11 @@ Sau lái, dải đất liền Việt Nam mờ dần rồi tan hẳn vào màn s�
 
 #### Chương 19: Ranh Giới Của Đôi Tay
 
-Suốt hai tuần đầu tiên, cậu thanh niên tên Phong — một trong những người của Hùng phụ trách huấn luyện tự vệ cho cả nhóm — gần như chẳng bắt chuyện với Mai quá vài câu. Phong mới hai mươi hai tuổi, người gầy khẳng khiu, tính trầm. Thế nhưng mỗi lần chỉ cho Sarah cách tháo lắp khẩu súng ngắn, mười đầu ngón tay lấm dầu súng của cậu lại thoăn thoắt, gọn ghẽ đến đáng kinh ngạc. Hễ Alex trêu cậu trẻ măng so với đám đàn anh tóc đã điểm bạc trong mạng lưới của Hùng, Phong chỉ cúi mặt cười bẽn lẽn, hai vành tai hơi ửng đỏ.
+Suốt hai tuần đầu tiên, cậu thanh niên tên Phong - một trong những người của Hùng phụ trách huấn luyện tự vệ cho cả nhóm - gần như chẳng bắt chuyện với Mai quá vài câu. Phong mới hai mươi hai tuổi, người gầy khẳng khiu, tính trầm. Thế nhưng mỗi lần chỉ cho Sarah cách tháo lắp khẩu súng ngắn, mười đầu ngón tay lấm dầu súng của cậu lại thoăn thoắt, gọn ghẽ đến đáng kinh ngạc. Hễ Alex trêu cậu trẻ măng so với đám đàn anh tóc đã điểm bạc trong mạng lưới của Hùng, Phong chỉ cúi mặt cười bẽn lẽn, hai vành tai hơi ửng đỏ.
 
 "Em theo chú Hùng từ hồi mười sáu tuổi," một buổi chiều ngồi thở dốc dưới tán cây giữa giờ tập, Phong mới chịu kể với Mai. Cậu rút cọng cỏ khô vân vê trong tay. "Hồi đó nhà em dính bom, chẳng còn lại ai. Chú ấy lôi em ra khỏi đống gạch vụn, rồi cho em một chỗ mà bám vào."
 
-Biến cố ập xuống vào tuần thứ tư của đợt huấn luyện. Hôm ấy, Phong cùng hai người khác trong nhóm Hùng hộ tống một chuyến hàng tiếp tế nhỏ gồm thuốc men và mấy món linh kiện điện tử Sarah đặt riêng cho chuyến ra khơi. Con đường băng qua một khoảnh đồi vốn được đánh giá là yên ổn. Không ngờ một toán tàn quân trung thành với Bộ Chỉ Huy Liên Hợp vẫn lẩn khuất quanh đó — dù hiệp ước đình chiến đã ký gần hai năm — bất thần đổ ra phục kích.
+Biến cố ập xuống vào tuần thứ tư của đợt huấn luyện. Hôm ấy, Phong cùng hai người khác trong nhóm Hùng hộ tống một chuyến hàng tiếp tế nhỏ gồm thuốc men và mấy món linh kiện điện tử Sarah đặt riêng cho chuyến ra khơi. Con đường băng qua một khoảnh đồi vốn được đánh giá là yên ổn. Không ngờ một toán tàn quân trung thành với Bộ Chỉ Huy Liên Hợp vẫn lẩn khuất quanh đó - dù hiệp ước đình chiến đã ký gần hai năm - bất thần đổ ra phục kích.
 
 Mai, Sarah và Alex đang ở trạm tập tạm bợ cách đấy không xa thì tiếng súng nổ rộ lên. Loạt đạn gắt và dồn dập vọng qua lùm cây, rồi bỗng dưng tắt bặt. Khoảng lặng đè xuống ngay sau đó còn rợn người hơn cả tiếng nổ. Gương mặt Hùng cắt không còn giọt máu. Ông vớ vội khẩu súng dựa vách gỗ, quát cả nhóm chạy ngay về phía có tiếng đạn.
 
@@ -1666,7 +1666,7 @@ Cả khoảnh đất chìm trong im lặng suốt nhiều phút liền. Hùng đ
 
 Đêm ấy, sau khi mọi người chôn cất Phong giản dị trong khu vườn rìa một ngôi làng gần đấy, Sarah tìm xuống hậu điện. Đây là chỗ Mai vẫn ngồi tập điều khiển năng lực dưới sự hướng dẫn của sư thầy Tịnh Không.
 
-Mùi hương trầm cũ phảng phất trong hơi đá mát lạnh. Sarah bước vào, dừng cách Mai mấy bước. Giọng chị vẫn còn khàn đục sau cả buổi chiều khóc vùi — điều hiếm hoi lắm mới thấy ở người phụ nữ lúc nào cũng giữ vẻ cứng cỏi trước mặt mọi người.
+Mùi hương trầm cũ phảng phất trong hơi đá mát lạnh. Sarah bước vào, dừng cách Mai mấy bước. Giọng chị vẫn còn khàn đục sau cả buổi chiều khóc vùi - điều hiếm hoi lắm mới thấy ở người phụ nữ lúc nào cũng giữ vẻ cứng cỏi trước mặt mọi người.
 
 "Cho chị hỏi thật một câu," Sarah nói khẽ. "Nếu là em... nếu lúc đó năng lực của em ở ngay cạnh cậu ấy, em có cứu nổi Phong không?"
 
@@ -1676,17 +1676,17 @@ Mai im lặng hồi lâu, cân nhắc từng chữ trước khi mở miệng. C�
 
 "Đó mới chính là điều làm chị sợ." Sarah chậm rãi ngồi xuống cạnh phiến đá bát giác. Ngọn nến sáp cháy bên vách hắt bóng chị đổ dài, rung rinh trên mặt đá cổ khắc đầy chữ mòn.
 
-"Suốt cả đời mình, chị đặt hết niềm tin vào khoa học, vào y thuật," chị thì thầm, mắt nhìn chằm chằm vào hai bàn tay đã rửa sạch nhưng vẫn thoảng mùi xà phòng gắt. "Chị tin cứ học cho đủ nhiều, rèn tay cho đủ chắc, rồi mình sẽ đủ sức giật người ta ra khỏi tay thần chết. Thế nhưng về tới mảnh đất này, chị nhìn thấy em — một cô gái mang sẵn thứ ánh sáng chẳng trường y nào dạy nổi, làm được những chuyện mà đôi tay chị dù thành thạo tới đâu cũng không bao giờ với tới."
+"Suốt cả đời mình, chị đặt hết niềm tin vào khoa học, vào y thuật," chị thì thầm, mắt nhìn chằm chằm vào hai bàn tay đã rửa sạch nhưng vẫn thoảng mùi xà phòng gắt. "Chị tin cứ học cho đủ nhiều, rèn tay cho đủ chắc, rồi mình sẽ đủ sức giật người ta ra khỏi tay thần chết. Thế nhưng về tới mảnh đất này, chị nhìn thấy em - một cô gái mang sẵn thứ ánh sáng chẳng trường y nào dạy nổi, làm được những chuyện mà đôi tay chị dù thành thạo tới đâu cũng không bao giờ với tới."
 
 Sarah khẽ hít vào một hơi run rẩy. "Chị không ghen tị với em đâu, Mai à. Chị chỉ tự hỏi... bao nhiêu năm trời chị cắm đầu học cách cứu người, rốt cuộc có thật là con đường đúng hay không, khi đặt nó ngay cạnh một phép màu như thứ em đang giữ?"
 
 Mai nhích lại gần, áp cả hai lòng bàn tay ấm lên mu bàn tay lạnh ngắt của Sarah.
 
-"Em nghĩ chị nhầm rồi," Mai nói nhỏ mà rành rọt. "Thứ sức mạnh trong em đâu phải do em chọn. Nó có sẵn từ lúc em chào đời, như một món quà rơi trúng tay chứ chẳng phải vì em xứng đáng hơn ai hết. Còn đôi tay của chị lại khác. Từng kỹ thuật chị nắm chắc, từng đêm chị thức trắng bên sách vở, từng năm tháng chị đánh đổi tuổi trẻ để giữ mạng cho người khác — tất cả đều do chính chị tự tay gây dựng nên."
+"Em nghĩ chị nhầm rồi," Mai nói nhỏ mà rành rọt. "Thứ sức mạnh trong em đâu phải do em chọn. Nó có sẵn từ lúc em chào đời, như một món quà rơi trúng tay chứ chẳng phải vì em xứng đáng hơn ai hết. Còn đôi tay của chị lại khác. Từng kỹ thuật chị nắm chắc, từng đêm chị thức trắng bên sách vở, từng năm tháng chị đánh đổi tuổi trẻ để giữ mạng cho người khác - tất cả đều do chính chị tự tay gây dựng nên."
 
 Mai siết nhẹ các ngón tay chị. "Đem một phép màu mà ngay cả em còn chưa điều khiển nổi đặt lên bàn cân với đôi tay chị rèn bằng cả đời người, em thấy chẳng công bằng chút nào đâu, chị Sarah à. Đôi tay ấy chẳng bao giờ kém giá trị đi, chỉ vì có những lúc dốc cạn sức rồi vẫn không thắng nổi tử thần."
 
-Sarah không nói thêm gì nữa. Chị ngồi tựa lưng vào vách đá lạnh, để mặc những giọt nước mắt cuối cùng của buổi tối lặng lẽ lăn xuống má. Ngọn nến bên cạnh vẫn cháy đều, hắt sắc vàng ấm lên những nét đục cổ xưa phủ kín mặt đá — chứng nhân câm lặng cho một câu hỏi mà dẫu trải qua bao đời người cũng chưa từng có đáp án vẹn toàn.
+Sarah không nói thêm gì nữa. Chị ngồi tựa lưng vào vách đá lạnh, để mặc những giọt nước mắt cuối cùng của buổi tối lặng lẽ lăn xuống má. Ngọn nến bên cạnh vẫn cháy đều, hắt sắc vàng ấm lên những nét đục cổ xưa phủ kín mặt đá - chứng nhân câm lặng cho một câu hỏi mà dẫu trải qua bao đời người cũng chưa từng có đáp án vẹn toàn.
 
 Ba ngày sau, khi cả nhóm quay lại nốt quãng huấn luyện còn lại trong sáu tuần chuẩn bị, Sarah bước ra bãi tập với dáng vẻ điềm tĩnh hẳn. Đó không phải thứ bình thản của kẻ đã nguôi ngoai mất mát, mà là sự vững vàng của người chấp nhận mang vết sẹo ấy đi tiếp cùng mình. Hệt như tờ giấy gấp tư vẫn nằm yên trong túi áo ngực chị. Giờ trên tờ giấy nhàu nếp ấy có thêm một dòng mực mới, nét chữ còn hơi run từ đêm chị ngồi cặm cụi viết dưới ánh đèn dầu khuya khoắt.
 
@@ -1694,17 +1694,17 @@ Phong.
 
 ## Phần V: HÀNH TRÌNH VỀ PHƯƠNG NAM
 
-### Tập 9 — VƯỢT VÀNH ĐAI PHONG TỎA
+### Tập 9 - VƯỢT VÀNH ĐAI PHONG TỎA
 
 #### Chương 20: Con Tàu Câm Lặng
 
-Con tàu *Ánh Bình Minh* rẽ sóng tiến ra khơi êm đến mức khó tin so với thân vỏ thép đồ sộ của nó. Tiếng máy nổ chỉ còn là một nhịp rung trầm, đằm sâu dưới sàn boong. Khi Alex tò mò hỏi bí quyết, Hùng chỉ đáp gọn lỏn rằng ông cho lắp bộ giảm âm động cơ đặc chế — "hàng lậu đánh từ một nước tôi chẳng tiện nhắc tên".
+Con tàu *Ánh Bình Minh* rẽ sóng tiến ra khơi êm đến mức khó tin so với thân vỏ thép đồ sộ của nó. Tiếng máy nổ chỉ còn là một nhịp rung trầm, đằm sâu dưới sàn boong. Khi Alex tò mò hỏi bí quyết, Hùng chỉ đáp gọn lỏn rằng ông cho lắp bộ giảm âm động cơ đặc chế - "hàng lậu đánh từ một nước tôi chẳng tiện nhắc tên".
 
 Ngoài Mai, Sarah, Alex và Hùng, thủy thủ đoàn còn có ba người thuộc mạng lưới của ông. Tám Lượm là cựu hoa tiêu hải quân, nước da sạm đen màu nắng muối, thuộc lòng từng dòng hải lưu khắc nghiệt vùng biển phía nam. Sáu Đen trẻ hơn nhiều, trước khi đào ngũ từng là kỹ thuật viên vô tuyến, nay ôm trọn mảng liên lạc và canh màn hình tránh radar. Người thứ ba là Thảo, một phụ nữ ít lời từng làm y tá quân đội; chỉ sau vài ngày lên tàu, chị đã trở thành cánh tay phải ăn ý của Sarah trong việc sắp xếp, kiểm kê từng thùng thuốc men.
 
 Suốt hai tuần lênh đênh giữa đại dương, nhịp sống trên tàu vừa căng dây đàn lại vừa có nét yên ả lạ lùng. Ban ngày, cả nhóm chia ca đứng gác trên đài chỉ huy, tranh thủ học thêm kỹ năng sinh tồn từ đám người của Hùng. Những lúc rảnh tay, Mai lại xuống khoang dưới ngồi một mình, nhắm mắt tập gọi và giữ dòng năng lực ấm nóng trong lòng bàn tay.
 
-Đêm xuống, khi trời quang mây tạnh, cả một dải ngân hà dày đặc đổ tràn xuống mặt biển đen thẫm — cảnh tượng hiếm hoi chẳng còn thấy nổi ở đất liền vì đèn phố và khói bụi chiến tranh. Cả đoàn thường quây quanh chiếc bàn gỗ nhỏ trên boong, kể dăm ba chuyện cũ để giữ đầu óc tỉnh táo giữa hành trình đầy bất trắc.
+Đêm xuống, khi trời quang mây tạnh, cả một dải ngân hà dày đặc đổ tràn xuống mặt biển đen thẫm - cảnh tượng hiếm hoi chẳng còn thấy nổi ở đất liền vì đèn phố và khói bụi chiến tranh. Cả đoàn thường quây quanh chiếc bàn gỗ nhỏ trên boong, kể dăm ba chuyện cũ để giữ đầu óc tỉnh táo giữa hành trình đầy bất trắc.
 
 Một đêm gió lạnh tràn về khi con tàu tiến sâu hơn về cực nam, Sarah ủ hai tay quanh cốc trà gừng bốc khói, khẽ quay sang Tám Lượm. "Anh biết không, chưa bao giờ tôi tưởng tượng có ngày mình ngồi trên tàu buôn lậu, chạy thẳng xuống Nam Cực để phanh phui một âm mưu toàn cầu. Đời tôi đúng là chẳng lần nào đoán trước nổi."
 
@@ -1732,7 +1732,7 @@ Ngực đập thình thịch, Mai nối gót Sarah và Alex trèo vội xuống 
 
 > *Đây là Tàu Tuần Tra Số 14 thuộc Bộ Chỉ Huy Liên Hợp. Yêu cầu tàu 'Ánh Bình Minh' dừng động cơ, chuẩn bị cho kiểm tra thường lệ.*
 
-Mai nín chặt hơi thở. Trong khoảng tối ngột ngạt dưới lớp bạt dày, bàn tay cô túm lấy tay Sarah lạnh toát mồ hôi. Ngay phía trên đỉnh đầu họ, tiếng đế ủng nặng nề của lính tuần tra nện lộp cộp dọc boong thép. Tiếp đó là tiếng đối đáp qua lại giữa Hùng và một giọng đàn ông lạ — hẳn là chỉ huy tốp kiểm tra — bằng cái điệu lịch sự mỏng dính đầy giả tạo.
+Mai nín chặt hơi thở. Trong khoảng tối ngột ngạt dưới lớp bạt dày, bàn tay cô túm lấy tay Sarah lạnh toát mồ hôi. Ngay phía trên đỉnh đầu họ, tiếng đế ủng nặng nề của lính tuần tra nện lộp cộp dọc boong thép. Tiếp đó là tiếng đối đáp qua lại giữa Hùng và một giọng đàn ông lạ - hẳn là chỉ huy tốp kiểm tra - bằng cái điệu lịch sự mỏng dính đầy giả tạo.
 
 "Giấy phép nghiên cứu của các anh xem ra đầy đủ," giọng kẻ lạ vang lên, nghe có vẻ xuôi tai nhưng vẫn cài sẵn nét dò xét nhà nghề. "Ngặt nỗi vùng biển này gần đây có tin báo buôn lậu. Chúng tôi cần mở hầm hàng kiểm tra."
 
@@ -1750,9 +1750,9 @@ Khi Mai đẩy nắp hầm leo lên boong, nắng chiều muộn đang nhuộm r
 
 "Học lỏm được mấy ngón nghề sau bao năm sống sát mép luật pháp đấy," ông nói, giọng tỉnh bơ nghe nửa như giải thích, nửa như tự trào. "Bịa chuyện cho đủ bình tĩnh lắm khi còn ăn đứt cả giấy tờ giả."
 
-Mai gật đầu. Lòng cô ngập tràn biết ơn, nhưng cùng lúc đó, cái lạnh từ thực tế cũng thấm sâu vào xương cốt hơn bao giờ hết. Đây mới chỉ là một tốp tuần tra tình cờ ngoài biển khơi. Chuyện gì đang chờ họ phía trước, khi con tàu tiến sát Cánh Cổng — nơi Bộ Chỉ Huy Liên Hợp canh giữ nghiêm ngặt nhất?
+Mai gật đầu. Lòng cô ngập tràn biết ơn, nhưng cùng lúc đó, cái lạnh từ thực tế cũng thấm sâu vào xương cốt hơn bao giờ hết. Đây mới chỉ là một tốp tuần tra tình cờ ngoài biển khơi. Chuyện gì đang chờ họ phía trước, khi con tàu tiến sát Cánh Cổng - nơi Bộ Chỉ Huy Liên Hợp canh giữ nghiêm ngặt nhất?
 
-Cô không có câu trả lời. Hướng mắt về phía chân trời phương nam, nơi mấy tảng băng trôi đầu tiên vừa hiện ra, lấp loáng sắc bạc dưới ráng chiều giữa đại dương xanh thẫm, Mai cảm nhận rõ không khí quanh mình đang đổi khác. Một sự tĩnh lặng nặng trĩu, chực chờ, trải dài trên mặt biển — dường như chính đại dương cũng đánh hơi thấy họ đang tiến vào lãnh địa của một thế lực vượt xa mọi hiểu biết của loài người.
+Cô không có câu trả lời. Hướng mắt về phía chân trời phương nam, nơi mấy tảng băng trôi đầu tiên vừa hiện ra, lấp loáng sắc bạc dưới ráng chiều giữa đại dương xanh thẫm, Mai cảm nhận rõ không khí quanh mình đang đổi khác. Một sự tĩnh lặng nặng trĩu, chực chờ, trải dài trên mặt biển - dường như chính đại dương cũng đánh hơi thấy họ đang tiến vào lãnh địa của một thế lực vượt xa mọi hiểu biết của loài người.
 
 #### Chương 21: Món Nợ Máu Của Đại Úy Hùng
 
@@ -1838,7 +1838,7 @@ Trái hẳn với thân hình lỏng lẻo, sinh vật ấy ra đòn nhanh đế
 
 "CỨU TÔI VỚI!" Tám Lượm thét lên.
 
-Ông quăng cả thân mình, hai bàn tay bấu chặt lấy thanh sắt lạnh cóng. Chân ông vẫn bị lôi giật ngược ra mép nước. Mùi vải cháy lẫn mùi thịt khét lẹt lập tức xộc lên trong gió lạnh. Chỗ cái chi dị dạng siết vào ống quần, làn da ông bốc khói trắng, sùi đen lên từng mảng. Mai nhận ra ngay vết bỏng quái ác ấy — giống hệt những mảng da hoại tử trên người ông Dương trước lúc ông qua đời.
+Ông quăng cả thân mình, hai bàn tay bấu chặt lấy thanh sắt lạnh cóng. Chân ông vẫn bị lôi giật ngược ra mép nước. Mùi vải cháy lẫn mùi thịt khét lẹt lập tức xộc lên trong gió lạnh. Chỗ cái chi dị dạng siết vào ống quần, làn da ông bốc khói trắng, sùi đen lên từng mảng. Mai nhận ra ngay vết bỏng quái ác ấy - giống hệt những mảng da hoại tử trên người ông Dương trước lúc ông qua đời.
 
 Dù cánh tay bị thương vẫn còn yếu, Alex lao tới trước tiên. Anh quỳ rạp xuống sàn, dùng hết sức bình sinh vòng tay ghì lấy thắt lưng Tám Lượm. Gân cổ anh nổi hằn lên dưới ánh đèn boong vàng vọt. Cạnh đó, Sarah cuống cuồng lục quanh thùng dụng cụ sát vách cabin, tìm một con dao hay chiếc rìu cứu hỏa để chặt đứt thứ đang bấu lấy chân người hoa tiêu.
 
@@ -1848,7 +1848,7 @@ Cô không kịp nghĩ. Phản xạ đã rèn suốt nhiều tuần trong hậu 
 
 Một tiếng rú chói tai bật ra từ khối thân trong suốt. Âm thanh ấy không có vẻ hung dữ của thú săn mồi, mà rợn người vì nghe gần với tiếng kêu đau đớn và kinh hãi. Cái chi quấn quanh cổ chân Tám Lượm tức khắc nới lỏng, giật mạnh ngược lại, rụt vội ra ngoài mạn tàu như vừa chạm phải sắt nung.
 
-Đúng cái tích tắc hơi ấm từ đôi tay Mai truyền qua lớp màng thủy tinh ấy, một hình ảnh chớp lên rồi in hằn vào tâm trí cô. Bên dưới lớp vỏ quái dị kia không có sự khát máu. Chỉ có một nỗi khiếp đảm ngơ ngác, một sự lạc lõng đến cùng cực — giống một đứa trẻ bị ném phăng vào cõi xa lạ, không sao hiểu nổi vì sao mọi sinh vật quanh mình đều chực chờ xé xác nó ra.
+Đúng cái tích tắc hơi ấm từ đôi tay Mai truyền qua lớp màng thủy tinh ấy, một hình ảnh chớp lên rồi in hằn vào tâm trí cô. Bên dưới lớp vỏ quái dị kia không có sự khát máu. Chỉ có một nỗi khiếp đảm ngơ ngác, một sự lạc lõng đến cùng cực - giống một đứa trẻ bị ném phăng vào cõi xa lạ, không sao hiểu nổi vì sao mọi sinh vật quanh mình đều chực chờ xé xác nó ra.
 
 Khối thân phát sáng lùi dần rồi chìm nghỉm xuống làn nước đen kịt, để lại vài vệt lục nhạt tan loãng trên sóng đêm.
 
@@ -1870,7 +1870,7 @@ Mai ngồi bên mép giường, thay khăn ấm lên trán ông. Tám Lượm kh
 
 Cuối cùng, Alex lên tiếng. Anh chống khuỷu tay lành lên mặt bàn gỗ đóng chặt xuống sàn, giọng trầm hẳn xuống.
 
-"Điều Mai cảm nhận được — cái vẻ hoảng loạn, lạc lõng của sinh vật đó — khớp với những gì ông Dương từng kể," anh nói. "Có khi chúng không phải đội quân xâm lược. Có khi chúng chỉ đang chạy trốn khỏi thế giới đang chết dần của chính mình, rồi vô tình rơi lọt sang đây, vào một nơi cũng đầy rẫy hiểm họa không kém."
+"Điều Mai cảm nhận được - cái vẻ hoảng loạn, lạc lõng của sinh vật đó - khớp với những gì ông Dương từng kể," anh nói. "Có khi chúng không phải đội quân xâm lược. Có khi chúng chỉ đang chạy trốn khỏi thế giới đang chết dần của chính mình, rồi vô tình rơi lọt sang đây, vào một nơi cũng đầy rẫy hiểm họa không kém."
 
 "Chuyện đó không làm chúng bớt chết người đi chút nào," Hùng chặn lời ngay. Ông đứng khoanh tay tựa lưng vào khung cửa thép, gương mặt lạnh tanh. "Ý định của chúng là gì cũng mặc. Thứ năng lượng đó chỉ cần chạm vào là giết chết con người trong vài tiếng đồng hồ. Thương cảm không giữ nổi mạng ai ở vùng biển này đâu."
 
@@ -1880,9 +1880,9 @@ Một câu nói sư thầy Tịnh Không thì thầm vào đêm chia tay chợt 
 
 Lần đầu tiên, những con chữ tưởng chừng mơ hồ ấy mang một sức nặng rõ rệt. Mai chưa hiểu hết ý nghĩa sâu xa đằng sau lời dặn đó, nhưng cô biết nó không còn là một câu sấm xa vời nữa.
 
-Ngoài ô cửa tròn đóng kín hơi sương, màn đêm Nam Cực trải ra lạnh buốt, đen đặc đến mức nuốt chửng cả đường chân trời. Chỉ vài ngày nữa thôi, *Ánh Bình Minh* sẽ chạm tới bờ rìa thế giới. Dưới lớp băng vĩnh cửu kia cất giấu một sự thật lớn hơn mọi hình dung của Mai — và lần này, sẽ không còn đường nào để né tránh nữa.
+Ngoài ô cửa tròn đóng kín hơi sương, màn đêm Nam Cực trải ra lạnh buốt, đen đặc đến mức nuốt chửng cả đường chân trời. Chỉ vài ngày nữa thôi, *Ánh Bình Minh* sẽ chạm tới bờ rìa thế giới. Dưới lớp băng vĩnh cửu kia cất giấu một sự thật lớn hơn mọi hình dung của Mai - và lần này, sẽ không còn đường nào để né tránh nữa.
 
-### Tập 10 — TRẠI TIỀN TUYẾN BĂNG GIÁ
+### Tập 10 - TRẠI TIỀN TUYẾN BĂNG GIÁ
 
 #### Chương 23: Bờ Rìa Thế Giới
 
@@ -1942,7 +1942,7 @@ Ngay cả từ khoảng cách này, Mai vẫn cảm nhận rõ sức nặng kh�
 
 "Kaito..." cô thì thầm, nước mắt bất giác trào ra, lạnh buốt trên hai gò má. "Anh ở đó, đúng không? Ngay đó, phía sau lớp màn ấy."
 
-Sarah đặt bàn tay đeo găng lên vai cô, siết nhẹ rồi giữ yên. Kế bên, Alex nhìn mái vòm thép và vết rạn đang phập phồng qua cặp kính đọng sương muối — gương mặt của người kỹ sư vừa đối diện một cấu trúc vượt ngoài mọi hiểu biết khoa học của mình — rồi cuối cùng chỉ lắc đầu, câm lặng.
+Sarah đặt bàn tay đeo găng lên vai cô, siết nhẹ rồi giữ yên. Kế bên, Alex nhìn mái vòm thép và vết rạn đang phập phồng qua cặp kính đọng sương muối - gương mặt của người kỹ sư vừa đối diện một cấu trúc vượt ngoài mọi hiểu biết khoa học của mình - rồi cuối cùng chỉ lắc đầu, câm lặng.
 
 "Chúng ta cần tìm cách liên lạc với Tiến sĩ Marsh," Sarah hạ giọng, kéo cả nhóm quay về nhiệm vụ trước mắt. Chị dõi theo vòng quét đèn pha trên tháp canh. "Nhưng làm sao đây, giữa hệ thống an ninh dày đặc thế này?"
 
@@ -1960,7 +1960,7 @@ Tiếp cận Tiến sĩ Marsh mà không làm nổ còi báo động là một c
 
 "Tiến sĩ Marsh?" Mai gọi thật khẽ. Giọng cô đủ nhỏ để tan ngay vào tiếng gió, nhưng đủ rõ khiến người phụ nữ trước mặt giật bắn người quay phắt lại.
 
-Elena Marsh sững sờ, hai mắt mở lớn. Đứng sát hàng rào an ninh nghiêm ngặt bậc nhất vùng cực lại là một cô gái lạ mặt — chuyện tưởng chừng không thể xảy ra trong căn cứ này.
+Elena Marsh sững sờ, hai mắt mở lớn. Đứng sát hàng rào an ninh nghiêm ngặt bậc nhất vùng cực lại là một cô gái lạ mặt - chuyện tưởng chừng không thể xảy ra trong căn cứ này.
 
 "Cô là ai? Sao cô lọt được vào đây?" bà thì thầm hốt hoảng. Bàn tay đeo găng vội vã giơ lên gần bộ đàm cài trên ve áo. Mai lập tức giơ cao hai bàn tay trống không.
 
@@ -2020,7 +2020,7 @@ Bỗng từ ngoài hành lang sắt vọng vào tiếng đế giày nặng nề 
 
 Bà vội vớ lấy mẩu giấy ghi chú, viết nguệch ngoạc mấy dãy số tọa độ rồi nhét chặt vào lòng bàn tay Mai.
 
-"Đây là tọa độ chính xác của Cánh Cổng. Bốn giờ sáng là lúc an ninh lỏng nhất — ca đêm rã rời còn ca sáng chưa kịp bàn giao." Bàn tay lạnh ngắt của bà bỗng siết lấy cổ tay Mai, ánh mắt trĩu nặng nỗi lo thật sự. "Nhưng tôi phải dặn kỹ các bạn một chuyện. Tư lệnh Voss chưa phải kẻ đáng sợ nhất đâu. Đứng trên ông ta còn một hội đồng nữa, ngay cả tôi cũng chưa từng được biết danh tính từng thành viên. Người ta gọi nó là 'Nghị Hội Tro Tàn'. Voss chỉ là kẻ đứng mũi chịu sào thi hành mệnh lệnh. Dẫu các bạn có phơi bày được sự thật hay hạ gục được một tư lệnh cấp trạm, đừng bao giờ ngây thơ nghĩ cuộc chiến sẽ kết thúc ở đó."
+"Đây là tọa độ chính xác của Cánh Cổng. Bốn giờ sáng là lúc an ninh lỏng nhất - ca đêm rã rời còn ca sáng chưa kịp bàn giao." Bàn tay lạnh ngắt của bà bỗng siết lấy cổ tay Mai, ánh mắt trĩu nặng nỗi lo thật sự. "Nhưng tôi phải dặn kỹ các bạn một chuyện. Tư lệnh Voss chưa phải kẻ đáng sợ nhất đâu. Đứng trên ông ta còn một hội đồng nữa, ngay cả tôi cũng chưa từng được biết danh tính từng thành viên. Người ta gọi nó là 'Nghị Hội Tro Tàn'. Voss chỉ là kẻ đứng mũi chịu sào thi hành mệnh lệnh. Dẫu các bạn có phơi bày được sự thật hay hạ gục được một tư lệnh cấp trạm, đừng bao giờ ngây thơ nghĩ cuộc chiến sẽ kết thúc ở đó."
 
 Lời cảnh báo buốt lạnh còn đọng lại sau gáy khi Mai, Sarah và Alex vội lách ra cửa phụ. Họ ép sát mình theo những bức tường tôn đóng băng, luồn qua các khoảng tối giữa hai vòng đèn pha để tìm đường quay về chiếc xuồng nhỏ đang neo kín giữa vịnh băng.
 
@@ -2040,7 +2040,7 @@ Thế nhưng, chực chờ sau cánh cửa ấy là một bóng đen lớn hơn 
 
 ## Phần VI: KHÚC CA CUỐI CÙNG CỦA HY VỌNG
 
-### Tập 11 — ĐỐI DIỆN VỰC THẲM
+### Tập 11 - ĐỐI DIỆN VỰC THẲM
 
 #### Chương 25: Cánh Cổng Hé Mở
 
@@ -2058,7 +2058,7 @@ Sáu Đen ngồi thụp sau một thùng hàng phủ tuyết, giật găng tay r
 
 Đúng như Sáu Đen cam đoan, hai giây sau, dàn đèn pha trên các tháp canh chớp nháy rồi lịm tắt. Dọc tường vây, chấm đỏ trên từng mắt camera cũng chết hẳn. Khoảng sân trước mái vòm chìm vào đêm tối đặc quánh, chỉ còn ánh cực quang hắt loang lổ lên mặt tuyết. Sáu Đen giơ ngón cái ra hiệu, nép vào góc khuất bấm đồng hồ.
 
-Mai, Sarah và Alex lập tức lao qua khoảng trống, áp sát cửa bảo trì phụ sau cụm máy phát điện — lối vào Tiến sĩ Marsh đã bí mật gỡ chốt sẵn. Tay nắm sắt lạnh buốt dính vào lớp găng vải. Alex nghiến răng kéo nhẹ; bản lề rít lên một tiếng khô khốc rồi hé đủ cho ba người lách vào.
+Mai, Sarah và Alex lập tức lao qua khoảng trống, áp sát cửa bảo trì phụ sau cụm máy phát điện - lối vào Tiến sĩ Marsh đã bí mật gỡ chốt sẵn. Tay nắm sắt lạnh buốt dính vào lớp găng vải. Alex nghiến răng kéo nhẹ; bản lề rít lên một tiếng khô khốc rồi hé đủ cho ba người lách vào.
 
 Cánh cửa thép vừa khép lại, một thứ không khí hoàn toàn khác lập tức chụp xuống họ.
 
@@ -2116,7 +2116,7 @@ Một sự hiện diện quen thuộc. Một nhịp tim yếu ớt nhưng bền 
 
 "KAITO!"
 
-Mai hét lên át cả tiếng gầm của Cánh Cổng. Không chút do dự, không gợn sợ hãi, cô lao vút về phía trước, chìm thẳng vào quầng tím thẫm đang cuộn xoáy nuốt trọn mọi thứ — biến mất khỏi tầm mắt kinh hoàng của Sarah, Alex và cả Tư lệnh Voss.
+Mai hét lên át cả tiếng gầm của Cánh Cổng. Không chút do dự, không gợn sợ hãi, cô lao vút về phía trước, chìm thẳng vào quầng tím thẫm đang cuộn xoáy nuốt trọn mọi thứ - biến mất khỏi tầm mắt kinh hoàng của Sarah, Alex và cả Tư lệnh Voss.
 
 #### Chương 26: Ánh Sáng Giữa Vực Sâu
 
@@ -2148,7 +2148,7 @@ Giọng nói quen thuộc từ những giấc mơ của Mai cất lên, dội ra
 
 "Người là ai?" Mai hỏi. Cô chưa từng thấy dáng hình này trước đây, nhưng lạ lùng thay, nỗi phòng bị trong cô lại lắng hẳn xuống.
 
-"Ta từng là một Người Gieo Hạt, giống con, vào một chu kỳ rất xa xưa của thế giới này." Giọng nói trầm vang, mang âm hưởng xa xăm của những tầng thời gian chồng lớp. "Khi việc của mình đã xong, ta chọn ở lại nơi ngưỡng cửa này làm kẻ canh giữ, chặn không cho Cõi Hư Tàn nuốt trọn cõi của các con. Nhưng qua từng thế kỷ, sức ta cứ hao mòn dần, Mai à. Bởi thế lời sấm mới báo trước sự xuất hiện của con — một Người Gieo Hạt mới, người sẽ tiếp bước phần việc ta không thể gánh mãi."
+"Ta từng là một Người Gieo Hạt, giống con, vào một chu kỳ rất xa xưa của thế giới này." Giọng nói trầm vang, mang âm hưởng xa xăm của những tầng thời gian chồng lớp. "Khi việc của mình đã xong, ta chọn ở lại nơi ngưỡng cửa này làm kẻ canh giữ, chặn không cho Cõi Hư Tàn nuốt trọn cõi của các con. Nhưng qua từng thế kỷ, sức ta cứ hao mòn dần, Mai à. Bởi thế lời sấm mới báo trước sự xuất hiện của con - một Người Gieo Hạt mới, người sẽ tiếp bước phần việc ta không thể gánh mãi."
 
 Mai lặng đi, hơi lạnh chạy dọc sống lưng. "Người muốn con... ở lại đây sao? Giống như người đã làm?"
 
@@ -2166,7 +2166,7 @@ Mai quay sang Kaito. Đôi mắt anh đang nhạt màu dần giữa màn sương
 
 "Con sẵn sàng."
 
-Về sau, Mai chưa bao giờ tìm đủ chữ để kể lại trọn vẹn những gì diễn ra tiếp đó. Cô chỉ nhớ mình đã ôm ghì lấy Kaito, mở toang mọi thứ ấm áp còn lại trong lồng ngực mình mà không giữ lại chút nào. Dưới hai cánh tay cô, vai anh dần có lại sức nặng; xương quai xanh anh tựa vào cằm cô rắn rỏi, thật sự hiện hữu. Ngược lại, trong sâu thẳm cơ thể Mai, một phần rất đỗi thân quen — hơi ấm từng theo cô từ thuở bé ngồi dưới gốc đa cổ thụ ở Gò Sen — chậm rãi rút đi. Nó tách khỏi cô, tan vào khoảng không xám xịt như món đồ trao đổi trong một giao ước không lời.
+Về sau, Mai chưa bao giờ tìm đủ chữ để kể lại trọn vẹn những gì diễn ra tiếp đó. Cô chỉ nhớ mình đã ôm ghì lấy Kaito, mở toang mọi thứ ấm áp còn lại trong lồng ngực mình mà không giữ lại chút nào. Dưới hai cánh tay cô, vai anh dần có lại sức nặng; xương quai xanh anh tựa vào cằm cô rắn rỏi, thật sự hiện hữu. Ngược lại, trong sâu thẳm cơ thể Mai, một phần rất đỗi thân quen - hơi ấm từng theo cô từ thuở bé ngồi dưới gốc đa cổ thụ ở Gò Sen - chậm rãi rút đi. Nó tách khỏi cô, tan vào khoảng không xám xịt như món đồ trao đổi trong một giao ước không lời.
 
 Đất dưới chân họ bỗng rung lên bần bật. Những đóa sen héo rùng mình rồi bùng cháy, rã thành bụi đỏ bay mù mịt. Từ tầng sâu mịt mù của Cõi Hư Tàn, một tiếng gầm dài dội tới. Không phải tiếng rống của một sinh vật đơn lẻ; chính kết cấu của không gian này đang rạn vỡ, giận dữ phản kháng lại cuộc đánh đổi vừa xong.
 
@@ -2188,11 +2188,11 @@ Cách đó vài bước, Tư lệnh Voss đứng chôn chân. Sắc mặt ông t
 
 "Chuyện gì... chuyện gì vừa xảy ra?" Ông bật ra thành tiếng, giọng khàn đục và lạc nhịp. Lớp vỏ cứng rắn, lạnh lùng của vị chỉ huy tối cao đã nứt toác trước cảnh tượng ngay trước mắt.
 
-Mai vịn tay xuống sàn sắt lạnh buốt, gượng đứng dậy. Chân cô mềm nhũn, cả người rỗng tuếch. Sâu trong ngực, chỗ luồng ấm áp từng rộn ràng nay chỉ còn lại một khoảng trống lạnh lẽo, lạ lẫm — cái giá cô vừa tự nguyện đánh đổi, đúng như lời cảnh báo. Dẫu vậy, cô vẫn ngẩng thẳng mặt, nhìn xoáy vào Tư lệnh Voss.
+Mai vịn tay xuống sàn sắt lạnh buốt, gượng đứng dậy. Chân cô mềm nhũn, cả người rỗng tuếch. Sâu trong ngực, chỗ luồng ấm áp từng rộn ràng nay chỉ còn lại một khoảng trống lạnh lẽo, lạ lẫm - cái giá cô vừa tự nguyện đánh đổi, đúng như lời cảnh báo. Dẫu vậy, cô vẫn ngẩng thẳng mặt, nhìn xoáy vào Tư lệnh Voss.
 
 "Điều ông vừa thấy," Mai nói, giọng nhỏ và khàn nhưng không hề run, "là bằng chứng rõ ràng nhất rằng Cánh Cổng này không chỉ là mối họa để các ông chôn giấu trong bí mật, thưa Tư lệnh. Nếu đủ hiểu biết và đủ can đảm, con người có thể kiềm chế nó. Biết đâu một ngày nào đó còn đóng hẳn được nó lại. Nhưng chuyện đó sẽ không bao giờ xảy ra, chừng nào các ông còn tiếp tục giết bất cứ ai dám bước lại gần sự thật."
 
-Voss im lặng rất lâu. Ánh mắt ông lướt từ gương mặt tái nhợt nhưng bướng bỉnh của Mai sang Kaito — người đàn ông đang run rẩy dựa vào vai Sarah, sống động và hít thở từng nhịp khó nhọc. Trong đôi mắt từng chỉ có kỷ luật và băng giá của vị tư lệnh, có thứ gì đó vừa vỡ ra, không bao giờ ghép lại như cũ được nữa.
+Voss im lặng rất lâu. Ánh mắt ông lướt từ gương mặt tái nhợt nhưng bướng bỉnh của Mai sang Kaito - người đàn ông đang run rẩy dựa vào vai Sarah, sống động và hít thở từng nhịp khó nhọc. Trong đôi mắt từng chỉ có kỷ luật và băng giá của vị tư lệnh, có thứ gì đó vừa vỡ ra, không bao giờ ghép lại như cũ được nữa.
 
 #### Chương phụ: Người Cha Nơi Tận Cùng Thế Giới
 
@@ -2226,7 +2226,7 @@ Những tuần sau đó trôi qua trong thứ im lặng đặc quánh. Nỗi m�
 
 Ông tự bám chặt vào một niềm tin sắt đá. Nếu khóa kín mọi tin tức về mối họa dưới băng, không để sự hoảng loạn tràn ra ngoài, ông có thể ngăn không cho những gia đình khác phải nếm trải nỗi đau giống mình. Đó là cảm giác bất lực khi mất con mà chẳng một ai, kể cả chính phủ hùng mạnh nhất hành tinh, đủ sức bảo vệ. Ông ngồi hàng giờ bên bàn thép trong phòng làm việc lạnh ngắt. Tự tay ông ký lệnh đóng dấu mật lên từng hồ sơ, gạch bỏ tên người mất tích khỏi danh sách công bố, dựng lên những vành đai phong tỏa kín mít quanh lục địa trắng.
 
-Ông không bao giờ tha thứ cho bản thân vì đã gật đầu cho Daniel đi cùng. Trong thứ logic méo mó, cay đắng của một người cha đã vỡ nát từ bên trong, ông tự thuyết phục rằng cách chuộc lỗi duy nhất là không để bất kỳ mảnh sự thật nguy hiểm nào lọt ra ngoài nữa. Cái lạnh của Nam Cực dần thấm vào giọng nói, ánh mắt và từng nét chữ ký ngắn gọn của ông. Mỉa mai thay, cái giá cho bức tường bí mật ấy lại chính là những sinh mạng vô tội khác — những gia đình xa lạ buộc phải gánh chịu đúng nỗi mất mát mà ông từng thề sẽ ngăn chặn.
+Ông không bao giờ tha thứ cho bản thân vì đã gật đầu cho Daniel đi cùng. Trong thứ logic méo mó, cay đắng của một người cha đã vỡ nát từ bên trong, ông tự thuyết phục rằng cách chuộc lỗi duy nhất là không để bất kỳ mảnh sự thật nguy hiểm nào lọt ra ngoài nữa. Cái lạnh của Nam Cực dần thấm vào giọng nói, ánh mắt và từng nét chữ ký ngắn gọn của ông. Mỉa mai thay, cái giá cho bức tường bí mật ấy lại chính là những sinh mạng vô tội khác - những gia đình xa lạ buộc phải gánh chịu đúng nỗi mất mát mà ông từng thề sẽ ngăn chặn.
 
 Mỗi đêm, khi hành lang trạm chỉ huy vắng tiếng bước chân và chỉ còn tiếng máy phát điện rì rầm dưới sàn thép, Voss lại mở ngăn kéo bàn làm việc trong văn phòng riêng. Chiếc máy ảnh vỡ của Daniel vẫn nằm yên ở đó. Ông chưa từng đem nó đi sửa, cũng chưa từng đủ can đảm vứt đi. Thỉnh thoảng ông cầm nó lên, nghe mấy mảnh thủy tinh vụn khẽ lạo xạo trong thân ống kính méo mó, thấy mấy hạt bụi băng khô vẫn bám lì trong khe vòng xoay.
 
@@ -2234,7 +2234,7 @@ Nó nằm đó như một lời nhắc nhở câm lặng về cái giá của s�
 
 Mười tám tháng sau, giữa mái vòm bảo vệ Cánh Cổng, một cô gái Việt Nam trẻ tuổi đứng chắn trước nòng súng của ông. Cô nói về tình thương, về mất mát, về sự thật không thể chôn giấu mãi. Trong thoáng chốc ấy, Adrian Voss chợt thấy hiện lên hình bóng chính mình của mười tám tháng trước. Một người đàn ông cũng từng tin mình đang chiến đấu vì lẽ phải, chẳng hề hay biết con đường ấy đã kéo mình đi xa tới mức nào khỏi mọi điều ông từng quý trọng nhất.
 
-### Tập 12 — BÌNH MINH DANG DỞ
+### Tập 12 - BÌNH MINH DANG DỞ
 
 #### Chương 27: Cái Giá Của Một Lời Hứa
 
@@ -2260,7 +2260,7 @@ Một nét u ám thoáng lướt qua gương mặt góc cạnh của Voss. "Tôi
 
 Chặng tháo chạy qua vịnh băng hẹp giữa màn đêm trước rạng đông trở thành một trong những ký ức rợn người nhất đời Mai. Không chỉ vì cái lạnh buốt xương hay từng luồng đèn pha quét dọc sườn băng từ những toán tuần tra đang tỏa ra truy tìm. Nặng nề hơn cả là cơn rã rời rút cạn gân cốt và thần trí cô sau cuộc đánh đổi nơi Vùng Ngưỡng. Mỗi bước giẫm lên lớp tuyết đóng váng, hai đầu gối Mai lại chực khuỵu xuống. Chỉ nhờ bàn tay Alex kéo mạnh và hơi ấm từ vai Kaito kế bên mới giữ cô không gục ngã.
 
-Khi bóng thân tàu *Ánh Bình Minh* cuối cùng cũng hiện ra giữa sương lạnh, Hùng, Sáu Đen và Thảo đang bám chặt lan can chờ đợi trong căng thẳng. Thấy không chỉ ba người quay lại mà có thêm người thứ tư — người mà cả con tàu đều ngỡ đã mất vĩnh viễn — tiếng reo vỡ òa ngay trên boong gỗ trơn ướt.
+Khi bóng thân tàu *Ánh Bình Minh* cuối cùng cũng hiện ra giữa sương lạnh, Hùng, Sáu Đen và Thảo đang bám chặt lan can chờ đợi trong căng thẳng. Thấy không chỉ ba người quay lại mà có thêm người thứ tư - người mà cả con tàu đều ngỡ đã mất vĩnh viễn - tiếng reo vỡ òa ngay trên boong gỗ trơn ướt.
 
 "Không thể tin nổi," Hùng lẩm bẩm. Đích thân ông nhoài người qua mạn tàu đỡ Kaito bước lên boong, ánh mắt người cựu đặc công dày dạn sương gió lộ rõ vẻ sững sờ hiếm thấy. "Các người làm được thật rồi."
 
@@ -2284,7 +2284,7 @@ Kaito ngước lên nhìn cô. Sâu trong đáy mắt anh vẫn còn phảng ph�
 
 "Anh tin em," anh thì thầm, bàn tay gầy siết nhẹ lấy tay cô. "Anh luôn tin em."
 
-Đêm ấy, sau chuỗi ngày căng như dây đàn, phần lớn thủy thủ đoàn đã lăn ra ngủ vùi dưới khoang. Mai khoác thêm chiếc áo gió dày, lặng lẽ ra đứng một mình bên lan can boong tàu. Biển đêm phẳng lặng, ánh trăng vỡ thành từng mảnh bạc lấp lánh trên mặt nước đen thẫm, gió biển thổi mặn rát hai gò má. Cô đưa tay áp lên ngực mình. Nơi đó, quầng sáng ấm áp từng gắn bó với cô suốt bao năm giờ chỉ còn lại một tàn hơi yếu ớt — cái giá cô tự nguyện đánh đổi để đưa Kaito ra khỏi Vùng Ngưỡng.
+Đêm ấy, sau chuỗi ngày căng như dây đàn, phần lớn thủy thủ đoàn đã lăn ra ngủ vùi dưới khoang. Mai khoác thêm chiếc áo gió dày, lặng lẽ ra đứng một mình bên lan can boong tàu. Biển đêm phẳng lặng, ánh trăng vỡ thành từng mảnh bạc lấp lánh trên mặt nước đen thẫm, gió biển thổi mặn rát hai gò má. Cô đưa tay áp lên ngực mình. Nơi đó, quầng sáng ấm áp từng gắn bó với cô suốt bao năm giờ chỉ còn lại một tàn hơi yếu ớt - cái giá cô tự nguyện đánh đổi để đưa Kaito ra khỏi Vùng Ngưỡng.
 
 "Em có hối hận không?"
 
@@ -2344,7 +2344,7 @@ Giọng sư thầy Tịnh Không vang lên từ ngưỡng cửa hậu điện kh
 
 "Bần tăng cũng sợ, con ạ," sư thầy Tịnh Không đáp, giọng bình thản mà thành thật hiếm có. "Nhưng suốt quãng đường vừa qua, chính con đã hiểu ra một lẽ: đôi khi điều khiến ta e ngại nhất lại cất giữ thứ quan trọng nhất, miễn là ta đủ vững lòng nhìn thẳng vào nó khi tới lúc." Ông đưa bàn tay gầy guộc, hơi run đặt nhẹ lên vai cô. "Chỉ không phải hôm nay. Hôm nay con hãy về bên chồng con, bên đứa nhỏ đang lớn lên trong bụng, bên bà con đang cần bàn tay con. Cánh cửa này đã đợi hàng trăm năm rồi. Nó đợi thêm ít lâu nữa cũng chẳng sao."
 
-Tối hôm ấy, Mai ngồi cùng Kaito dọn lại mấy món đồ cuối cùng còn sót từ chuyến đi biển — những thứ Hùng gom gọn trên boong *Ánh Bình Minh* trước khi gửi trả lại. Khi lật túi trong chiếc áo khoác cũ của Kaito, ngón tay Mai chạm phải một vật cứng tròn lạ lẫm. Cả hai nhìn nhau, đều chắc chắn trước lúc rời nhà chiếc túi ấy hoàn toàn trống không.
+Tối hôm ấy, Mai ngồi cùng Kaito dọn lại mấy món đồ cuối cùng còn sót từ chuyến đi biển - những thứ Hùng gom gọn trên boong *Ánh Bình Minh* trước khi gửi trả lại. Khi lật túi trong chiếc áo khoác cũ của Kaito, ngón tay Mai chạm phải một vật cứng tròn lạ lẫm. Cả hai nhìn nhau, đều chắc chắn trước lúc rời nhà chiếc túi ấy hoàn toàn trống không.
 
 Đó là một hạt giống.
 
@@ -2354,7 +2354,7 @@ Nhưng nó không giống bất kỳ giống cây nào Mai từng cầm qua su�
 
 Mai đón lấy nó. Vừa nằm gọn trong lòng bàn tay, lớp vỏ đen đã truyền ra một cảm giác rất khó gọi tên. Vừa có độ ấm âm ỉ của hạt giống còn phôi sống, vừa gợn lên một nhịp rung xa lạ, lạnh lẽo chẳng thuộc về đất đai nơi này.
 
-"Có lẽ nó theo anh về từ chỗ ấy," cô khẽ nói, mắt không rời những nét vân bạc trên vỏ hạt. "Một món quà, hay một lời nhắc nhở từ người canh giữ đã giúp mình — hoặc biết đâu từ chính Cõi Hư Tàn."
+"Có lẽ nó theo anh về từ chỗ ấy," cô khẽ nói, mắt không rời những nét vân bạc trên vỏ hạt. "Một món quà, hay một lời nhắc nhở từ người canh giữ đã giúp mình - hoặc biết đâu từ chính Cõi Hư Tàn."
 
 Cô kéo chiếc hòm gỗ gia truyền lại gần, đặt hạt giống đen vào ngăn trống cuối cùng. Phần lớn hạt giống cũ của bà ngoại nay đã nằm sâu dưới đất làng Gò Sen và quanh thung lũng. Thay vào chỗ đó là đủ thứ hạt mới Mai góp nhặt qua từng chặng đường. Chiếc hòm cũ giờ đã mở sang một chương khác.
 
@@ -2399,11 +2399,11 @@ Mai mở ngăn kéo, lấy cuốn nhật ký cũ đã theo cô suốt hai năm r
 > *Mà là hạt giống ta gieo mỗi ngày,*  
 > *Giữa tro tàn, vẫn kiên tâm vun xới không ngừng.*
 
-Cô đặt bút xuống, khép bìa sổ lại rồi nghiêng đầu tựa lên vai Kaito. Trong căn phòng nhỏ, nhịp tim đều đặn của anh khẽ dội qua lớp áo mỏng, hòa cùng nhịp đập còn rất khẽ đang lớn lên trong người cô. Ngoài hiên, gió đêm lùa qua mặt ao sen, đưa mùi hương dịu mát trải dọc thung lũng — mảnh đất vừa kịp phủ xanh trên lớp nền vẫn còn nguyên trí nhớ của lửa đạn.
+Cô đặt bút xuống, khép bìa sổ lại rồi nghiêng đầu tựa lên vai Kaito. Trong căn phòng nhỏ, nhịp tim đều đặn của anh khẽ dội qua lớp áo mỏng, hòa cùng nhịp đập còn rất khẽ đang lớn lên trong người cô. Ngoài hiên, gió đêm lùa qua mặt ao sen, đưa mùi hương dịu mát trải dọc thung lũng - mảnh đất vừa kịp phủ xanh trên lớp nền vẫn còn nguyên trí nhớ của lửa đạn.
 
 *Khúc Ca Hy Vọng*, chương mở đầu của một bản trường ca dài và nặng trĩu, tạm khép lại tại đây.
 
-Nhưng đâu đó giữa lòng đại dương băng giá nơi tận cùng thế giới, Cánh Cổng vẫn lặng lẽ mở mắt chờ đợi. Đâu đó sau bốn bức tường kín không cửa sổ, những kẻ giấu mặt vẫn lạnh lùng dõi từng bước đi của ngôi làng nhỏ. Và ngay sau phiến đá bát giác trong hậu điện ngôi chùa cổ, khe nứt hẹp vẫn kiên nhẫn đợi tới ngày của riêng nó. Đêm nay Gò Sen còn yên ả, nhưng gió ngoài chân trời đã bắt đầu trở lạnh. Giữa quãng lặng mong manh trước cơn bão sắp kéo về, đôi bàn tay từng học cách gieo hạt từ đất cháy vẫn lặng lẽ thức — mang theo những vết sẹo không bao giờ xóa hết, chờ đón một buổi sáng mới chẳng còn giống ngày hôm qua.
+Nhưng đâu đó giữa lòng đại dương băng giá nơi tận cùng thế giới, Cánh Cổng vẫn lặng lẽ mở mắt chờ đợi. Đâu đó sau bốn bức tường kín không cửa sổ, những kẻ giấu mặt vẫn lạnh lùng dõi từng bước đi của ngôi làng nhỏ. Và ngay sau phiến đá bát giác trong hậu điện ngôi chùa cổ, khe nứt hẹp vẫn kiên nhẫn đợi tới ngày của riêng nó. Đêm nay Gò Sen còn yên ả, nhưng gió ngoài chân trời đã bắt đầu trở lạnh. Giữa quãng lặng mong manh trước cơn bão sắp kéo về, đôi bàn tay từng học cách gieo hạt từ đất cháy vẫn lặng lẽ thức - mang theo những vết sẹo không bao giờ xóa hết, chờ đón một buổi sáng mới chẳng còn giống ngày hôm qua.
 
 ## HẾT QUYỂN I
 

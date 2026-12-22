@@ -2,7 +2,7 @@
 
 ## Phần I: INTROITUS
 
-### Tập 1 — BỤI MỎNG TRÊN CHỒNG ĐĨA
+### Tập 1 - BỤI MỎNG TRÊN CHỒNG ĐĨA
 
 #### Chương 1: Bốn giờ mười hai phút
 
@@ -729,7 +729,7 @@ Nhãn giá trên cuộn băng vẫn còn.
 
 * * *
 
-### Tập 2 — ĐÊM Ở GA XÉP
+### Tập 2 - ĐÊM Ở GA XÉP
 
 #### Chương 4: Người liên hệ dự phòng
 
@@ -1633,7 +1633,7 @@ Rồi cậu đứng lại vào chỗ cũ, lưng thẳng, cằm hơi hếch lên,
 
 ## Phần II: DIES IRAE
 
-### Tập 3 — HÀNG CÁCH HÀNG ĐỀU
+### Tập 3 - HÀNG CÁCH HÀNG ĐỀU
 
 #### Chương 7: Cái chúng khiêng theo
 
@@ -2181,7 +2181,7 @@ Danh sách ấy có sáu trăm mười một cái tên. Rourke biết con số �
 
 Ông không kể chuyện này với ai, không năm ấy và cũng không mười năm sau.
 
-### Tập 4 — HAI NHÀ CUỐI XÓM
+### Tập 4 - HAI NHÀ CUỐI XÓM
 
 #### Chương 9: Dải đất mười tám mét
 
@@ -2807,7 +2807,7 @@ Về tới nơi cô lật lại dòng thứ hai mươi mốt, và ở khoảng t
 
 Người ta chờ ba mươi tám.
 
-### Tập 5 — BA NGỌN ĐÈN DẦU
+### Tập 5 - BA NGỌN ĐÈN DẦU
 
 #### Chương 11: Sợi chỉ đo cổ tay
 
@@ -3479,7 +3479,7 @@ Bé Nhân đẩy cái tủ lạnh qua khung cửa ấy, nghiêng một bên cho 
 
 ## Phần III: LACRIMOSA
 
-### Tập 6 — NGÀY NGƯỜI TA THÔI ĐẾM
+### Tập 6 - NGÀY NGƯỜI TA THÔI ĐẾM
 
 #### Chương 13: Mặt sau còn trắng
 
@@ -3991,7 +3991,7 @@ Rồi cô về, mở bảng tuần ra, và điền.
 
 Ở cột thứ tư, cô kẻ tiếp xuống hết trang và để trống. Cô không bỏ cái cột ấy đi.
 
-### Tập 7 — HAI TRĂM MƯỜI CHÍN TÚI TƯ TRANG
+### Tập 7 - HAI TRĂM MƯỜI CHÍN TÚI TƯ TRANG
 
 #### Chương 15: Cái bật lửa còn ga
 
@@ -4659,7 +4659,7 @@ Cô không gấp vở lại.
 
 Trên trang ấy có hai nét chữ. Nét của anh ở nửa trên, và nó nghiêng hơn nét của anh năm ngoái. Nét của cô ở nửa dưới.
 
-### Tập 8 — KHÔNG CÓ ĐIỀU KIỆN CHẤM DỨT
+### Tập 8 - KHÔNG CÓ ĐIỀU KIỆN CHẤM DỨT
 
 #### Chương 17: Đưa tôi cái ranh giới
 
@@ -4911,7 +4911,7 @@ Giáo sư Elias Rourke phát biểu mười hai phút.
 
 Trong mười ba năm, đây là lần thứ bốn mươi ba ông ra điều trần, và ông có đếm.
 
-Ông trình bày ba điều: bản ghi bốn mươi giây năm 2058 cùng số hiệu lưu kho của nó; hai mươi chín trang dữ liệu không gắn với người nào — ông nói thẳng rằng ông không dẫn được nguồn và biết điều đó có nghĩa là gì; và một câu hỏi.
+Ông trình bày ba điều: bản ghi bốn mươi giây năm 2058 cùng số hiệu lưu kho của nó; hai mươi chín trang dữ liệu không gắn với người nào - ông nói thẳng rằng ông không dẫn được nguồn và biết điều đó có nghĩa là gì; và một câu hỏi.
 
 Câu hỏi là: nếu bên kia có hai bên, thì giao thức này giết bên nào.
 
@@ -5330,7 +5330,7 @@ Từ năm 2059 tới đêm nay là sáu năm. Ba nghìn một trăm trang. Ba ng
 
 ## Phần IV: LIBERA ME
 
-### Tập 9 — BA NHỊP XƯNG DANH
+### Tập 9 - BA NHỊP XƯNG DANH
 
 #### Chương 19: Chúng nó cũng biết sợ
 
@@ -5961,7 +5961,7 @@ Elin nhìn tờ giấy từ phía đối diện, tức là nhìn ngược.
 
 Ông Đô để nguyên như vậy. Ông cuộn tờ giấy lại, buộc dây, và đi ra rửa tay.
 
-### Tập 10 — CHẤM THỨ CHÍN
+### Tập 10 - CHẤM THỨ CHÍN
 
 #### Chương 21: Áo len xám cỡ người lớn
 
@@ -6991,7 +6991,7 @@ Trong sổ trực trạm kỹ thuật số hai, ở trang một trăm linh chín
 
 ## Phần V: IN PARADISUM
 
-### Tập 11 — NƯỚC TỚI VAN SỐ BA
+### Tập 11 - NƯỚC TỚI VAN SỐ BA
 
 #### Chương 24: Bốn phẩy chín
 
@@ -7665,7 +7665,7 @@ Rồi ông ta hỏi cột thứ tư là cột gì.
 
 Rồi ông ta đứng dậy, lấy một tờ giấy trắng trong ngăn bàn, kẻ bốn cột bằng thước, và chép lại cả mười tám dòng.
 
-### Tập 12 — HAI CON SỐ TRÊN BIA ĐÁ
+### Tập 12 - HAI CON SỐ TRÊN BIA ĐÁ
 
 #### Chương 27: Bốn nhịp thở
 
@@ -8529,7 +8529,7 @@ Mai nhìn ba cái vết ấy.
 
 "Hiền." Cô nói.
 
-### Tập 13 — TẮT THEO TỪNG BẬC
+### Tập 13 - TẮT THEO TỪNG BẬC
 
 #### Chương 30: Chúng nó cũng có chỗ rồi
 
@@ -9187,7 +9187,7 @@ Trên bàn còn lại một tập giấy chưa cắt.
 
 Diễm cầm tập giấy lên, gõ mép cho đều, và bỏ nó vào ngăn kéo bên trái, cái ngăn cô vẫn để giấy.
 
-### Tập 14 — ĐẾM LẠI TỪ ĐẦU
+### Tập 14 - ĐẾM LẠI TỪ ĐẦU
 
 #### Chương 33: Cọc trắng vòng đỏ
 
