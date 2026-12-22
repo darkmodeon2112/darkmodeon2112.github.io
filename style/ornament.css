@@ -7,7 +7,6 @@
  */
 
 :root {
-  --orn-gold: var(--color-accent-gold);
   --orn-line: color-mix(in srgb, var(--color-accent-gold) 52%, var(--color-rule));
   --orn-hair: color-mix(in srgb, var(--color-rule) 85%, transparent);
   --orn-glow: rgb(255 214 148 / .24);
@@ -354,12 +353,6 @@ body::before {
   background: none;
   padding-block-start: clamp(1.3rem, 3.2vw, 2.1rem);
 }
-.author-door {
-  padding-block-start: clamp(2.55rem, 6vw, 4rem);
-}
-.author-door::before {
-  display: none;
-}
 
 /* ================= KHUNG THẺ SÁCH CỔ ================= */
 .page-home .split-row,
@@ -413,8 +406,6 @@ body::before {
   opacity: 1;
 }
 
-.pillar,
-.log-item,
 .timeline li,
 .contact-row {
   box-shadow: none;

@@ -5,7 +5,6 @@
     storyId: 'lyra',
     mdUrl: './lyra.md',
     offlineUrl: './lyra-offline.js',
-    homeUrl: '../../index.html',
     defaultTitle: 'Hành Trình Của Lyra: Dấu Chân Nơi Thời Gian Dừng Lại'
   };
 
@@ -66,16 +65,16 @@
     if (lang === 'en') {
       return {
         label: cfg.unitLabelEn || (isPart ? 'Part' : 'Chapter'),
-        plural: cfg.unitPluralEn || (isPart ? 'parts' : 'chapters'),
-        prev: cfg.prevLabelEn || (isPart ? 'Previous part' : 'Previous chapter'),
-        next: cfg.nextLabelEn || (isPart ? 'Next part' : 'Next chapter')
+        plural: isPart ? 'parts' : 'chapters',
+        prev: isPart ? 'Previous part' : 'Previous chapter',
+        next: isPart ? 'Next part' : 'Next chapter'
       };
     }
     return {
       label: cfg.unitLabelVi || (isPart ? 'Phần' : 'Chương'),
-      plural: cfg.unitPluralVi || (isPart ? 'phần' : 'chương'),
-      prev: cfg.prevLabelVi || (isPart ? 'Phần trước' : 'Chương trước'),
-      next: cfg.nextLabelVi || (isPart ? 'Phần sau' : 'Chương sau')
+      plural: isPart ? 'phần' : 'chương',
+      prev: isPart ? 'Phần trước' : 'Chương trước',
+      next: isPart ? 'Phần sau' : 'Chương sau'
     };
   }
 

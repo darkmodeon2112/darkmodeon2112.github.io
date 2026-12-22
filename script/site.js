@@ -67,7 +67,7 @@
   function resolveMusicGroupKey() {
     if (page.musicGroup && MUSIC_GROUPS[page.musicGroup]) return page.musicGroup;
     var p = (window.location.pathname || '').toLowerCase();
-    if (p.indexOf('/truyen-ngan/') !== -1 || p.indexOf('/doc/') !== -1 || p.indexOf('/stories/') !== -1) return 'stories';
+    if (p.indexOf('/truyen-ngan/') !== -1 || p.indexOf('/doc/') !== -1) return 'stories';
     return 'main';
   }
 
@@ -1084,7 +1084,6 @@
       modes: MODE_INFO,
       modeSvg: modeSvg,
       modeTip: modeTip,
-      isOpen: function () { return isMusicOpen; },
       play: function (id) {
         var idx = -1;
         musicGroup.tracks.forEach(function (t, i) { if (t.id === id) idx = i; });
@@ -1231,7 +1230,7 @@
     syncUI();
   })();
 
-  // ===== NGĂN KÉO MỤC LỤC DÙNG CHUNG (THE WORLD OF NINE CONTINENTS & TRUYỆN NGẮN) =====
+  // ===== NGĂN KÉO MỤC LỤC (THE WORLD OF NINE CONTINENTS) =====
   (function () {
     var drawer = document.getElementById('tocDrawer');
     var backdrop = document.getElementById('drawerBackdrop');

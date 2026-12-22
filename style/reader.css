@@ -770,11 +770,6 @@ button { font-family: inherit; }
   gap: 0.36rem;
 }
 
-.toc-drawer__list-wrap .lore-tags--compact {
-  margin-top: 0.85rem;
-  padding-inline: 0.25rem;
-}
-
 .lore-tag {
   display: inline-flex;
   align-items: center;
