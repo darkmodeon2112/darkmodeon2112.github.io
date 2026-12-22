@@ -1,9 +1,9 @@
 /* Vòng Tuần Hoàn Người Gieo Hạt (The Sower's Cycle)
- * Bố cục trang chủ bộ ba & trang mục lục từng quyển, đồng bộ với tokens.css, site.css và ornament.css.
+ * Bố cục trang chủ bộ ba, đồng bộ với tokens.css, site.css và ornament.css.
  * Hỗ trợ đầy đủ 3 chế độ nền: Sáng (light), Sepia (sepia), Tối (dark).
  */
 
-/* ================= ĐẦU TRANG VŨ TRỤ & TỪNG QUYỂN ================= */
+/* ================= ĐẦU TRANG VŨ TRỤ ================= */
 .sower-hero {
   position: relative;
   isolation: isolate;
@@ -33,10 +33,6 @@
   filter: drop-shadow(var(--orn-emblem-shadow, 0 12px 24px -10px rgb(68 40 10 / .24)));
 }
 
-.sower-hero--book .sower-emblem {
-  width: clamp(5.4rem, 10vw, 7.1rem);
-}
-
 .sower-hero h1 {
   margin: 0 auto .48rem;
   max-width: 22ch;
@@ -62,14 +58,6 @@
   color: var(--color-ink-soft);
   font: italic 600 clamp(1.16rem, 2.5vw, 1.42rem)/1.42 var(--font-display);
   text-wrap: balance;
-}
-
-.sower-blurb {
-  max-width: 58ch;
-  margin: 1rem auto 0;
-  color: var(--color-ink-soft);
-  text-align: start;
-  text-wrap: pretty;
 }
 
 .sower-meta-strip {
@@ -105,15 +93,6 @@
 
 .sower-pill__dot--gold { background: var(--color-accent-gold); }
 .sower-pill__dot--seed { background: transparent; border: 1.5px solid var(--color-accent); }
-
-.sower-hero__actions {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: center;
-  gap: .65rem 1.3rem;
-  margin-block: .4rem 1.45rem;
-}
 
 .sower-hero .book-ornament {
   margin-block: 1.35rem 0;
@@ -160,7 +139,7 @@
 /* ================= DANH SÁCH BA QUYỂN (HUB) ================= */
 .volume-stack {
   display: grid;
-  gap: 1.25rem;
+  gap: 1.4rem;
 }
 
 .volume-card {
@@ -169,7 +148,7 @@
   grid-template-columns: auto minmax(0, 1fr);
   align-items: start;
   gap: clamp(1rem, 2.6vw, 1.45rem);
-  padding: clamp(1.3rem, 3.2vw, 1.85rem);
+  padding: clamp(1.35rem, 3.2vw, 1.9rem);
   border: 1px solid var(--color-rule);
   border-radius: .65rem;
   background-color: var(--paper-raised);
@@ -214,7 +193,7 @@
 .volume-card__body {
   min-width: 0;
   display: grid;
-  gap: .55rem;
+  gap: .65rem;
 }
 
 .volume-card__top {
@@ -226,7 +205,7 @@
 
 .volume-card__title {
   margin: 0;
-  font: 600 clamp(1.62rem, 3.4vw, 2.18rem)/1.14 var(--font-display);
+  font: 600 clamp(1.68rem, 3.5vw, 2.25rem)/1.14 var(--font-display);
   color: var(--color-ink);
   text-wrap: pretty;
 }
@@ -267,27 +246,177 @@
   font: italic 600 1.06rem/1.35 var(--font-display);
 }
 
+.volume-card__prose {
+  display: grid;
+  gap: .65rem;
+  color: var(--color-ink-soft);
+}
+
+.volume-card__prose p,
 .volume-card__blurb {
   margin: 0;
   color: var(--color-ink-soft);
   text-wrap: pretty;
 }
 
-.volume-card__meta {
-  margin: .15rem 0 0;
-  padding-block-start: .7rem;
+/* Bảng thông tin tóm lược từng quyển (Nhân vật, Âm hưởng, Độ dài) */
+.volume-facts {
+  margin: .3rem 0 0;
+  padding-block-start: .8rem;
   border-block-start: 1px dashed var(--orn-hair, var(--color-rule));
+  display: grid;
+  gap: .55rem;
+}
+
+.volume-fact {
+  display: grid;
+  gap: .15rem;
+  font-size: .88em;
+  line-height: 1.55;
+}
+
+.volume-fact dt {
+  color: var(--color-accent);
+  font: 700 .68rem/1.4 var(--font-body);
+  letter-spacing: .09em;
+  text-transform: uppercase;
+}
+
+.volume-fact dd {
+  margin: 0;
+  color: var(--color-ink);
+  text-wrap: pretty;
+}
+
+@media (min-width: 40rem) {
+  .volume-fact {
+    grid-template-columns: 6.2rem minmax(0, 1fr);
+    gap: .85rem;
+    align-items: baseline;
+  }
+}
+
+/* Ngăn gấp mở hành trình từng Phần ngay trong thẻ quyển */
+.volume-arc {
+  margin-block-start: .2rem;
+  border: 1px solid var(--color-rule);
+  border-radius: .6rem;
+  background: color-mix(in srgb, var(--paper-tint) 35%, var(--paper-raised));
+  overflow: hidden;
+  transition: border-color var(--dur-short) ease;
+}
+
+.volume-arc[open] {
+  border-color: var(--amber-soft-border);
+}
+
+.volume-arc__sum {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .6rem;
+  min-height: 2.55rem;
+  padding: .5rem .85rem;
   color: var(--color-ink-soft);
-  font: 600 .75rem/1.45 var(--font-body);
+  font: 600 .76rem/1.35 var(--font-body);
+  cursor: pointer;
+  user-select: none;
+  transition: color var(--dur-short) ease, background-color var(--dur-short) ease;
+}
+
+.volume-arc__sum::-webkit-details-marker { display: none; }
+
+.volume-arc__sum:hover {
+  color: var(--color-accent);
+  background: color-mix(in srgb, var(--paper-tint) 60%, var(--paper-raised));
+}
+
+.volume-arc__sum svg {
+  width: .92rem;
+  height: .92rem;
+  flex: none;
+  color: var(--color-accent);
+  transition: transform .18s ease;
+}
+
+.volume-arc[open] > .volume-arc__sum svg {
+  transform: rotate(90deg);
+}
+
+.volume-arc__list {
+  list-style: none;
+  margin: 0;
+  padding: .35rem .55rem .55rem;
+  border-top: 1px solid var(--orn-hair, var(--color-rule));
+  display: grid;
+  gap: .2rem;
+}
+
+.volume-arc__link {
+  display: grid;
+  grid-template-columns: 1.85rem minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: .55rem;
+  padding: .42rem .55rem;
+  border-radius: .45rem;
+  color: var(--color-ink);
+  text-decoration: none;
+  transition: background-color var(--dur-short) ease, color var(--dur-short) ease;
+}
+
+.volume-arc__link:hover {
+  background: var(--amber-soft-bg);
+  color: var(--color-accent);
+}
+
+.volume-arc__num {
+  color: var(--color-accent);
+  font: italic 700 .98rem/1.2 var(--font-display);
+  text-align: center;
+}
+
+.volume-arc__name {
+  min-width: 0;
+  font: 600 .94rem/1.35 var(--font-text);
+}
+
+.volume-arc__span {
+  color: var(--color-ink-soft);
+  font: 500 .71rem/1.3 var(--font-body);
   font-variant-numeric: tabular-nums;
+  white-space: nowrap;
 }
 
 .volume-card__actions {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: .55rem 1.25rem;
-  margin-block-start: .35rem;
+  gap: .55rem 1rem;
+  margin-block-start: .4rem;
+}
+
+.resume-chip {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.35rem;
+  padding: .35rem .9rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--color-rule);
+  background: color-mix(in srgb, var(--paper-tint) 48%, var(--paper-raised));
+  color: var(--color-ink);
+  font: 600 .76rem/1.3 var(--font-body);
+  font-variant-numeric: tabular-nums;
+  text-decoration: none;
+  transition: color var(--dur-short) ease, border-color var(--dur-short) ease, background-color var(--dur-short) ease;
+}
+
+.resume-chip[hidden] { display: none; }
+
+.resume-chip:hover {
+  color: var(--color-accent);
+  border-color: var(--color-accent-border);
+  background: var(--amber-soft-bg);
 }
 
 /* Quyển III - hạt giống đang để ngỏ, tĩnh lặng, không tương tác */
@@ -306,297 +435,6 @@
   color: var(--color-ink-soft);
 }
 
-/* ================= MỤC LỤC GẤP MỞ (BOOK LANDING PAGES) ================= */
-.toc-toolbar {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: flex-end;
-  justify-content: space-between;
-  gap: .85rem 1rem;
-  margin-block-end: clamp(1.35rem, 3.5vw, 1.9rem);
-}
-
-.toc-toolbar .section-head {
-  margin-block-end: 0;
-}
-
-.toc-toggle-all {
-  display: inline-flex;
-  align-items: center;
-  gap: .4rem;
-  min-height: 2.35rem;
-  padding: .38rem .92rem;
-  border: 1px solid var(--color-rule);
-  border-radius: var(--radius-pill);
-  background: var(--paper-raised);
-  color: var(--color-ink-soft);
-  font: 600 .76rem/1.3 var(--font-body);
-  cursor: pointer;
-  transition: color var(--dur-short) ease, border-color var(--dur-short) ease, background-color var(--dur-short) ease;
-}
-
-.toc-toggle-all:hover {
-  color: var(--color-accent);
-  border-color: var(--color-accent-border);
-  background: var(--paper-tint);
-}
-
-.toc-toggle-all svg {
-  width: .92rem;
-  height: .92rem;
-  flex: none;
-}
-
-.toc-parts {
-  display: grid;
-  gap: .95rem;
-}
-
-.toc-part {
-  border: 1px solid var(--color-rule);
-  border-radius: .75rem;
-  background: var(--paper-raised);
-  box-shadow: var(--orn-card-shadow, none);
-  overflow: hidden;
-  transition: border-color var(--dur-short) ease;
-}
-
-.toc-part[open] {
-  border-color: var(--amber-soft-border);
-}
-
-.toc-part > summary {
-  list-style: none;
-  display: grid;
-  grid-template-columns: 2.4rem minmax(0, 1fr) auto auto;
-  align-items: center;
-  gap: .65rem;
-  padding: 1.05rem clamp(1rem, 2.5vw, 1.35rem);
-  cursor: pointer;
-  user-select: none;
-  transition: background-color var(--dur-short) ease;
-}
-
-.toc-part > summary::-webkit-details-marker {
-  display: none;
-}
-
-.toc-part > summary:hover {
-  background: color-mix(in srgb, var(--paper-tint) 55%, var(--paper-raised));
-}
-
-.toc-part__num {
-  display: inline-grid;
-  place-items: center;
-  width: 2.2rem;
-  height: 2.2rem;
-  border-radius: 50%;
-  border: 1px solid var(--amber-soft-border);
-  background: var(--amber-soft-bg);
-  color: var(--color-accent);
-  font: italic 700 1.05rem/1 var(--font-display);
-}
-
-.toc-part__title {
-  min-width: 0;
-  font: 600 clamp(1.22rem, 2.5vw, 1.52rem)/1.2 var(--font-display);
-  letter-spacing: .03em;
-  color: var(--color-ink);
-}
-
-.toc-part__count {
-  color: var(--color-ink-soft);
-  font: 600 .72rem/1.3 var(--font-body);
-  font-variant-numeric: tabular-nums;
-  white-space: nowrap;
-}
-
-.toc-part__chev {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 1.4rem;
-  height: 1.4rem;
-  color: var(--color-ink-soft);
-  transition: transform .2s ease, color var(--dur-short) ease;
-}
-
-.toc-part__chev svg {
-  width: 1rem;
-  height: 1rem;
-}
-
-.toc-part[open] > summary .toc-part__chev {
-  transform: rotate(90deg);
-  color: var(--color-accent);
-}
-
-.toc-part__body {
-  padding: .35rem clamp(1rem, 2.5vw, 1.35rem) 1.25rem;
-  border-top: 1px solid var(--orn-hair, var(--color-rule));
-  display: grid;
-  gap: 1.15rem;
-}
-
-.toc-vol {
-  display: grid;
-  gap: .45rem;
-}
-
-.toc-vol__title {
-  margin: .55rem 0 .15rem;
-  padding-inline-start: .2rem;
-  color: var(--color-accent);
-  font: 700 .72rem/1.45 var(--font-body);
-  letter-spacing: .09em;
-  text-transform: uppercase;
-}
-
-.toc-chapters {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  display: grid;
-  gap: .24rem;
-}
-
-.toc-ch-link {
-  display: flex;
-  align-items: baseline;
-  gap: .75rem;
-  min-height: 2.6rem;
-  padding: .55rem .78rem;
-  border: 1px solid transparent;
-  border-radius: .6rem;
-  color: var(--color-ink);
-  text-decoration: none;
-  transition: background-color var(--dur-short) ease, border-color var(--dur-short) ease, color var(--dur-short) ease;
-}
-
-.toc-ch-link:hover {
-  background: var(--paper-tint);
-  border-color: var(--amber-soft-border);
-  color: var(--color-accent);
-}
-
-.toc-ch-link__num {
-  flex: none;
-  min-width: 1.85rem;
-  color: var(--color-accent);
-  font: italic 700 1.05rem/1.2 var(--font-display);
-  font-variant-numeric: tabular-nums;
-}
-
-.toc-ch-link__name {
-  flex: 1 1 auto;
-  min-width: 0;
-  font: 500 .98rem/1.45 var(--font-text);
-}
-
-.toc-ch-link__arrow {
-  flex: none;
-  color: var(--color-ink-soft);
-  opacity: .45;
-  transition: opacity var(--dur-short) ease, transform var(--dur-short) ease, color var(--dur-short) ease;
-}
-
-.toc-ch-link__arrow svg {
-  width: .92rem;
-  height: .92rem;
-}
-
-.toc-ch-link:hover .toc-ch-link__arrow {
-  opacity: 1;
-  color: var(--color-accent);
-  transform: translateX(2px);
-}
-
-/* Hàng Chương phụ (Interlude) nổi bật nhẹ nhàng giữa các tập */
-.toc-interlude {
-  margin-block: .1rem;
-}
-
-.toc-interlude-link {
-  display: flex;
-  align-items: center;
-  gap: .75rem;
-  min-height: 2.75rem;
-  padding: .62rem .85rem;
-  border: 1px dashed var(--amber-soft-border);
-  border-radius: .65rem;
-  background: color-mix(in srgb, var(--amber-soft-bg) 68%, var(--paper-raised));
-  color: var(--color-ink);
-  text-decoration: none;
-  transition: background-color var(--dur-short) ease, border-color var(--dur-short) ease, color var(--dur-short) ease;
-}
-
-.toc-interlude-link:hover {
-  border-style: solid;
-  border-color: var(--color-accent-border);
-  background: var(--amber-soft-bg);
-  color: var(--color-accent);
-}
-
-.toc-interlude-link__tag {
-  flex: none;
-  padding: .16rem .56rem;
-  border-radius: var(--radius-pill);
-  border: 1px solid var(--amber-soft-border);
-  background: var(--paper-raised);
-  color: var(--color-accent);
-  font: 700 .66rem/1.3 var(--font-body);
-  letter-spacing: .06em;
-  text-transform: uppercase;
-  white-space: nowrap;
-}
-
-.toc-interlude-link__name {
-  flex: 1 1 auto;
-  min-width: 0;
-  font: italic 600 1.06rem/1.35 var(--font-display);
-}
-
-/* ================= CẦU NỐI SANG QUYỂN TIẾP THEO / VỀ BỘ BA ================= */
-.sower-companion {
-  display: grid;
-  gap: .75rem;
-  padding: clamp(1.25rem, 3vw, 1.75rem);
-  border: 1px solid var(--color-rule);
-  border-radius: .65rem;
-  background-color: var(--paper-raised);
-  background-image: var(--orn-c-tl, none), var(--orn-c-tr, none), var(--orn-c-bl, none), var(--orn-c-br, none);
-  background-repeat: no-repeat;
-  background-size: 16px 16px;
-  background-position:
-    left 7px top 7px,
-    right 7px top 7px,
-    left 7px bottom 7px,
-    right 7px bottom 7px;
-  box-shadow:
-    inset 0 0 0 4px var(--paper-raised),
-    inset 0 0 0 5px color-mix(in srgb, var(--orn-line, var(--color-accent-border)) 28%, transparent),
-    var(--orn-card-shadow, none);
-}
-
-.sower-companion__title {
-  margin: 0;
-  font: 600 clamp(1.55rem, 3.2vw, 2.05rem)/1.16 var(--font-display);
-}
-
-.sower-companion__text {
-  margin: 0;
-  color: var(--color-ink-soft);
-  text-wrap: pretty;
-}
-
-.sower-companion__actions {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: .6rem 1.3rem;
-  margin-block-start: .25rem;
-}
-
 /* ================= RESPONSIVE ================= */
 @media (max-width: 36rem) {
   .volume-card {
@@ -608,27 +446,16 @@
     height: 2.65rem;
     font-size: 1.3rem;
   }
-  .toc-part > summary {
-    grid-template-columns: 2rem minmax(0, 1fr) auto;
-    gap: .55rem;
+  .volume-arc__link {
+    grid-template-columns: 1.65rem minmax(0, 1fr);
   }
-  .toc-part__num {
-    width: 1.95rem;
-    height: 1.95rem;
-    font-size: .95rem;
-  }
-  .toc-part__count {
-    display: none;
-  }
-  .toc-interlude-link {
-    flex-wrap: wrap;
-    gap: .45rem .6rem;
+  .volume-arc__span {
+    grid-column: 2;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .toc-part__chev,
-  .toc-ch-link__arrow {
+  .volume-arc__sum svg {
     transition: none;
   }
 }

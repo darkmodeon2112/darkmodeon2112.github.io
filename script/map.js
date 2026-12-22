@@ -66,32 +66,16 @@
         noteEn: 'A post-apocalyptic trilogy from the ashes of Gò Sen village to the Antarctic Gate.',
         children: [
           {
-            path: 'thesowerscycle/khuc-ca-hy-vong/',
+            path: 'thesowerscycle/khuc-ca-hy-vong/doc/',
             vi: 'Quyển I · Khúc Ca Hy Vọng', en: 'Volume I · Anthem of Hope',
-            noteVi: 'Mục lục 6 phần, 12 tập, 28 chương và 4 chương phụ - năm 2054.',
-            noteEn: 'Contents for 6 parts, 12 books, 28 chapters, and 4 interludes - 2054.',
-            children: [
-              {
-                path: 'thesowerscycle/khuc-ca-hy-vong/doc/',
-                vi: 'Đọc Khúc Ca Hy Vọng', en: 'Read Anthem of Hope',
-                noteVi: 'Mở trang bản thảo, đọc trọn 32 chương Quyển I.',
-                noteEn: 'Open the manuscript and read all 32 chapters of Volume I.'
-              }
-            ]
+            noteVi: 'Đọc trọn 32 chương (6 phần, 12 tập) - năm 2054, làng Gò Sen đến Nam Cực.',
+            noteEn: 'Read all 32 chapters (6 parts, 12 books) - 2054, Gò Sen village to Antarctica.'
           },
           {
-            path: 'thesowerscycle/khuc-ai-ca-cho-nhung-ke-vo-danh/',
+            path: 'thesowerscycle/khuc-ai-ca-cho-nhung-ke-vo-danh/doc/',
             vi: 'Quyển II · Khúc Ai Ca Cho Những Kẻ Vô Danh', en: 'Volume II · Threnody of the Nameless',
-            noteVi: 'Mục lục 5 phần, 14 tập, 34 chương - mười ba năm sau Cánh Cổng.',
-            noteEn: 'Contents for 5 parts, 14 books, and 34 chapters - thirteen years after the Gate.',
-            children: [
-              {
-                path: 'thesowerscycle/khuc-ai-ca-cho-nhung-ke-vo-danh/doc/',
-                vi: 'Đọc Khúc Ai Ca Cho Những Kẻ Vô Danh', en: 'Read Threnody of the Nameless',
-                noteVi: 'Mở trang bản thảo, đọc trọn 34 chương Quyển II.',
-                noteEn: 'Open the manuscript and read all 34 chapters of Volume II.'
-              }
-            ]
+            noteVi: 'Đọc trọn 34 chương (5 phần, 14 tập) - năm 2057–2079, mười ba năm sau Cánh Cổng.',
+            noteEn: 'Read all 34 chapters (5 parts, 14 books) - 2057–2079, thirteen years after the Gate.'
           }
         ]
       },
