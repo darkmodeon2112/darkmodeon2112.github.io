@@ -143,33 +143,6 @@
   padding-block-start: .85rem;
   border-block-start: 1px dashed var(--orn-hair, var(--color-rule));
 }
-.quick-chips {
-  display: flex;
-  flex-wrap: wrap;
-  gap: .45rem;
-}
-.quick-chip {
-  position: relative;
-  z-index: 2;
-  display: inline-flex;
-  align-items: center;
-  gap: .32rem;
-  min-height: 2.15rem;
-  padding: .3rem .78rem;
-  border-radius: var(--radius-pill);
-  border: 1px solid var(--color-rule);
-  background: color-mix(in srgb, var(--paper-tint) 46%, var(--paper-raised));
-  color: var(--color-ink);
-  font: 600 .74rem/1.3 var(--font-body);
-  text-decoration: none;
-  transition: color var(--dur-short) ease, border-color var(--dur-short) ease, background-color var(--dur-short) ease;
-}
-.quick-chip:hover {
-  color: var(--color-accent);
-  border-color: var(--color-accent-border);
-  background: var(--amber-soft-bg);
-}
-.quick-chip svg { width: .82rem; height: .82rem; flex: none; color: var(--color-accent); }
 
 .split-row__foot, .story-item__foot {
   display: flex;

@@ -25,7 +25,7 @@
 <link rel="stylesheet" href="../style/fonts.css?v=20261206-4">
 <link rel="stylesheet" href="../tokens.css?v=20261206-10">
 <link rel="stylesheet" href="../style/site.css?v=20261222-1">
-<link rel="stylesheet" href="../style/sowers.css?v=20261222-3">
+<link rel="stylesheet" href="../style/sowers.css?v=20261222-6">
 <link rel="stylesheet" href="../style/ornament.css?v=20261222-1">
 <link rel="stylesheet" href="../style/map.css?v=20261222-1">
 <script type="application/ld+json">
@@ -298,11 +298,18 @@
           if (!raw) return;
           var data = JSON.parse(raw);
           if (!data || typeof data.chapter !== 'number' || data.chapter < 1 || data.chapter > v.total) return;
+          var ch = Math.floor(data.chapter);
           v.el.hidden = false;
-          v.el.href = v.url + '#chuong-' + data.chapter;
-          v.el.textContent = en
-            ? ('Continue · Chapter ' + data.chapter + '/' + v.total)
-            : ('Đọc tiếp · Chương ' + data.chapter + '/' + v.total);
+          v.el.href = v.url + '#chuong-' + ch;
+          v.el.style.setProperty('--progress', (ch / v.total * 100).toFixed(1) + '%');
+          v.el.innerHTML =
+            '<span class="resume-mark" aria-hidden="true">' + ch + '</span>' +
+            '<span class="resume-text">' +
+              '<span class="resume-title">' + (en ? 'Continue reading' : 'Đọc tiếp') + '</span>' +
+              '<span class="resume-sub">' + (en ? 'Chapter ' + ch + ' of ' + v.total : 'Chương ' + ch + ' trên ' + v.total) + '</span>' +
+              '<span class="resume-track" aria-hidden="true"></span>' +
+            '</span>' +
+            '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>';
         } catch (e) {}
       });
     }
