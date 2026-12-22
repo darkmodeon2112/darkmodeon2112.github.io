@@ -39,6 +39,7 @@
   var retryBtn = document.getElementById('retryBtn');
 
   var chapterShell = document.getElementById('chapterShell');
+  var chapterCrumb = document.getElementById('chapterCrumb');
   var chapterKicker = document.getElementById('chapterKicker');
   var chapterHeading = document.getElementById('chapterHeading');
   var chapterContent = document.getElementById('chapterContent');
@@ -103,14 +104,37 @@
     var chapters = [];
     var currentChapter = null;
     var unitVi = cfg.unitLabelVi || 'Chương';
+    var hierarchical = cfg.hierarchical === true;
 
-    function startChapter(label, title) {
+    var currentPart = '';
+    var currentPartIdx = -1;
+    var partCount = 0;
+    var currentVolume = '';
+    var currentVolIdx = -1;
+    var volCount = 0;
+
+    function trimTrailingHr(ch) {
+      if (!ch || !ch.blocks) return;
+      while (ch.blocks.length && ch.blocks[ch.blocks.length - 1].type === 'hr') {
+        ch.blocks.pop();
+      }
+    }
+
+    function startChapter(label, title, meta) {
       currentChapter = {
         index: chapters.length,
         label: label || (unitVi + ' ' + (chapters.length + 1)),
         title: title || '',
         blocks: []
       };
+      if (meta) {
+        currentChapter.part = meta.part || '';
+        currentChapter.partIdx = typeof meta.partIdx === 'number' ? meta.partIdx : -1;
+        currentChapter.volume = meta.volume || '';
+        currentChapter.volIdx = typeof meta.volIdx === 'number' ? meta.volIdx : -1;
+        currentChapter.isInterlude = !!meta.isInterlude;
+        currentChapter.chapterNum = meta.chapterNum;
+      }
       chapters.push(currentChapter);
       return currentChapter;
     }
@@ -123,7 +147,63 @@
         return;
       }
 
-      if (/^##\s+/.test(trimmed)) {
+      if (hierarchical) {
+        if (/^####\s+/.test(trimmed)) {
+          trimTrailingHr(currentChapter);
+          var chHeading = trimmed.replace(/^####\s+/, '').trim();
+          var interludeMatch = chHeading.match(/^(Chương\s+phụ)\s*:\s*(.+)$/i);
+          var numMatch = chHeading.match(/^(Chương\s+(\d+))\s*:\s*(.+)$/i);
+          var isInterlude = !!interludeMatch;
+          var chNum = isInterlude ? null : (numMatch ? parseInt(numMatch[2], 10) : chapters.length + 1);
+          var chLabel = isInterlude ? interludeMatch[1] : (numMatch ? numMatch[1] : (unitVi + ' ' + (chapters.length + 1)));
+          var chTitle = isInterlude ? interludeMatch[2].trim() : (numMatch ? numMatch[3].trim() : chHeading);
+          startChapter(chLabel, chTitle, {
+            part: currentPart,
+            partIdx: currentPartIdx,
+            volume: isInterlude ? '' : currentVolume,
+            volIdx: isInterlude ? -1 : currentVolIdx,
+            isInterlude: isInterlude,
+            chapterNum: chNum
+          });
+          return;
+        }
+
+        if (/^###\s+/.test(trimmed)) {
+          var h3Text = trimmed.replace(/^###\s+/, '').trim();
+          if (/^Tập\b/i.test(h3Text) || !currentChapter) {
+            trimTrailingHr(currentChapter);
+            currentVolume = h3Text;
+            currentVolIdx = volCount++;
+            return;
+          }
+          currentChapter.blocks.push({
+            type: 'subheading',
+            text: h3Text
+          });
+          return;
+        }
+
+        if (/^##\s+/.test(trimmed)) {
+          var h2Text = trimmed.replace(/^##\s+/, '').trim();
+          if (/^Phần\b/i.test(h2Text)) {
+            trimTrailingHr(currentChapter);
+            currentPart = h2Text;
+            currentPartIdx = partCount++;
+            currentVolume = '';
+            currentVolIdx = -1;
+            currentChapter = null;
+            return;
+          }
+          if (currentChapter) {
+            trimTrailingHr(currentChapter);
+            currentChapter.blocks.push({
+              type: 'bookEnd',
+              text: h2Text
+            });
+          }
+          return;
+        }
+      } else if (/^##\s+/.test(trimmed)) {
         var headingText = trimmed.replace(/^##\s+/, '').trim();
         var match = headingText.match(/^(Chương\s+\d+|Phần\s+[IVXLC\d]+)\s*:\s*(.+)$/i);
         startChapter(
@@ -137,7 +217,7 @@
         return;
       }
 
-      if (/^(-{3,}|\*{3,})$/.test(trimmed)) {
+      if (/^(-{3,}|\*{3,}|\*\s+\*\s+\*)$/.test(trimmed)) {
         if (cfg.splitOnRule) {
           if (currentChapter && currentChapter.blocks.length) {
             currentChapter = null;
@@ -145,7 +225,10 @@
           return;
         }
         if (currentChapter) {
-          currentChapter.blocks.push({ type: 'hr' });
+          currentChapter.blocks.push({
+            type: 'hr',
+            sceneBreak: hierarchical || /^\*\s+\*\s+\*$/.test(trimmed)
+          });
         }
         return;
       }
@@ -166,7 +249,7 @@
         return;
       }
 
-      if (/^###\s+/.test(trimmed)) {
+      if (!hierarchical && /^###\s+/.test(trimmed)) {
         currentChapter.blocks.push({
           type: 'subheading',
           text: trimmed.replace(/^###\s+/, '').trim()
@@ -174,8 +257,29 @@
         return;
       }
 
+      if (hierarchical && /^\*\*Hết\s+Phần\b[^*\n]*\*\*$/i.test(trimmed)) {
+        trimTrailingHr(currentChapter);
+        currentChapter.blocks.push({
+          type: 'partEnd',
+          text: trimmed.slice(2, -2).trim()
+        });
+        return;
+      }
+
+      if (hierarchical && /^\*[^*\n]+\*$/.test(trimmed) && !/^\*HẾT\*$/i.test(trimmed)) {
+        currentChapter.blocks.push({
+          type: 'note',
+          text: trimmed.slice(1, -1).trim()
+        });
+        return;
+      }
+
       currentChapter.blocks.push({ type: 'paragraph', text: trimmed });
     });
+
+    if (hierarchical) {
+      trimTrailingHr(currentChapter);
+    }
 
     return {
       bookTitle: bookTitle,
@@ -209,13 +313,14 @@
   function renderBlocksToHtml(blocks, isLastChapter, lang) {
     var dropcapApplied = false;
     var hasEndMark = false;
+    var hasBookEnd = false;
     var colophon = lang === 'en' ? (cfg.colophonEn || cfg.colophonVi || '') : (cfg.colophonVi || '');
     var endText = lang === 'en' ? '- The End -' : '- Hết -';
 
     var html = blocks
       .map(function (block) {
         if (block.type === 'hr') {
-          return '<hr>';
+          return block.sceneBreak ? '<hr class="scene-break">' : '<hr>';
         }
         if (block.type === 'subheading') {
           return '<h3>' + formatInline(block.text) + '</h3>';
@@ -223,6 +328,17 @@
         if (block.type === 'quote') {
           var inner = block.lines.map(formatInline).join('<br>');
           return '<blockquote><p>' + inner + '</p></blockquote>';
+        }
+        if (block.type === 'note') {
+          return '<p class="story-note"><em>' + formatInline(block.text) + '</em></p>';
+        }
+        if (block.type === 'partEnd') {
+          return '<p class="story-part-end">' + formatInline(block.text) + '</p>';
+        }
+        if (block.type === 'bookEnd') {
+          hasBookEnd = true;
+          hasEndMark = true;
+          return '<p class="story-book-end">' + formatInline(block.text) + '</p>';
         }
         if (/^\*HẾT\*$/i.test(block.text)) {
           hasEndMark = true;
@@ -243,7 +359,9 @@
       })
       .join('\n');
 
-    if (isLastChapter && !hasEndMark && (cfg.appendEndMark || colophon)) {
+    if (isLastChapter && hasBookEnd && colophon) {
+      html += '\n<p class="story-colophon">' + colophon + '</p>';
+    } else if (isLastChapter && !hasEndMark && (cfg.appendEndMark || colophon)) {
       html += '\n<p class="story-the-end">' + endText + '</p>';
       if (colophon) {
         html += '\n<p class="story-colophon">' + colophon + '</p>';
@@ -432,6 +550,31 @@
     return unitInfo('vi').label + ' ' + toRoman(idx + 1);
   }
 
+  function resolvePartLabel(partIdx, fallbackVi, lang) {
+    if (lang === 'en' && cfg.tocPartsEn) {
+      if (Array.isArray(cfg.tocPartsEn) && cfg.tocPartsEn[partIdx]) return cfg.tocPartsEn[partIdx];
+      if (!Array.isArray(cfg.tocPartsEn) && cfg.tocPartsEn[fallbackVi]) return cfg.tocPartsEn[fallbackVi];
+    }
+    return fallbackVi || '';
+  }
+
+  function resolveVolLabel(volIdx, fallbackVi, lang) {
+    if (lang === 'en' && cfg.tocVolsEn) {
+      if (Array.isArray(cfg.tocVolsEn) && cfg.tocVolsEn[volIdx]) return cfg.tocVolsEn[volIdx];
+      if (!Array.isArray(cfg.tocVolsEn) && cfg.tocVolsEn[fallbackVi]) return cfg.tocVolsEn[fallbackVi];
+    }
+    return fallbackVi || '';
+  }
+
+  function formatChapterNum(ch, idx, lang) {
+    if (cfg.hierarchical === true) {
+      if (ch.isInterlude) return lang === 'en' ? 'Int.' : 'Phụ';
+      var n = typeof ch.chapterNum === 'number' ? ch.chapterNum : (idx + 1);
+      return (n < 10 ? '0' : '') + n;
+    }
+    return toRoman(idx + 1) + '.';
+  }
+
   function updateDrawerLabels(lang) {
     if (!drawerChapterList) return;
     var u = unitInfo(lang);
@@ -442,11 +585,42 @@
       if (!ch) return;
       var nameEl = btn.querySelector('.drawer-chapter-btn__name');
       if (nameEl) nameEl.textContent = drawerItemTitle(ch, idx, lang);
+      if (cfg.hierarchical === true && ch.isInterlude) {
+        var numEl = btn.querySelector('.drawer-chapter-btn__num');
+        if (numEl) numEl.textContent = formatChapterNum(ch, idx, lang);
+      }
     });
+    if (cfg.hierarchical === true) {
+      drawerChapterList.querySelectorAll('.drawer-part-head[data-part-idx]').forEach(function (el) {
+        var pIdx = parseInt(el.getAttribute('data-part-idx'), 10);
+        var viText = el.getAttribute('data-part-vi') || '';
+        el.textContent = resolvePartLabel(pIdx, viText, lang);
+      });
+      drawerChapterList.querySelectorAll('.drawer-vol-head[data-vol-idx]').forEach(function (el) {
+        var vIdx = parseInt(el.getAttribute('data-vol-idx'), 10);
+        var viText = el.getAttribute('data-vol-vi') || '';
+        el.textContent = resolveVolLabel(vIdx, viText, lang);
+      });
+    }
     if (drawerCountLabel) {
-      drawerCountLabel.textContent = lang === 'en'
-        ? (state.chapters.length + ' ' + u.plural)
-        : ('Danh sách (' + state.chapters.length + ' ' + u.plural + ')');
+      if (cfg.hierarchical === true) {
+        var interludeCount = 0;
+        state.chapters.forEach(function (c) { if (c.isInterlude) interludeCount++; });
+        var mainCount = state.chapters.length - interludeCount;
+        if (interludeCount > 0) {
+          drawerCountLabel.textContent = lang === 'en'
+            ? (mainCount + ' chapters · ' + interludeCount + ' interludes')
+            : (mainCount + ' chương · ' + interludeCount + ' chương phụ');
+        } else {
+          drawerCountLabel.textContent = lang === 'en'
+            ? (mainCount + ' ' + u.plural)
+            : ('Danh sách (' + mainCount + ' ' + u.plural + ')');
+        }
+      } else {
+        drawerCountLabel.textContent = lang === 'en'
+          ? (state.chapters.length + ' ' + u.plural)
+          : ('Danh sách (' + state.chapters.length + ' ' + u.plural + ')');
+      }
     }
   }
 
@@ -455,17 +629,44 @@
     drawerChapterList.innerHTML = '';
     var frag = document.createDocumentFragment();
     var lang = langNow();
+    var hierarchical = cfg.hierarchical === true;
+    var lastPartIdx = -2;
+    var lastVolIdx = -2;
 
     state.chapters.forEach(function (ch, idx) {
+      if (hierarchical) {
+        if (ch.part && ch.partIdx !== lastPartIdx) {
+          lastPartIdx = ch.partIdx;
+          lastVolIdx = -2;
+          var partLi = document.createElement('li');
+          partLi.className = 'drawer-part-head';
+          partLi.setAttribute('role', 'presentation');
+          partLi.setAttribute('data-part-idx', String(ch.partIdx));
+          partLi.setAttribute('data-part-vi', ch.part);
+          partLi.textContent = resolvePartLabel(ch.partIdx, ch.part, lang);
+          frag.appendChild(partLi);
+        }
+        if (!ch.isInterlude && ch.volume && ch.volIdx !== lastVolIdx) {
+          lastVolIdx = ch.volIdx;
+          var volLi = document.createElement('li');
+          volLi.className = 'drawer-vol-head';
+          volLi.setAttribute('role', 'presentation');
+          volLi.setAttribute('data-vol-idx', String(ch.volIdx));
+          volLi.setAttribute('data-vol-vi', ch.volume);
+          volLi.textContent = resolveVolLabel(ch.volIdx, ch.volume, lang);
+          frag.appendChild(volLi);
+        }
+      }
+
       var li = document.createElement('li');
       var btn = document.createElement('button');
       btn.type = 'button';
-      btn.className = 'drawer-chapter-btn';
+      btn.className = 'drawer-chapter-btn' + (hierarchical && ch.isInterlude ? ' drawer-chapter-btn--interlude' : '');
       btn.setAttribute('data-chapter-idx', String(idx));
 
       var numSpan = document.createElement('span');
       numSpan.className = 'drawer-chapter-btn__num';
-      numSpan.textContent = toRoman(idx + 1) + '.';
+      numSpan.textContent = formatChapterNum(ch, idx, lang);
 
       var nameSpan = document.createElement('span');
       nameSpan.className = 'drawer-chapter-btn__name';
@@ -508,8 +709,9 @@
 
   function syncDrawerActive() {
     if (!drawerChapterList) return;
-    var items = drawerChapterList.querySelectorAll('.drawer-chapter-btn');
-    items.forEach(function (btn, idx) {
+    var items = drawerChapterList.querySelectorAll('.drawer-chapter-btn[data-chapter-idx]');
+    items.forEach(function (btn) {
+      var idx = parseInt(btn.getAttribute('data-chapter-idx'), 10);
       var active = idx === state.currentIdx;
       btn.classList.toggle('is-active', active);
       if (active) btn.setAttribute('aria-current', 'page');
@@ -537,6 +739,40 @@
     var total = state.chapters.length;
     var readMins = estimateMinutes(ch.blocks);
     var u = unitInfo(lang);
+    var bookLabel = lang === 'en' ? (cfg.defaultTitleEn || cfg.defaultTitle) : cfg.defaultTitle;
+
+    if (cfg.hierarchical === true) {
+      if (chapterCrumb) {
+        var partLabel = ch.part ? resolvePartLabel(ch.partIdx, ch.part, lang) : '';
+        var volLabel = (!ch.isInterlude && ch.volume) ? resolveVolLabel(ch.volIdx, ch.volume, lang) : '';
+        if (partLabel || volLabel) {
+          chapterCrumb.hidden = false;
+          chapterCrumb.innerHTML =
+            (partLabel ? '<span class="chapter-head__part">' + escapeHtml(partLabel) + '</span>' : '') +
+            (partLabel && volLabel ? '<span class="chapter-head__sep" aria-hidden="true">·</span>' : '') +
+            (volLabel ? '<span class="chapter-head__vol">' + escapeHtml(volLabel) + '</span>' : '');
+        } else {
+          chapterCrumb.hidden = true;
+          chapterCrumb.textContent = '';
+        }
+      }
+
+      var unitHead = ch.isInterlude
+        ? (lang === 'en' ? 'Interlude' : 'Chương phụ')
+        : ((lang === 'en' ? 'Chapter ' : 'Chương ') + (typeof ch.chapterNum === 'number' ? ch.chapterNum : (safeIdx + 1)));
+      var displayTitle = drawerItemTitle(ch, safeIdx, lang);
+
+      chapterKicker.textContent = lang === 'en'
+        ? (unitHead + ' · ' + (safeIdx + 1) + ' / ' + total + ' · ~' + readMins + ' min read')
+        : (unitHead + ' · ' + (safeIdx + 1) + ' / ' + total + ' · ~' + readMins + ' phút đọc');
+      chapterHeading.textContent = displayTitle;
+
+      chapterContent.innerHTML = renderBlocksToHtml(ch.blocks, safeIdx === total - 1, lang);
+      updateNavButtonsText(lang);
+      document.title = unitHead + ': ' + displayTitle + ' - ' + bookLabel;
+      return;
+    }
+
     var roman = toRoman(safeIdx + 1);
 
     if (ch.title) {
@@ -554,7 +790,6 @@
     chapterContent.innerHTML = renderBlocksToHtml(ch.blocks, safeIdx === total - 1, lang);
     updateNavButtonsText(lang);
 
-    var bookLabel = lang === 'en' ? (cfg.defaultTitleEn || cfg.defaultTitle) : cfg.defaultTitle;
     var partHeading = ch.title ? (u.label + ' ' + roman + ': ' + ch.title) : (u.label + ' ' + roman);
     document.title = partHeading + ' - ' + bookLabel;
   }

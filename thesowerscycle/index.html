@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<script src="../script/appearance.js?v=20261222-1"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Vòng Tuần Hoàn Người Gieo Hạt - Nguyễn Duy Anh</title>
+<meta name="description" content="Vòng Tuần Hoàn Người Gieo Hạt — bộ ba tiểu thuyết hậu tận thế của Nguyễn Duy Anh. Quyển I: Khúc Ca Hy Vọng và Quyển II: Khúc Ai Ca Cho Những Kẻ Vô Danh đã hoàn thành; Quyển III đang để ngỏ.">
+<link rel="canonical" href="https://darkmodeon2112.github.io/thesowerscycle/">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Nguyễn Duy Anh">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="Vòng Tuần Hoàn Người Gieo Hạt - Nguyễn Duy Anh">
+<meta property="og:description" content="Vòng Tuần Hoàn Người Gieo Hạt — bộ ba tiểu thuyết hậu tận thế của Nguyễn Duy Anh. Quyển I: Khúc Ca Hy Vọng và Quyển II: Khúc Ai Ca Cho Những Kẻ Vô Danh đã hoàn thành; Quyển III đang để ngỏ.">
+<meta property="og:url" content="https://darkmodeon2112.github.io/thesowerscycle/">
+<meta property="og:image" content="https://darkmodeon2112.github.io/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Vòng Tuần Hoàn Người Gieo Hạt - Nguyễn Duy Anh">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../style/fonts.css?v=20261206-4">
+<link rel="stylesheet" href="../tokens.css?v=20261206-10">
+<link rel="stylesheet" href="../style/site.css?v=20261222-1">
+<link rel="stylesheet" href="../style/sowers.css?v=20261222-2">
+<link rel="stylesheet" href="../style/ornament.css?v=20261222-1">
+<link rel="stylesheet" href="../style/map.css?v=20261222-1">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BookSeries",
+  "name": "Vòng Tuần Hoàn Người Gieo Hạt",
+  "alternateName": "The Sower's Cycle",
+  "url": "https://darkmodeon2112.github.io/thesowerscycle/",
+  "inLanguage": ["vi", "en"],
+  "description": "Bộ ba tiểu thuyết hậu tận thế của Nguyễn Duy Anh, nối từ tro tàn năm 2054 ở làng Gò Sen đến mười ba năm lặng lẽ sau Cánh Cổng Nam Cực.",
+  "author": {
+    "@type": "Person",
+    "name": "Nguyễn Duy Anh",
+    "url": "https://darkmodeon2112.github.io/tac-gia/"
+  },
+  "hasPart": [
+    {
+      "@type": "Book",
+      "position": 1,
+      "name": "Khúc Ca Hy Vọng",
+      "alternateName": "Anthem of Hope",
+      "url": "https://darkmodeon2112.github.io/thesowerscycle/khuc-ca-hy-vong/"
+    },
+    {
+      "@type": "Book",
+      "position": 2,
+      "name": "Khúc Ai Ca Cho Những Kẻ Vô Danh",
+      "alternateName": "Threnody of the Nameless",
+      "url": "https://darkmodeon2112.github.io/thesowerscycle/khuc-ai-ca-cho-nhung-ke-vo-danh/"
+    }
+  ]
+}
+</script>
+</head>
+<body class="page-sub page-sowers">
+
+<a class="skip-link" href="#main" data-i18n data-vi="Đến nội dung" data-en="Skip to content">Đến nội dung</a>
+
+<header class="mast">
+  <div class="mast-dock" id="settingsMenu">
+    <div class="mast-pill mast-pill--sub">
+      <p class="mast-name" data-i18n data-vi="Vòng Tuần Hoàn Người Gieo Hạt" data-en="The Sower’s Cycle">Vòng Tuần Hoàn Người Gieo Hạt</p>
+      <button class="map-btn" type="button" id="mapToggleBtn" aria-expanded="false" aria-controls="mapDrawer" aria-haspopup="dialog">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.2"/><path class="map-needle" d="M16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88z"/></svg>
+        <span class="map-btn__label" data-i18n data-vi="Bản đồ" data-en="Map">Bản đồ</span>
+      </button>
+      <div class="mast-tools" id="mastTools">
+        <button class="menu-toggle" type="button" id="settingsMenuToggle" aria-label="Hiển thị" data-aria-vi="Hiển thị" data-aria-en="Display" aria-expanded="false" aria-controls="settingsPopover">
+          <span class="type-mark" aria-hidden="true">Aa</span><span data-i18n data-vi="Hiển thị" data-en="Display">Hiển thị</span>
+        </button>
+      </div>
+    </div>
+    <div class="settings-popover" id="settingsPopover">
+      <div class="settings-group">
+        <p class="settings-group-label" id="paperLabel" data-i18n data-vi="Chế độ nền" data-en="Page color">Chế độ nền</p>
+        <div class="theme-switcher" id="themeSwitcher" role="group" aria-labelledby="paperLabel">
+          <button class="theme-btn active" type="button" data-theme-choice="light" aria-pressed="true">
+            <span class="paper-swatch" aria-hidden="true"></span><span data-i18n data-vi="Sáng" data-en="Light">Sáng</span>
+          </button>
+          <button class="theme-btn" type="button" data-theme-choice="sepia" aria-pressed="false">
+            <span class="paper-swatch" aria-hidden="true"></span><span data-i18n data-vi="Sepia" data-en="Sepia">Sepia</span>
+          </button>
+          <button class="theme-btn" type="button" data-theme-choice="dark" aria-pressed="false">
+            <span class="paper-swatch" aria-hidden="true"></span><span data-i18n data-vi="Tối" data-en="Dark">Tối</span>
+          </button>
+        </div>
+      </div>
+      <div class="settings-divider" role="separator"></div>
+      <div class="settings-group">
+        <p class="settings-group-label" id="fontSizeLabel" data-i18n data-vi="Cỡ chữ" data-en="Text size">Cỡ chữ</p>
+        <div class="font-control" role="group" aria-labelledby="fontSizeLabel">
+          <button class="font-step" type="button" id="fontDecBtn" aria-label="Giảm cỡ chữ" data-aria-vi="Giảm cỡ chữ" data-aria-en="Decrease text size">A−</button>
+          <span class="font-control__val" id="fontSizeVal" aria-live="polite" aria-atomic="true">18px</span>
+          <button class="font-step" type="button" id="fontIncBtn" aria-label="Tăng cỡ chữ" data-aria-vi="Tăng cỡ chữ" data-aria-en="Increase text size">A+</button>
+        </div>
+      </div>
+      <div class="settings-divider" role="separator"></div>
+      <div class="settings-group">
+        <p class="settings-group-label" data-i18n data-vi="Ngôn ngữ" data-en="Language">Ngôn ngữ</p>
+        <div class="language-switcher" id="languageSwitcher" role="group" aria-label="Ngôn ngữ / Language">
+          <button class="lang-btn active" type="button" data-lang="vi" aria-pressed="true">VI</button>
+          <button class="lang-btn" type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+
+  <section class="sower-hero" aria-labelledby="pageTitle">
+    <img class="sower-emblem" src="../assets/sowers-cycle.svg" width="400" height="400" fetchpriority="high" alt="Biểu tượng đôi cánh và đóa sen của Vòng Tuần Hoàn Người Gieo Hạt" data-alt-vi="Biểu tượng đôi cánh và đóa sen của Vòng Tuần Hoàn Người Gieo Hạt" data-alt-en="Wings and lotus emblem of The Sower's Cycle">
+    <p class="eyebrow" data-i18n data-vi="Bộ ba tiểu thuyết · Hậu tận thế" data-en="Trilogy · Post-Apocalyptic Fiction">Bộ ba tiểu thuyết · Hậu tận thế</p>
+    <h1 id="pageTitle" data-i18n data-vi="Vòng Tuần Hoàn Người Gieo Hạt" data-en="The Sower’s Cycle">Vòng Tuần Hoàn Người Gieo Hạt</h1>
+    <p class="sower-tagline" data-i18n data-vi="Một bản trường ca về những hạt giống gieo xuống tro tàn và những con người ở lại giữ tên" data-en="A saga of seeds cast into ashes and the quiet souls who stayed to keep the names">Một bản trường ca về những hạt giống gieo xuống tro tàn và những con người ở lại giữ tên</p>
+    <blockquote class="sower-quote" data-i18n data-vi="“Mỗi quyển sách là một mùa gieo hạt.”" data-en="“Each volume is a season of sowing.”">“Mỗi quyển sách là một mùa gieo hạt.”</blockquote>
+    <ul class="sower-meta-strip" aria-label="Tiến độ bộ ba" data-aria-vi="Tiến độ bộ ba" data-aria-en="Trilogy status">
+      <li class="sower-pill"><span class="sower-pill__dot" aria-hidden="true"></span><span data-i18n data-vi="Quyển I &amp; II: Hoàn thành (~188.000 chữ)" data-en="Volumes I &amp; II: Complete (~188,000 words)">Quyển I &amp; II: Hoàn thành (~188.000 chữ)</span></li>
+      <li class="sower-pill"><span class="sower-pill__dot sower-pill__dot--gold" aria-hidden="true"></span><span data-i18n data-vi="66 chương đọc trực tiếp" data-en="66 chapters ready to read">66 chương đọc trực tiếp</span></li>
+      <li class="sower-pill"><span class="sower-pill__dot sower-pill__dot--seed" aria-hidden="true"></span><span data-i18n data-vi="Quyển III: Đang để ngỏ" data-en="Volume III: Left open">Quyển III: Đang để ngỏ</span></li>
+    </ul>
+    <div class="book-ornament" aria-hidden="true"><span></span></div>
+  </section>
+
+  <section class="section" id="nhipcau" aria-labelledby="bridgeHeading">
+    <div class="sower-bridge">
+      <p class="eyebrow" data-i18n data-vi="Đôi dòng trước khi bước vào" data-en="A note before entering">Đôi dòng trước khi bước vào</p>
+      <h2 class="sower-bridge__title" id="bridgeHeading" data-i18n data-vi="Từ khúc ca giữa tro tàn đến khúc ai ca trong sổ trực" data-en="From an anthem in the ashes to a threnody in the ledger">Từ khúc ca giữa tro tàn đến khúc ai ca trong sổ trực</h2>
+      <div class="sower-bridge__body">
+        <p data-i18n data-vi="Hai quyển sách đầu tiên của Vòng Tuần Hoàn Người Gieo Hạt nối liền nhau trên cùng một trục thời gian, nhưng vang lên bằng hai giọng điệu khác hẳn. Quyển I mở ra năm 2054 giữa lửa khói làng Gò Sen với nhịp điệu sử thi ấm sáng — nơi một cô gái trẻ tin rằng hy vọng là thứ có thể giữ bằng đôi tay trần, ngay cả khi hành trình đưa cô tới rìa băng Nam Cực." data-en="The first two volumes of The Sower’s Cycle stand upon the same timeline yet speak in two markedly different registers. Volume I opens in 2054 amid the smoke of Gò Sen village with a warm, mythic pulse — where a young woman trusts that hope can be held in bare hands, even as the road carries her to the ice rim of Antarctica.">Hai quyển sách đầu tiên của Vòng Tuần Hoàn Người Gieo Hạt nối liền nhau trên cùng một trục thời gian, nhưng vang lên bằng hai giọng điệu khác hẳn. Quyển I mở ra năm 2054 giữa lửa khói làng Gò Sen với nhịp điệu sử thi ấm sáng — nơi một cô gái trẻ tin rằng hy vọng là thứ có thể giữ bằng đôi tay trần, ngay cả khi hành trình đưa cô tới rìa băng Nam Cực.</p>
+        <p data-i18n data-vi="Đến Quyển II (2058–2079), ánh sáng ấy lắng xuống thành màu mực lạnh của biên bản, sổ trực và những khoảng trống bị bỏ lại bên lề. Chiến tranh không còn mang gương mặt anh hùng, chỉ còn những con người bình thường cố đo đạc, ghi chép và tìm một ranh giới cho thứ không thuộc về loài người — trước khi Quyển III khép lại vòng tuần hoàn." data-en="By Volume II (2058–2079), that light settles into the cool ink of field logs, duty ledgers, and blank margins. War no longer wears a heroic face; only ordinary people remain, measuring, recording, and searching for a boundary around something not human — before Volume III closes the cycle.">Đến Quyển II (2058–2079), ánh sáng ấy lắng xuống thành màu mực lạnh của biên bản, sổ trực và những khoảng trống bị bỏ lại bên lề. Chiến tranh không còn mang gương mặt anh hùng, chỉ còn những con người bình thường cố đo đạc, ghi chép và tìm một ranh giới cho thứ không thuộc về loài người — trước khi Quyển III khép lại vòng tuần hoàn.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="cacquyen" aria-labelledby="volumesHeading">
+    <div class="section-head">
+      <p class="eyebrow" data-i18n data-vi="Ba mùa gieo hạt" data-en="Three seasons of sowing">Ba mùa gieo hạt</p>
+      <h2 id="volumesHeading" data-i18n data-vi="Chọn một quyển để bắt đầu" data-en="Choose a volume to begin">Chọn một quyển để bắt đầu</h2>
+    </div>
+
+    <div class="volume-stack">
+      <article class="volume-card volume-card--featured" aria-labelledby="vol1Title">
+        <span class="volume-card__num" aria-hidden="true">I</span>
+        <div class="volume-card__body">
+          <div class="volume-card__top">
+            <h3 class="volume-card__title" id="vol1Title"><a href="./khuc-ca-hy-vong/" data-i18n data-vi="Khúc Ca Hy Vọng" data-en="Anthem of Hope">Khúc Ca Hy Vọng</a></h3>
+            <span class="volume-status" data-i18n data-vi="Hoàn thành" data-en="Completed">Hoàn thành</span>
+          </div>
+          <p class="volume-card__era" data-i18n data-vi="Năm 2054 · Làng Gò Sen — Nam Cực" data-en="2054 · Gò Sen Village — Antarctica">Năm 2054 · Làng Gò Sen — Nam Cực</p>
+          <p class="volume-card__blurb" data-i18n data-vi="Giữa tro tàn sau ba làn sóng chiến tranh, Mai — một cô gái lớn lên ở làng Gò Sen — cứu sống một người lính mang theo bí mật có thể đổi chiều vận mệnh nhân loại. Từ thung lũng lặng tiếng đến vành đai băng giá phương Nam, đây là câu chuyện về hy vọng nảy mầm giữa đổ nát và cái giá để giữ cho ánh sáng ấy không bao giờ tắt." data-en="Amid the ruins left by three waves of war, Mai — a girl raised in Gò Sen village — saves a soldier carrying a secret that could turn the fate of humanity. From a silent valley to the frozen southern rim, this is a story of hope taking root in wreckage and the price of keeping that light from going out.">Giữa tro tàn sau ba làn sóng chiến tranh, Mai — một cô gái lớn lên ở làng Gò Sen — cứu sống một người lính mang theo bí mật có thể đổi chiều vận mệnh nhân loại. Từ thung lũng lặng tiếng đến vành đai băng giá phương Nam, đây là câu chuyện về hy vọng nảy mầm giữa đổ nát và cái giá để giữ cho ánh sáng ấy không bao giờ tắt.</p>
+          <p class="volume-card__meta" data-i18n data-vi="6 Phần · 12 Tập · 28 Chương · 4 Chương phụ · ~67.000 chữ" data-en="6 Parts · 12 Books · 28 Chapters · 4 Interludes · ~67,000 words">6 Phần · 12 Tập · 28 Chương · 4 Chương phụ · ~67.000 chữ</p>
+          <div class="volume-card__actions">
+            <a class="cta-button" href="./khuc-ca-hy-vong/doc/">
+              <span data-i18n data-vi="Bắt đầu đọc" data-en="Start reading">Bắt đầu đọc</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="book-link" href="./khuc-ca-hy-vong/">
+              <span data-i18n data-vi="Xem mục lục (32 chương)" data-en="View contents (32 chapters)">Xem mục lục (32 chương)</span>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <article class="volume-card volume-card--featured" aria-labelledby="vol2Title">
+        <span class="volume-card__num" aria-hidden="true">II</span>
+        <div class="volume-card__body">
+          <div class="volume-card__top">
+            <h3 class="volume-card__title" id="vol2Title"><a href="./khuc-ai-ca-cho-nhung-ke-vo-danh/" data-i18n data-vi="Khúc Ai Ca Cho Những Kẻ Vô Danh" data-en="Threnody of the Nameless">Khúc Ai Ca Cho Những Kẻ Vô Danh</a></h3>
+            <span class="volume-status" data-i18n data-vi="Hoàn thành" data-en="Completed">Hoàn thành</span>
+          </div>
+          <p class="volume-card__era" data-i18n data-vi="Năm 2058–2079 · Miền Trung Việt Nam — Cánh Cổng Nam Cực" data-en="2058–2079 · Central Vietnam — The Antarctic Gate">Năm 2058–2079 · Miền Trung Việt Nam — Cánh Cổng Nam Cực</p>
+          <p class="volume-card__blurb" data-i18n data-vi="Năm 2058, một làn sóng có tổ chức vượt Cánh Cổng ở Nam Cực. Mười ba năm sau đó, Elin ở lại miền Trung Việt Nam với những trang sổ ghi chép, một hội đồng mười bảy ghế biểu quyết giao thức không có điều kiện chấm dứt, và không ai phân biệt nổi kẻ tới xâm lược với kẻ đang chạy trốn." data-en="In 2058 an organised wave crossed the Gate in Antarctica. Over the thirteen years that follow, Elin stays in central Vietnam with her field notebooks, a seventeen-seat council votes through a protocol with no condition for ending, and no one can produce the boundary that tells an invader from someone running away.">Năm 2058, một làn sóng có tổ chức vượt Cánh Cổng ở Nam Cực. Mười ba năm sau đó, Elin ở lại miền Trung Việt Nam với những trang sổ ghi chép, một hội đồng mười bảy ghế biểu quyết giao thức không có điều kiện chấm dứt, và không ai phân biệt nổi kẻ tới xâm lược với kẻ đang chạy trốn.</p>
+          <p class="volume-card__meta" data-i18n data-vi="5 Phần · 14 Tập · 34 Chương · ~121.000 chữ" data-en="5 Parts · 14 Books · 34 Chapters · ~121,000 words">5 Phần · 14 Tập · 34 Chương · ~121.000 chữ</p>
+          <div class="volume-card__actions">
+            <a class="cta-button" href="./khuc-ai-ca-cho-nhung-ke-vo-danh/doc/">
+              <span data-i18n data-vi="Bắt đầu đọc" data-en="Start reading">Bắt đầu đọc</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="book-link" href="./khuc-ai-ca-cho-nhung-ke-vo-danh/">
+              <span data-i18n data-vi="Xem mục lục (34 chương)" data-en="View contents (34 chapters)">Xem mục lục (34 chương)</span>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <article class="volume-card volume-card--seed" aria-labelledby="vol3Title">
+        <span class="volume-card__num" aria-hidden="true">III</span>
+        <div class="volume-card__body">
+          <div class="volume-card__top">
+            <h3 class="volume-card__title" id="vol3Title" data-i18n data-vi="Quyển III — Đang để ngỏ" data-en="Volume III — Left Open">Quyển III — Đang để ngỏ</h3>
+            <span class="volume-status volume-status--seed" data-i18n data-vi="Hạt giống chờ mùa" data-en="Seed awaiting its season">Hạt giống chờ mùa</span>
+          </div>
+          <p class="volume-card__blurb" data-i18n data-vi="Chương cuối của Vòng Tuần Hoàn Người Gieo Hạt vẫn còn là một hạt giống lặng lẽ nằm dưới lớp đất mùa đông, chờ đến ngày đủ gió và ánh sáng để nảy mầm." data-en="The final chapter of The Sower’s Cycle still rests as a quiet seed beneath winter soil, waiting for its season of wind and light to sprout.">Chương cuối của Vòng Tuần Hoàn Người Gieo Hạt vẫn còn là một hạt giống lặng lẽ nằm dưới lớp đất mùa đông, chờ đến ngày đủ gió và ánh sáng để nảy mầm.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <footer class="foot-letter">
+    <p class="foot-letter__close">
+      <span data-i18n data-vi="Mỗi trang chữ là một hạt giống gieo vào thời gian. Cảm ơn người lữ hành đã ghé qua khu vườn này." data-en="Every page is a seed sown into time. Thank you, traveler, for pausing within this garden.">Mỗi trang chữ là một hạt giống gieo vào thời gian. Cảm ơn người lữ hành đã ghé qua khu vườn này.</span>
+      <span class="foot-letter__sign" data-i18n data-vi="- Nguyễn Duy Anh" data-en="- Nguyen Duy Anh">- Nguyễn Duy Anh</span>
+    </p>
+    <div class="foot-letter__copyright" data-i18n data-vi="© 2026 Nguyễn Duy Anh. Bản quyền tác phẩm và âm nhạc thuộc về tác giả." data-en="© 2026 Nguyen Duy Anh. All literary works and music copyright belong to the author.">
+      © 2026 Nguyễn Duy Anh. Bản quyền tác phẩm và âm nhạc thuộc về tác giả.
+    </div>
+  </footer>
+
+</main>
+
+<script>
+  window.SITE_PAGE = {
+    titleVi: 'Vòng Tuần Hoàn Người Gieo Hạt - Nguyễn Duy Anh',
+    titleEn: "The Sower's Cycle - Nguyen Duy Anh",
+    descVi: 'Vòng Tuần Hoàn Người Gieo Hạt — bộ ba tiểu thuyết hậu tận thế của Nguyễn Duy Anh. Quyển I: Khúc Ca Hy Vọng và Quyển II: Khúc Ai Ca Cho Những Kẻ Vô Danh đã hoàn thành; Quyển III đang để ngỏ.',
+    descEn: "The Sower's Cycle — a post-apocalyptic trilogy by Nguyen Duy Anh. Volume I: Anthem of Hope and Volume II: Threnody of the Nameless are complete; Volume III remains open.",
+    musicGroup: 'main',
+    audioBase: '../'
+  };
+</script>
+<script src="../script/map.js?v=20261222-2"></script>
+<script src="../script/site.js?v=20261222-1"></script>
+<script src="../script/leaves.js?v=20261222-1" defer></script>
+</body>
+</html>

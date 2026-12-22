@@ -1,0 +1,634 @@
+/* Vòng Tuần Hoàn Người Gieo Hạt (The Sower's Cycle)
+ * Bố cục trang chủ bộ ba & trang mục lục từng quyển, đồng bộ với tokens.css, site.css và ornament.css.
+ * Hỗ trợ đầy đủ 3 chế độ nền: Sáng (light), Sepia (sepia), Tối (dark).
+ */
+
+/* ================= ĐẦU TRANG VŨ TRỤ & TỪNG QUYỂN ================= */
+.sower-hero {
+  position: relative;
+  isolation: isolate;
+  width: min(100%, var(--reading-width));
+  margin-inline: auto;
+  padding-block: clamp(2.4rem, 6vw, 4.35rem) clamp(1.6rem, 4vw, 2.3rem);
+  text-align: center;
+}
+
+.sower-hero::before {
+  content: "";
+  position: absolute;
+  inset-inline-start: 50%;
+  top: calc(clamp(2.4rem, 6vw, 4.35rem) + 3.4rem);
+  width: clamp(11.5rem, 24vw, 15.5rem);
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+  background: radial-gradient(circle, var(--orn-glow, var(--amber-soft-bg)), transparent 68%);
+  pointer-events: none;
+  z-index: -1;
+}
+
+.sower-emblem {
+  width: clamp(6.4rem, 12vw, 8.4rem);
+  height: auto;
+  margin: 0 auto 1.05rem;
+  filter: drop-shadow(var(--orn-emblem-shadow, 0 12px 24px -10px rgb(68 40 10 / .24)));
+}
+
+.sower-hero--book .sower-emblem {
+  width: clamp(5.4rem, 10vw, 7.1rem);
+}
+
+.sower-hero h1 {
+  margin: 0 auto .48rem;
+  max-width: 22ch;
+  font-size: clamp(2.55rem, 7vw, 4.45rem);
+  line-height: 1.04;
+  letter-spacing: -.02em;
+}
+
+.sower-tagline {
+  max-width: 44ch;
+  margin: 0 auto .85rem;
+  color: var(--color-accent);
+  font: italic 600 clamp(1.24rem, 2.9vw, 1.66rem)/1.28 var(--font-display);
+  text-wrap: balance;
+}
+
+.sower-quote {
+  max-width: 42ch;
+  margin: .95rem auto 0;
+  padding: .3rem 1.1rem;
+  border-inline-start: 2px solid var(--color-accent-gold-border);
+  border-inline-end: 2px solid var(--color-accent-gold-border);
+  color: var(--color-ink-soft);
+  font: italic 600 clamp(1.16rem, 2.5vw, 1.42rem)/1.42 var(--font-display);
+  text-wrap: balance;
+}
+
+.sower-blurb {
+  max-width: 58ch;
+  margin: 1rem auto 0;
+  color: var(--color-ink-soft);
+  text-align: start;
+  text-wrap: pretty;
+}
+
+.sower-meta-strip {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .45rem .55rem;
+  margin-block: 1.35rem 1.2rem;
+  padding: 0;
+  list-style: none;
+  color: var(--color-ink-soft);
+  font: 600 .76rem/1.45 var(--font-body);
+}
+
+.sower-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: .38rem;
+  padding: .3rem .8rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--color-rule);
+  background: var(--paper-raised);
+  font-variant-numeric: tabular-nums;
+}
+
+.sower-pill__dot {
+  width: .38rem;
+  height: .38rem;
+  border-radius: 50%;
+  background: var(--color-accent);
+  flex: none;
+}
+
+.sower-pill__dot--gold { background: var(--color-accent-gold); }
+.sower-pill__dot--seed { background: transparent; border: 1.5px solid var(--color-accent); }
+
+.sower-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: .65rem 1.3rem;
+  margin-block: .4rem 1.45rem;
+}
+
+.sower-hero .book-ornament {
+  margin-block: 1.35rem 0;
+}
+
+.sower-hero + .section {
+  background: none;
+  padding-block-start: clamp(1.2rem, 3vw, 2rem);
+}
+
+/* ================= NHỊP CẦU BIÊN TẬP (QUYỂN I -> QUYỂN II) ================= */
+.sower-bridge {
+  position: relative;
+  width: min(100%, var(--reading-width));
+  margin: 0 auto;
+  padding: clamp(1.25rem, 3vw, 1.7rem) clamp(1.25rem, 3.2vw, 1.85rem);
+  border: 1px solid var(--color-rule);
+  border-inline-start: 3px solid var(--color-accent-gold-border);
+  border-radius: .65rem;
+  background-color: var(--paper-raised);
+  box-shadow:
+    inset 0 0 0 4px var(--paper-raised),
+    inset 0 0 0 5px color-mix(in srgb, var(--orn-line, var(--color-accent-border)) 24%, transparent),
+    var(--orn-card-shadow, none);
+}
+
+.sower-bridge__title {
+  margin: 0 0 .55rem;
+  font: 600 clamp(1.48rem, 3vw, 1.92rem)/1.2 var(--font-display);
+  color: var(--color-ink);
+}
+
+.sower-bridge__body {
+  display: grid;
+  gap: .75rem;
+  color: var(--color-ink-soft);
+}
+
+.sower-bridge__body p {
+  margin: 0;
+  text-wrap: pretty;
+}
+
+/* ================= DANH SÁCH BA QUYỂN (HUB) ================= */
+.volume-stack {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.volume-card {
+  position: relative;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(1rem, 2.6vw, 1.45rem);
+  padding: clamp(1.3rem, 3.2vw, 1.85rem);
+  border: 1px solid var(--color-rule);
+  border-radius: .65rem;
+  background-color: var(--paper-raised);
+  background-image: var(--orn-c-tl, none), var(--orn-c-tr, none), var(--orn-c-bl, none), var(--orn-c-br, none);
+  background-repeat: no-repeat;
+  background-size: 18px 18px;
+  background-position:
+    left 7px top 7px,
+    right 7px top 7px,
+    left 7px bottom 7px,
+    right 7px bottom 7px;
+  box-shadow:
+    inset 0 0 0 4px var(--paper-raised),
+    inset 0 0 0 5px color-mix(in srgb, var(--orn-line, var(--color-accent-border)) 32%, transparent),
+    var(--orn-card-shadow, none);
+  transition: border-color var(--dur-short) ease;
+  contain: layout style;
+}
+
+.volume-card:not(.volume-card--seed):hover {
+  border-color: var(--color-accent-border);
+}
+
+.volume-card--featured {
+  border-color: var(--amber-soft-border);
+}
+
+.volume-card__num {
+  display: grid;
+  place-items: center;
+  width: 3.35rem;
+  height: 3.35rem;
+  flex: none;
+  border-radius: 50%;
+  border: 1px solid var(--amber-soft-border);
+  background: var(--amber-soft-bg);
+  color: var(--color-accent);
+  font: italic 700 1.55rem/1 var(--font-display);
+  letter-spacing: .02em;
+}
+
+.volume-card__body {
+  min-width: 0;
+  display: grid;
+  gap: .55rem;
+}
+
+.volume-card__top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .4rem .75rem;
+}
+
+.volume-card__title {
+  margin: 0;
+  font: 600 clamp(1.62rem, 3.4vw, 2.18rem)/1.14 var(--font-display);
+  color: var(--color-ink);
+  text-wrap: pretty;
+}
+
+.volume-card__title a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.volume-card__title a:hover {
+  color: var(--color-accent);
+}
+
+.volume-status {
+  display: inline-flex;
+  align-items: center;
+  gap: .34rem;
+  padding: .18rem .64rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--amber-soft-border);
+  background: var(--amber-soft-bg);
+  color: var(--color-accent);
+  font: 700 .68rem/1.35 var(--font-body);
+  letter-spacing: .05em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.volume-status--seed {
+  border-color: var(--color-rule);
+  background: var(--paper-tint);
+  color: var(--color-ink-soft);
+}
+
+.volume-card__era {
+  margin: 0;
+  color: var(--color-accent);
+  font: italic 600 1.06rem/1.35 var(--font-display);
+}
+
+.volume-card__blurb {
+  margin: 0;
+  color: var(--color-ink-soft);
+  text-wrap: pretty;
+}
+
+.volume-card__meta {
+  margin: .15rem 0 0;
+  padding-block-start: .7rem;
+  border-block-start: 1px dashed var(--orn-hair, var(--color-rule));
+  color: var(--color-ink-soft);
+  font: 600 .75rem/1.45 var(--font-body);
+  font-variant-numeric: tabular-nums;
+}
+
+.volume-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .55rem 1.25rem;
+  margin-block-start: .35rem;
+}
+
+/* Quyển III — hạt giống đang để ngỏ, tĩnh lặng, không tương tác */
+.volume-card--seed {
+  border-style: dashed;
+  background-color: color-mix(in srgb, var(--paper-tint) 34%, var(--paper-raised));
+  background-image: none;
+  box-shadow: none;
+  opacity: .88;
+}
+
+.volume-card--seed .volume-card__num {
+  border-style: dashed;
+  border-color: var(--color-rule);
+  background: transparent;
+  color: var(--color-ink-soft);
+}
+
+/* ================= MỤC LỤC GẤP MỞ (BOOK LANDING PAGES) ================= */
+.toc-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: .85rem 1rem;
+  margin-block-end: clamp(1.35rem, 3.5vw, 1.9rem);
+}
+
+.toc-toolbar .section-head {
+  margin-block-end: 0;
+}
+
+.toc-toggle-all {
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  min-height: 2.35rem;
+  padding: .38rem .92rem;
+  border: 1px solid var(--color-rule);
+  border-radius: var(--radius-pill);
+  background: var(--paper-raised);
+  color: var(--color-ink-soft);
+  font: 600 .76rem/1.3 var(--font-body);
+  cursor: pointer;
+  transition: color var(--dur-short) ease, border-color var(--dur-short) ease, background-color var(--dur-short) ease;
+}
+
+.toc-toggle-all:hover {
+  color: var(--color-accent);
+  border-color: var(--color-accent-border);
+  background: var(--paper-tint);
+}
+
+.toc-toggle-all svg {
+  width: .92rem;
+  height: .92rem;
+  flex: none;
+}
+
+.toc-parts {
+  display: grid;
+  gap: .95rem;
+}
+
+.toc-part {
+  border: 1px solid var(--color-rule);
+  border-radius: .75rem;
+  background: var(--paper-raised);
+  box-shadow: var(--orn-card-shadow, none);
+  overflow: hidden;
+  transition: border-color var(--dur-short) ease;
+}
+
+.toc-part[open] {
+  border-color: var(--amber-soft-border);
+}
+
+.toc-part > summary {
+  list-style: none;
+  display: grid;
+  grid-template-columns: 2.4rem minmax(0, 1fr) auto auto;
+  align-items: center;
+  gap: .65rem;
+  padding: 1.05rem clamp(1rem, 2.5vw, 1.35rem);
+  cursor: pointer;
+  user-select: none;
+  transition: background-color var(--dur-short) ease;
+}
+
+.toc-part > summary::-webkit-details-marker {
+  display: none;
+}
+
+.toc-part > summary:hover {
+  background: color-mix(in srgb, var(--paper-tint) 55%, var(--paper-raised));
+}
+
+.toc-part__num {
+  display: inline-grid;
+  place-items: center;
+  width: 2.2rem;
+  height: 2.2rem;
+  border-radius: 50%;
+  border: 1px solid var(--amber-soft-border);
+  background: var(--amber-soft-bg);
+  color: var(--color-accent);
+  font: italic 700 1.05rem/1 var(--font-display);
+}
+
+.toc-part__title {
+  min-width: 0;
+  font: 600 clamp(1.22rem, 2.5vw, 1.52rem)/1.2 var(--font-display);
+  letter-spacing: .03em;
+  color: var(--color-ink);
+}
+
+.toc-part__count {
+  color: var(--color-ink-soft);
+  font: 600 .72rem/1.3 var(--font-body);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.toc-part__chev {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.4rem;
+  height: 1.4rem;
+  color: var(--color-ink-soft);
+  transition: transform .2s ease, color var(--dur-short) ease;
+}
+
+.toc-part__chev svg {
+  width: 1rem;
+  height: 1rem;
+}
+
+.toc-part[open] > summary .toc-part__chev {
+  transform: rotate(90deg);
+  color: var(--color-accent);
+}
+
+.toc-part__body {
+  padding: .35rem clamp(1rem, 2.5vw, 1.35rem) 1.25rem;
+  border-top: 1px solid var(--orn-hair, var(--color-rule));
+  display: grid;
+  gap: 1.15rem;
+}
+
+.toc-vol {
+  display: grid;
+  gap: .45rem;
+}
+
+.toc-vol__title {
+  margin: .55rem 0 .15rem;
+  padding-inline-start: .2rem;
+  color: var(--color-accent);
+  font: 700 .72rem/1.45 var(--font-body);
+  letter-spacing: .09em;
+  text-transform: uppercase;
+}
+
+.toc-chapters {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: .24rem;
+}
+
+.toc-ch-link {
+  display: flex;
+  align-items: baseline;
+  gap: .75rem;
+  min-height: 2.6rem;
+  padding: .55rem .78rem;
+  border: 1px solid transparent;
+  border-radius: .6rem;
+  color: var(--color-ink);
+  text-decoration: none;
+  transition: background-color var(--dur-short) ease, border-color var(--dur-short) ease, color var(--dur-short) ease;
+}
+
+.toc-ch-link:hover {
+  background: var(--paper-tint);
+  border-color: var(--amber-soft-border);
+  color: var(--color-accent);
+}
+
+.toc-ch-link__num {
+  flex: none;
+  min-width: 1.85rem;
+  color: var(--color-accent);
+  font: italic 700 1.05rem/1.2 var(--font-display);
+  font-variant-numeric: tabular-nums;
+}
+
+.toc-ch-link__name {
+  flex: 1 1 auto;
+  min-width: 0;
+  font: 500 .98rem/1.45 var(--font-text);
+}
+
+.toc-ch-link__arrow {
+  flex: none;
+  color: var(--color-ink-soft);
+  opacity: .45;
+  transition: opacity var(--dur-short) ease, transform var(--dur-short) ease, color var(--dur-short) ease;
+}
+
+.toc-ch-link__arrow svg {
+  width: .92rem;
+  height: .92rem;
+}
+
+.toc-ch-link:hover .toc-ch-link__arrow {
+  opacity: 1;
+  color: var(--color-accent);
+  transform: translateX(2px);
+}
+
+/* Hàng Chương phụ (Interlude) nổi bật nhẹ nhàng giữa các tập */
+.toc-interlude {
+  margin-block: .1rem;
+}
+
+.toc-interlude-link {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  min-height: 2.75rem;
+  padding: .62rem .85rem;
+  border: 1px dashed var(--amber-soft-border);
+  border-radius: .65rem;
+  background: color-mix(in srgb, var(--amber-soft-bg) 68%, var(--paper-raised));
+  color: var(--color-ink);
+  text-decoration: none;
+  transition: background-color var(--dur-short) ease, border-color var(--dur-short) ease, color var(--dur-short) ease;
+}
+
+.toc-interlude-link:hover {
+  border-style: solid;
+  border-color: var(--color-accent-border);
+  background: var(--amber-soft-bg);
+  color: var(--color-accent);
+}
+
+.toc-interlude-link__tag {
+  flex: none;
+  padding: .16rem .56rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--amber-soft-border);
+  background: var(--paper-raised);
+  color: var(--color-accent);
+  font: 700 .66rem/1.3 var(--font-body);
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.toc-interlude-link__name {
+  flex: 1 1 auto;
+  min-width: 0;
+  font: italic 600 1.06rem/1.35 var(--font-display);
+}
+
+/* ================= CẦU NỐI SANG QUYỂN TIẾP THEO / VỀ BỘ BA ================= */
+.sower-companion {
+  display: grid;
+  gap: .75rem;
+  padding: clamp(1.25rem, 3vw, 1.75rem);
+  border: 1px solid var(--color-rule);
+  border-radius: .65rem;
+  background-color: var(--paper-raised);
+  background-image: var(--orn-c-tl, none), var(--orn-c-tr, none), var(--orn-c-bl, none), var(--orn-c-br, none);
+  background-repeat: no-repeat;
+  background-size: 16px 16px;
+  background-position:
+    left 7px top 7px,
+    right 7px top 7px,
+    left 7px bottom 7px,
+    right 7px bottom 7px;
+  box-shadow:
+    inset 0 0 0 4px var(--paper-raised),
+    inset 0 0 0 5px color-mix(in srgb, var(--orn-line, var(--color-accent-border)) 28%, transparent),
+    var(--orn-card-shadow, none);
+}
+
+.sower-companion__title {
+  margin: 0;
+  font: 600 clamp(1.55rem, 3.2vw, 2.05rem)/1.16 var(--font-display);
+}
+
+.sower-companion__text {
+  margin: 0;
+  color: var(--color-ink-soft);
+  text-wrap: pretty;
+}
+
+.sower-companion__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .6rem 1.3rem;
+  margin-block-start: .25rem;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 36rem) {
+  .volume-card {
+    grid-template-columns: 1fr;
+    gap: .85rem;
+  }
+  .volume-card__num {
+    width: 2.65rem;
+    height: 2.65rem;
+    font-size: 1.3rem;
+  }
+  .toc-part > summary {
+    grid-template-columns: 2rem minmax(0, 1fr) auto;
+    gap: .55rem;
+  }
+  .toc-part__num {
+    width: 1.95rem;
+    height: 1.95rem;
+    font-size: .95rem;
+  }
+  .toc-part__count {
+    display: none;
+  }
+  .toc-interlude-link {
+    flex-wrap: wrap;
+    gap: .45rem .6rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .toc-part__chev,
+  .toc-ch-link__arrow {
+    transition: none;
+  }
+}

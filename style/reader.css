@@ -618,6 +618,56 @@ button { font-family: inherit; }
 
 .drawer-chapter-btn.is-active .drawer-chapter-btn__name { font-weight: 600; }
 
+.drawer-part-head {
+  margin-top: 0.95rem;
+  padding: 0.55rem 0.65rem 0.25rem;
+  border-top: 1px solid var(--color-rule);
+  font-family: var(--font-display);
+  font-size: 0.98rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1.25;
+  color: var(--color-accent);
+}
+
+.drawer-part-head:first-child {
+  margin-top: 0.1rem;
+  border-top: 0;
+  padding-top: 0.2rem;
+}
+
+.drawer-vol-head {
+  margin-top: 0.42rem;
+  padding: 0.2rem 0.75rem 0.12rem;
+  font-family: var(--font-body);
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  line-height: 1.4;
+  color: var(--color-ink-soft);
+}
+
+.drawer-chapter-btn--interlude {
+  margin-block: 0.14rem;
+  border: 1px dashed var(--amber-soft-border);
+  background: color-mix(in srgb, var(--amber-soft-bg) 55%, transparent);
+}
+
+.drawer-chapter-btn--interlude .drawer-chapter-btn__num {
+  min-width: 2.15rem;
+  font-family: var(--font-body);
+  font-style: normal;
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.drawer-chapter-btn--interlude .drawer-chapter-btn__name {
+  font-style: italic;
+}
+
 /* ================= VÙNG ĐỌC TRUNG TÂM ================= */
 .reader-main {
   max-width: calc(var(--reader-width) + 2.5rem);
@@ -859,6 +909,25 @@ button { font-family: inherit; }
   margin-bottom: 2.3rem;
 }
 
+.chapter-head__crumb {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.22rem 0.5rem;
+  margin: 0 0 0.55rem;
+  font-family: var(--font-body);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  line-height: 1.45;
+  color: var(--color-ink-soft);
+}
+
+.chapter-head__crumb[hidden] { display: none; }
+.chapter-head__sep { opacity: 0.55; color: var(--color-accent-gold); }
+
 .chapter-head__kicker {
   margin: 0 0 0.45rem;
   font-family: var(--font-display);
@@ -946,6 +1015,84 @@ button { font-family: inherit; }
   background: var(--color-rule);
 }
 
+.reader-prose hr.scene-break {
+  position: relative;
+  border: 0;
+  width: min(100%, 10rem);
+  height: 1.1rem;
+  margin: 2.15rem auto;
+  background: transparent;
+  overflow: visible;
+}
+
+.reader-prose hr.scene-break::before {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  top: 50%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--color-rule) 32%, transparent 45%, transparent 55%, var(--color-rule) 68%, transparent);
+}
+
+.reader-prose hr.scene-break::after {
+  content: "◆";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 0.52rem;
+  line-height: 1;
+  color: var(--color-accent-gold);
+  opacity: 0.82;
+}
+
+.reader-prose p.story-note {
+  max-width: 46ch;
+  margin: 1.45em auto;
+  padding: 0.15em 0.75em;
+  text-align: center;
+  font-family: var(--font-text);
+  font-style: italic;
+  font-size: 0.96em;
+  line-height: 1.68;
+  color: var(--color-ink-soft);
+  text-wrap: balance;
+}
+
+.reader-prose p.story-part-end {
+  margin: 2.4rem auto 0;
+  padding-top: 1.15rem;
+  width: min(100%, 24rem);
+  border-top: 1px solid var(--color-rule);
+  text-align: center;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 600;
+  font-size: 1.24rem;
+  letter-spacing: 0.04em;
+  color: var(--color-accent);
+}
+
+.reader-prose p.story-book-end {
+  margin: 2.6rem auto 0;
+  padding-top: 1.25rem;
+  width: min(100%, 18rem);
+  border-top: 1px solid var(--color-accent-gold-border);
+  text-align: center;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.56rem;
+  letter-spacing: 0.18em;
+  color: var(--color-accent);
+}
+
+.reader-prose p.story-book-end + p.story-note {
+  margin-top: 0.45rem;
+  font-family: var(--font-display);
+  font-size: 1.14rem;
+  font-weight: 600;
+}
+
 .reader-prose .story-the-end {
   margin: 2.4rem 0 0;
   text-align: center;
@@ -1017,6 +1164,24 @@ button { font-family: inherit; }
   font-family: var(--font-display);
   font-style: italic;
   font-size: 1.08rem;
+}
+
+.reader-footer__next {
+  margin: 0.6rem 0 0.75rem;
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.reader-footer__next a {
+  color: var(--color-accent);
+  text-decoration: underline;
+  text-decoration-color: var(--color-accent-border);
+  text-underline-offset: 0.22em;
+}
+
+.reader-footer__next a:hover {
+  text-decoration-color: currentColor;
 }
 
 .reader-footer__copy {
