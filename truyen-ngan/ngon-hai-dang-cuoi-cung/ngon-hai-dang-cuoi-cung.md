@@ -126,7 +126,7 @@ Cảnh hai cha con Sơn gặp nhau còn gượng gạo hơn. Sơn bước tới 
 
 Quá nửa đêm, vừa lúc nó thiếp đi được một chút thì ngay trên đỉnh đầu chợt vang lên một chuỗi âm thanh quái dị: tiếng dây cáp sắt căng ra kêu *tích... tách... rì rì* đều đặn như có ai đang vặn dây cót một chiếc đồng hồ khổng lồ ngay trong tường nhà, kèm theo tiếng vòng bi nặng nề xoay trượt trên trần vôi.
 
-Linh bực bội tung mùng đứng dậy, xỏ dép đẩy hé cánh cửa sổ gỗ cho bớt ngộp. Ngoài trời tối đen như hũ nút, chỉ có những đọt sóng trắng lờ mờ đang đập vào ghềnh đá ngay sát sau hè. Từ trên đỉnh tháp phía trên mái ngói, một lưỡi sáng vàng đặc quánh vừa lướt qua ngọn cây xương rồng, quét dài ra khoảng biển đen ngòm rồi mất hút về phía nam trước khi quay lại đúng nhịp mười hai giây một vòng. Linh giơ điện thoại lên định chụp một tấm gửi cho mẹ xem chỗ mình bị "đày", nhưng màn hình tối om chỉ bắt được một vệt nhòe nhoẹt vàng khè. Nó chặc lưỡi đóng sập cánh cửa gỗ lại, nằm vật xuống phản cứng nghe tiếng sóng gầm rì rầm tới gần sáng mới thiếp đi.
+Linh bực bội tung mùng đứng dậy, xỏ dép đẩy hé cánh cửa sổ gỗ cho bớt ngộp. Ngoài trời tối đen như hũ nút, chỉ có những đợt sóng trắng lờ mờ đang đập vào ghềnh đá ngay sát sau hè. Từ trên đỉnh tháp phía trên mái ngói, một lưỡi sáng vàng đặc quánh vừa lướt qua ngọn cây xương rồng, quét dài ra khoảng biển đen ngòm rồi mất hút về phía nam trước khi quay lại đúng nhịp mười hai giây một vòng. Linh giơ điện thoại lên định chụp một tấm gửi cho mẹ xem chỗ mình bị "đày", nhưng màn hình tối om chỉ bắt được một vệt nhòe nhoẹt vàng khè. Nó chặc lưỡi đóng sập cánh cửa gỗ lại, nằm vật xuống phản cứng nghe tiếng sóng gầm rì rầm tới gần sáng mới thiếp đi.
 
 ## Phần V: Đêm bên phòng đèn
 
@@ -328,7 +328,7 @@ Mãi tới gần bốn giờ sáng, tâm bão đi chếch vào đất liền ph�
 
 Sáng ra, bầu trời trên xóm Gành xám xịt như màu tro bếp, mặt biển vẫn còn cuộn những con sóng bạc đầu đục ngầu phù sa. Dọc lối đi cát lún la liệt cành phi lao gãy nát, mấy mảng tôn bay mắc kẹt trên ngọn dừa, rong biển và rác nhựa đánh dạt lên thành đống cao ngang đầu gối sát mép rào đá.
 
-Gần chín giờ sáng, thằng Tý với tay anh ruột lội bùn đi bộ từ bến lên. Cánh tay trái Tý quấn một dải băng gạc còn thấm vệt đỏ mờ, ống quần xắn tận đùi dính đầy dầu máy đen kịt. Nó xách theo một chiếc xô nhựa đựng nồi cháo trắng nấu gừng nóng hổi với hai con cá mú đen nặng chịch gói vội trong tàu lá chuối rách. Chẳng có bài diễn văn cảm ơn nào cả; Tý chỉ bước tới nắm chặt lấy cổ tay đầy dầu mỡ của ông Tư lắc mạnh hai cái, rồi quay sang nhìn hai bàn tay quấn băng gạc trắng của Sơn gật đầu thật sâu:
+Gần chín giờ sáng, thằng Tý với tay anh ruột lội bùn đi bộ từ bến lên. Cánh tay trái Tý quấn một dải băng gạc còn thấm vệt đỏ mờ, ống quần xắn tận đùi dính đầy dầu máy đen kịt. Nó xách theo một chiếc xô nhựa đựng nồi cháo trắng nấu gừng nóng hổi với hai con cá mú đen nặng trịch gói vội trong tàu lá chuối rách. Chẳng có bài diễn văn cảm ơn nào cả; Tý chỉ bước tới nắm chặt lấy cổ tay đầy dầu mỡ của ông Tư lắc mạnh hai cái, rồi quay sang nhìn hai bàn tay quấn băng gạc trắng của Sơn gật đầu thật sâu:
 
 "Đêm qua thiếu cái đèn của chú với anh Sơn ghì trục trên kia, tụi em bỏ xác ngoài Bãi Rạn Cưa rồi. Mấy anh em dưới bến dọn ghe xong trưa nay kéo nhau lên đóng lại giúp chú cái khung kính vỡ trên tháp."
 

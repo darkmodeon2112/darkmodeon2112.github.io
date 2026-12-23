@@ -506,7 +506,7 @@ Ngày ấy, nơi đây chỉ là một bãi đất trống cằn cỗi bị bỏ
 
 Đó là Pippi, một Linh thú cổ đại mang huyết mạch thuần khiết hiếm hoi từng thoát ra khỏi đại lục cấm Sachamayu từ thuở hồng hoang. Sau khi lưu lạc sang đại lục Nhân tộc, nó đã cảm nhận được sự dịu dàng hiếm có trong cách Maren đối xử với dòng chảy tự nhiên nên đã tự nguyện lập khế ước Vocaria cùng bà, thu nhỏ hình hài oai vệ của mình thành dáng vẻ một chú cún bình thường để đồng hành qua bao năm tháng.
 
-“Ta đã thử suốt mười một năm rồi... nhưng ta không thể phá hủy nó.” Maren thì thầm, giọng nói đầy vẻ mệt mỏi nhưng ánh mắt vẫn trong veo. “Nó quá đói khát Mana Tụ. Nhưng nếu ta không thể hủy diệt nó, ta sẽ xây cho nó một ngôi nhà thật lớn.”
+“Ta đã thử suốt mười một năm rồi… nhưng ta không thể phá hủy nó.” Maren thì thầm, giọng nói đầy vẻ mệt mỏi nhưng ánh mắt vẫn trong veo. “Nó quá đói khát Mana Tụ. Nhưng nếu ta không thể hủy diệt nó, ta sẽ xây cho nó một ngôi nhà thật lớn.”
 
 Bà đặt chiếc đồng hồ xuống chính giữa vòng tròn sáu cột đá mình vừa dựng nên suốt ba ngày ba đêm. Từ trong túi áo, Maren lấy ra một hạt giống màu bạc lấp lánh, kết tinh từ toàn bộ Mộc lực và sinh mệnh mà bà đã chắt chiu cả đời, rồi nhẹ nhàng ấn sâu xuống lớp đất khô cằn ngay phía trên cổ vật.
 
@@ -846,7 +846,7 @@ Ngay khoảnh khắc lời cầu xin tha thiết ấy chạm vào dòng chảy t
 
 Lyra mở bừng mắt, nhận ra hai gò má mình đã ướt đẫm từ bao giờ. Pippi đã lặng lẽ ngồi sát bên chân cô, đôi mắt đen láy cụp xuống đầy xót xa.
 
-“Hóa ra nó chưa từng là một lời nguyền độc ác...” Lyra khẽ nói, giọng nghẹn lại. “Nó chỉ là lời cầu xin của một người mẹ không muốn mất con. Nó đã lắng nghe, và suốt hàng trăm năm qua nó vẫn chưa bao giờ ngừng tìm kiếm một người chịu ở lại bên mình.”
+“Hóa ra nó chưa từng là một lời nguyền độc ác…” Lyra khẽ nói, giọng nghẹn lại. “Nó chỉ là lời cầu xin của một người mẹ không muốn mất con. Nó đã lắng nghe, và suốt hàng trăm năm qua nó vẫn chưa bao giờ ngừng tìm kiếm một người chịu ở lại bên mình.”
 
 Trong lòng bàn tay cô, chiếc Đồng Hồ Cát Tro ấm lên thêm một chút, dịu dàng như cái nắm tay của một đứa trẻ vừa tìm thấy chốn nương tựa.
 

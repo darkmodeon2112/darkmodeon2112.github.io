@@ -14,7 +14,7 @@ Không khí nóng và ẩm, mỗi nhịp thở như có thứ gì đó đè lên
 
 Mặt đất ấm dưới chân, cái ấm của một thứ vừa cháy xong và đã hết cháy, không phải cái ấm của nắng.
 
-Có mùi tro ướt, và dưới lớp đó một mùi khác, ngọt, gần với mùi cỏ bị dập nát, hai mùi nằm cạnh nhau mà không chịu hoà vào nhau.
+Có mùi tro ướt, và dưới lớp đó một mùi khác, ngọt, gần với mùi cỏ bị dập nát, hai mùi nằm cạnh nhau mà không chịu hòa vào nhau.
 
 Có một tiếng vang dài bằng kim loại, ngân nhưng không tròn, kiểu một thứ bị gõ vào mà vốn không được làm ra để gõ.
 
@@ -50,7 +50,7 @@ Elin muốn xong đúng thứ Sáu vì một lý do riêng, và cô biết lý d
 
 Đó là toàn bộ tham vọng của cô ở tuổi mười chín: hai cái lỗ trên một tấm bản đồ.
 
-Cô bật máy đo, để nó khởi động, rồi mở tủ hoá chất.
+Cô bật máy đo, để nó khởi động, rồi mở tủ hóa chất.
 
 Lô dung dịch chuẩn kali clorua 0,01 mol đặt từ tháng bảy vẫn chưa về. Cô đã biết điều đó, nhưng vẫn mở tủ ra nhìn, giống như người ta mở tủ lạnh lần thứ hai. Trong hộp thư của cô có bốn dòng của phòng vật tư, gửi từ hôm thứ Ba, viết bằng thứ tiếng Hà Lan của người đã gõ câu đó nhiều lần trong tháng:
 
@@ -58,11 +58,11 @@ Lô dung dịch chuẩn kali clorua 0,01 mol đặt từ tháng bảy vẫn chư
 
 Không có chữ nào trong bốn dòng ấy nói đến chiến tranh. Ở Hà Lan năm 2057 người ta không viết chữ đó vào email nội bộ. Người ta viết "khâu kiểm soát xuất khẩu", và ai cũng hiểu, và ai cũng sắp xếp phương án thay thế.
 
-Phương án thay thế của Elin là tự pha lấy dung dịch chuẩn, theo quy trình cũ, quy trình mà giáo trình còn in nhưng gần như không ai làm nữa. Sấy kali clorua ở một trăm linh năm độ trong hai tiếng. Để nguội trong bình hút ẩm. Cân trên cân phân tích tới một phần mười miligam. Hoà bằng nước khử ion vừa đun sôi để đuổi khí, vì khí cacbonic tan trong nước sẽ làm con số nhích lên, và ở dải đo này thì một cái nhích cũng đủ hỏng.
+Phương án thay thế của Elin là tự pha lấy dung dịch chuẩn, theo quy trình cũ, quy trình mà giáo trình còn in nhưng gần như không ai làm nữa. Sấy kali clorua ở một trăm linh năm độ trong hai tiếng. Để nguội trong bình hút ẩm. Cân trên cân phân tích tới một phần mười miligam. Hòa bằng nước khử ion vừa đun sôi để đuổi khí, vì khí cacbonic tan trong nước sẽ làm con số nhích lên, và ở dải đo này thì một cái nhích cũng đủ hỏng.
 
 Cô làm việc đó trong ba tiếng và cô làm giỏi. Cân của cô đứng số ngay lần đầu. Cô không làm rơi một hạt muối nào ra ngoài mặt kính đồng hồ. Có một phần trong cô vẫn chờ cân lệch, chờ một cái cớ để làm lại từ đầu, và phần đó cô chưa từng nói ra với ai, kể cả với chính mình cho tới hôm nay. Khi cô hiệu chuẩn máy, con số hiện lên là 1,411 mili siemen trên centimet ở hai mươi lăm độ, lệch chưa tới một phần nghìn so với giá trị lý thuyết, một kết quả đẹp không chừa cho cô một cái cớ nào.
 
-Trong phòng lúc ấy không có ai. Tuần này không có buổi thực hành nào, nhóm bà Veenstra họp ở toà nhà bên kia, và người kỹ thuật viên đã đi ăn trưa lúc mười một rưỡi, như mọi thứ Năm, và sẽ không quay lại.
+Trong phòng lúc ấy không có ai. Tuần này không có buổi thực hành nào, nhóm bà Veenstra họp ở tòa nhà bên kia, và người kỹ thuật viên đã đi ăn trưa lúc mười một rưỡi, như mọi thứ Năm, và sẽ không quay lại.
 
 Elin lau mặt bàn, ghi giờ hiệu chuẩn vào sổ, rồi bắt đầu chạy mẫu.
 
@@ -128,7 +128,7 @@ Rồi cậu quay sang hỏi Sanne đề cương đến đâu rồi. Sanne nói l
 
 Elin rửa bát, vì hôm nay không phải phiên cô nấu. Thư buổi chiều nằm trên tấm thảm sau cửa, cô chia theo phòng như mọi hôm. Một phong bì đề tên người đã chuyển đi từ năm 2055 vẫn đến đều mỗi tháng. Cô để nó vào ô cũ của người ấy, như mọi tháng.
 
-Điều hoà tầng hai đã kêu từ tháng tám. Nhà viết thư cho chủ hai lần rồi.
+Điều hòa tầng hai đã kêu từ tháng tám. Nhà viết thư cho chủ hai lần rồi.
 
 "Viết lần thứ ba đi." Sanne nói với lên cầu thang. "Lần này cậu viết. Cậu viết nghe có vẻ nghiêm túc hơn."
 
@@ -274,7 +274,7 @@ Lò sưởi phòng cuối hành lang vặn ở nấc thấp nhất suốt mùa �
 
 "Cháu lên gác mái lấy hộ bà cái thùng Giáng sinh." Bà Trees nói. "Bà không lên được cái thang ấy nữa."
 
-Trên gác mái có bốn cái thùng. Elin lấy thùng Giáng sinh và một thùng lọ thuỷ tinh mà bà dặn lấy luôn. Ba thùng còn lại cô không mở.
+Trên gác mái có bốn cái thùng. Elin lấy thùng Giáng sinh và một thùng lọ thủy tinh mà bà dặn lấy luôn. Ba thùng còn lại cô không mở.
 
 * * *
 
@@ -286,7 +286,7 @@ Tối đó ông Wim mở đài ở mức nhỏ nhất, đúng như mọi tối, 
 
 "Đo bằng gì?"
 
-"Máy đo độ dẫn điện. Nước càng mặn thì dẫn điện càng khoẻ."
+"Máy đo độ dẫn điện. Nước càng mặn thì dẫn điện càng khỏe."
 
 Ông gật đầu, lật một trang.
 
@@ -298,7 +298,7 @@ Tối đó ông Wim mở đài ở mức nhỏ nhất, đúng như mọi tối, 
 
 "Có bao giờ dừng chưa ạ?"
 
-"Có." Ông nói. "Năm chín mươi tám. Dừng mười một tiếng. Hoá ra hỏng cái cảm biến nhiệt, không phải hỏng sữa. Nhưng lúc chưa biết thì phải dừng."
+"Có." Ông nói. "Năm chín mươi tám. Dừng mười một tiếng. Hóa ra hỏng cái cảm biến nhiệt, không phải hỏng sữa. Nhưng lúc chưa biết thì phải dừng."
 
 Elin ngồi xuống ghế bên kia bàn.
 
@@ -480,7 +480,7 @@ Cuộn băng nặng hơn cô tưởng.
 
 Cuốn sổ có chín cột.
 
-Ngày. Giờ tỉnh. Số giờ ngủ. Cà phê, ghi số cốc và giờ cốc cuối cùng. Rượu. Nhiệt độ phòng. Giờ ăn tối. Mức căng thẳng theo thang một đến năm, tự chấm. Và ba từ khoá.
+Ngày. Giờ tỉnh. Số giờ ngủ. Cà phê, ghi số cốc và giờ cốc cuối cùng. Rượu. Nhiệt độ phòng. Giờ ăn tối. Mức căng thẳng theo thang một đến năm, tự chấm. Và ba từ khóa.
 
 Elin mua nó vào tuần thứ hai của tháng hai năm 2058. Cô đứng trước giá hàng bốn phút. Có sổ gáy lò xo, có sổ bìa mềm, có loại giấy chấm bi đang bán chạy vì người ta vẽ được biểu đồ lên đó. Cuối cùng cô lấy đúng loại cô vẫn dùng trong phòng thí nghiệm: bìa cứng, giấy kẻ ô vuông, gáy khâu chỉ. Cô nghĩ trong bốn phút ấy và không nghĩ ra loại nào hợp hơn.
 
@@ -576,7 +576,7 @@ Cô làm phép tính thô. Một đêm có một nghìn bốn trăm bốn mươi
 
 Rồi cô ngồi tự phá phép tính đó, và cô phá được trong bốn phút.
 
-Giờ tỉnh không rải đều. Nó khoá theo giờ đi ngủ, và cô đi ngủ lúc mười một giờ trong ba mươi bốn trên bốn mươi mốt đêm, nên khoảng khả dĩ hẹp hơn hai chục lần chứ không phải một nghìn bốn trăm bốn mươi phút. Điện thoại hiện phút chứ không hiện giây, nên bốn giờ mười hai thật ra là một cửa sổ sáu mươi giây. Và quan trọng nhất: cô đã biết trước con số bốn giờ mười hai từ tháng chín năm ngoái, nên trong mười hai đêm ấy, đêm nào thấy con số đó cô cũng nhớ kỹ hơn những đêm thấy con số khác.
+Giờ tỉnh không rải đều. Nó khóa theo giờ đi ngủ, và cô đi ngủ lúc mười một giờ trong ba mươi bốn trên bốn mươi mốt đêm, nên khoảng khả dĩ hẹp hơn hai chục lần chứ không phải một nghìn bốn trăm bốn mươi phút. Điện thoại hiện phút chứ không hiện giây, nên bốn giờ mười hai thật ra là một cửa sổ sáu mươi giây. Và quan trọng nhất: cô đã biết trước con số bốn giờ mười hai từ tháng chín năm ngoái, nên trong mười hai đêm ấy, đêm nào thấy con số đó cô cũng nhớ kỹ hơn những đêm thấy con số khác.
 
 Người ghi và cái mẫu vẫn là một người. Đó là lỗi hệ thống, không phải lỗi ngẫu nhiên, và không có cách nào chữa bằng cách ghi thêm dữ liệu.
 
@@ -610,13 +610,13 @@ Elin ngẩng lên. Đó là một câu hỏi đúng, hỏi bởi một người 
 
 "Chưa biết." Cô nói. "Đến lúc loại xong thì biết."
 
-"Ừ." Joris rót sữa. "Kiểu như tìm chìa khoá ấy hả. Loại hết chỗ không có thì còn chỗ có."
+"Ừ." Joris rót sữa. "Kiểu như tìm chìa khóa ấy hả. Loại hết chỗ không có thì còn chỗ có."
 
-"Không phải." Elin nói. "Loại hết chỗ không có thì có thể là mất chìa khoá thật."
+"Không phải." Elin nói. "Loại hết chỗ không có thì có thể là mất chìa khóa thật."
 
 Joris cân nhắc chuyện đó khoảng hai giây, gật đầu, và đi lên gác.
 
-Sanne ngồi xuống ghế đối diện với một cái bánh mì và không ăn nó. Cô ấy nói về đề cương, rồi nói về giáo sư hướng dẫn, rồi nói về chuyện mùa đông năm nay ai cũng mệt, rồi nói rằng dạo này Elin dậy sớm, rồi nói rằng dậy sớm cũng tốt, tuỳ người. Chuyện ấy kéo gần hai phút.
+Sanne ngồi xuống ghế đối diện với một cái bánh mì và không ăn nó. Cô ấy nói về đề cương, rồi nói về giáo sư hướng dẫn, rồi nói về chuyện mùa đông năm nay ai cũng mệt, rồi nói rằng dạo này Elin dậy sớm, rồi nói rằng dậy sớm cũng tốt, tùy người. Chuyện ấy kéo gần hai phút.
 
 Trong gần hai phút đó, Sanne đang hỏi Elin có ổn không, và không hỏi lần nào.
 
@@ -651,7 +651,7 @@ Elin viết vào sổ:
 
 So một cái nghe trong mơ với một giọng máy đọc rành rọt thì không so được. Cô biết vậy, và cô ghi ra rằng cô biết vậy.
 
-Ở tầng trệt toà nhà bên cạnh có trung tâm ngôn ngữ của trường. Họ dạy sáu thứ tiếng và có một phòng tư vấn mở ba buổi một tuần, và ở đó chắc chắn có người nghe một đoạn ghi âm ba mươi giây rồi nói ngay được đó là tiếng gì.
+Ở tầng trệt tòa nhà bên cạnh có trung tâm ngôn ngữ của trường. Họ dạy sáu thứ tiếng và có một phòng tư vấn mở ba buổi một tuần, và ở đó chắc chắn có người nghe một đoạn ghi âm ba mươi giây rồi nói ngay được đó là tiếng gì.
 
 Elin đi ngang cửa phòng ấy hai lần trong tuần đó, một lần đi lên và một lần đi xuống.
 
@@ -671,7 +671,7 @@ Ngày mười một tháng tư, cô mở tệp thứ hai mươi ba trong danh s�
 
 Cô đọc phần phương pháp. Cô đọc phần số liệu đất. Chỗ có ích với cô nằm ở chương bốn, và cô lướt qua ba chương đầu.
 
-Hình 4 ở trang hai mươi chín là ảnh hiện trường, độ phân giải thấp, in đen trắng rồi quét lại nên chi tiết nhoè. Chú thích ghi tên một tỉnh miền Trung Việt Nam và tháng tám năm 2055.
+Hình 4 ở trang hai mươi chín là ảnh hiện trường, độ phân giải thấp, in đen trắng rồi quét lại nên chi tiết nhòe. Chú thích ghi tên một tỉnh miền Trung Việt Nam và tháng tám năm 2055.
 
 Trong ảnh có một dãy ghế nhựa kê không đều.
 
@@ -687,7 +687,7 @@ Ghế nhựa xếp chồng màu xanh được sản xuất ở ít nhất mườ
 
 Biển viết tay trên bìa các tông thì có ở mọi nơi trên đời có bìa các tông.
 
-Cô ghi cả ba điều đó vào sổ, ở cột từ khoá, viết tắt.
+Cô ghi cả ba điều đó vào sổ, ở cột từ khóa, viết tắt.
 
 Rồi cô quay lại báo cáo và đọc tiếp, vì dù sao thì cô cũng phải làm cái tổng quan tài liệu.
 
@@ -703,7 +703,7 @@ Cô đóng tệp lúc bốn giờ chiều và đi học tiết bốn.
 
 Trong bảy ngày sau đó cô không mở lại nó.
 
-Cô làm những việc phải làm và làm chúng tử tế. Cô chạy nốt loạt mẫu tồn từ tháng ba. Cô viết thư lần thứ ba cho chủ nhà về cái điều hoà tầng hai, có kèm bảng ghi ngày giờ từng lần nó kêu, và lần này chủ nhà trả lời trong hai ngày. Cô gọi cho ông bà vào tối thứ Tư. Bà Trees kể chuyện cái nồi nhỏ vẫn trào, và ông Wim vẫn chưa mua cái mới, và ông hỏi cháu ăn chưa.
+Cô làm những việc phải làm và làm chúng tử tế. Cô chạy nốt loạt mẫu tồn từ tháng ba. Cô viết thư lần thứ ba cho chủ nhà về cái điều hòa tầng hai, có kèm bảng ghi ngày giờ từng lần nó kêu, và lần này chủ nhà trả lời trong hai ngày. Cô gọi cho ông bà vào tối thứ Tư. Bà Trees kể chuyện cái nồi nhỏ vẫn trào, và ông Wim vẫn chưa mua cái mới, và ông hỏi cháu ăn chưa.
 
 Cô nộp phần tổng quan tài liệu đúng hạn, dài mười bốn trang. Bà Veenstra bảo phần dẫn nhập hơi dài nhưng phần bảng thì tốt.
 
@@ -719,7 +719,7 @@ Bà chuyển tiếp cho cô một email và không nhắc lại chuyện đó n�
 
 Ngày mười tám tháng tư, đêm không mơ. Elin ghi vào cột giờ tỉnh: bảy giờ lẻ năm. Ghi vào cột giấc mơ: *không.*
 
-Rồi cô kéo cuốn sổ lại gần và ghi vào cột từ khoá của dòng ấy một dãy chữ và số.
+Rồi cô kéo cuốn sổ lại gần và ghi vào cột từ khóa của dòng ấy một dãy chữ và số.
 
 Đó là số hiệu ấn phẩm của bản báo cáo in năm 2055.
 
@@ -735,7 +735,7 @@ Nhãn giá trên cuộn băng vẫn còn.
 
 Cái email của bà Veenstra nằm trong hộp thư tám ngày.
 
-Elin không xoá nó và cũng không mở lại. Nó tụt dần xuống dưới, qua bốn thư của khoa, một thư nhắc hạn nộp học phí kỳ hai, và một thư quảng cáo hội thảo mà cô đã huỷ đăng ký hai lần. Đến ngày thứ chín cô phải cuộn xuống mới thấy nó.
+Elin không xóa nó và cũng không mở lại. Nó tụt dần xuống dưới, qua bốn thư của khoa, một thư nhắc hạn nộp học phí kỳ hai, và một thư quảng cáo hội thảo mà cô đã hủy đăng ký hai lần. Đến ngày thứ chín cô phải cuộn xuống mới thấy nó.
 
 Cô mở nó lúc mười giờ tối thứ Hai, ngày hai mươi bảy tháng tư, và đọc hết trong bốn phút.
 
@@ -785,7 +785,7 @@ Cả cuộc phỏng vấn không ai nhắc đến chiến tranh, đến an toàn
 
 Bốn ngày sau họ gửi thư nhận.
 
-Ngày mười một tháng năm, cô lên tầng ba toà nhà hành chính để ký cái mà trường gọi là bản cam kết đi vùng rủi ro.
+Ngày mười một tháng năm, cô lên tầng ba tòa nhà hành chính để ký cái mà trường gọi là bản cam kết đi vùng rủi ro.
 
 Người ở phòng pháp chế là một người đàn ông chừng năm mươi tuổi, mặc áo len, bàn làm việc có hai màn hình và một cái cây héo. Ông ta đọc hồ sơ của cô trong hai phút.
 
@@ -913,13 +913,13 @@ Bản thứ ba là bản thật.
 
 Đi theo cô: hai đôi ủng cao su. Một cái kính lúp gấp mười. Ba trăm cái nhãn dán mẫu, loại chịu ẩm. Hai hộp giấy đo pH, tuy chỗ ấy chắc chắn có máy, nhưng giấy thì không cần điện. Bốn cuốn sổ bìa cứng giấy kẻ ô, cùng loại, mua một lượt. Sáu cây bút bi xanh ngòi 0,7. Thuốc theo đơn của trạm y tế trường, đủ chín tháng, vì họ khuyên lấy dư. Một cái đèn pin đội đầu. Cuộn băng dính vải màu xám.
 
-Để lại: xe đạp, gửi trong nhà xe, khoá hai vòng, và cô báo cho Sanne biết chỗ để chìa. Cái áo khoác mùa đông. Một hộp các tông đựng đồ nghề riêng của cô, dán nhãn ghi ngày, để dưới gầm giường. Cuốn sổ giấc mơ.
+Để lại: xe đạp, gửi trong nhà xe, khóa hai vòng, và cô báo cho Sanne biết chỗ để chìa. Cái áo khoác mùa đông. Một hộp các tông đựng đồ nghề riêng của cô, dán nhãn ghi ngày, để dưới gầm giường. Cuốn sổ giấc mơ.
 
 Cô để cuốn sổ trong ngăn kéo bàn học, dưới xấp bài thi cũ, và đóng ngăn kéo lại.
 
 Ba ngày sau, khi đóng ba lô lần cuối, cô mở ngăn kéo ra lấy nó.
 
-Cô không nghĩ gì về việc ấy. Cô chỉ để nó vào ngăn trong, cạnh cuộn băng dính, và kéo khoá.
+Cô không nghĩ gì về việc ấy. Cô chỉ để nó vào ngăn trong, cạnh cuộn băng dính, và kéo khóa.
 
 Joris hỏi cô có định mang mì gói không. Elin nói không. Joris nói cứ mang, đến lúc ốm thì biết. Cuối cùng trong ba lô có bốn gói mì, và cả hai đều biết chúng sẽ không bao giờ được ăn.
 
@@ -1037,7 +1037,7 @@ Người bán vé nói với cô ba lần, mỗi lần chậm hơn lần trướ
 
 Elin nói cảm ơn. Cô biết chữ đó. Đó là một trong bốn chữ cô biết.
 
-Phòng vé đóng lúc mười một giờ. Khu chờ thì để mở, vì có tàu đêm chạy qua không dừng và vì người ta không khoá được cái cửa ấy, bản lề đã hỏng từ lâu và có một viên gạch chèn ở dưới.
+Phòng vé đóng lúc mười một giờ. Khu chờ thì để mở, vì có tàu đêm chạy qua không dừng và vì người ta không khóa được cái cửa ấy, bản lề đã hỏng từ lâu và có một viên gạch chèn ở dưới.
 
 Chín giờ tối, nhiệt độ ba mươi tư độ.
 
@@ -1055,7 +1055,7 @@ Trên trần có một cái quạt trần, và một cánh của nó bị lệch
 
 Cô mở túi xách, kiểm tra lại thuốc, kiểm tra lại hộ chiếu, đóng túi lại. Cô làm việc đó ba lần trong hai tiếng, và cô biết mình đang làm gì, và cô vẫn làm.
 
-Giữa chín giờ và mười một giờ có ba chuyến tàu chạy qua mà không dừng. Mỗi lần, cả toà nhà rung nhẹ trong khoảng mười hai giây, tiếng tách của cái quạt chìm đi, rồi tàu qua rồi thì nó lại có.
+Giữa chín giờ và mười một giờ có ba chuyến tàu chạy qua mà không dừng. Mỗi lần, cả tòa nhà rung nhẹ trong khoảng mười hai giây, tiếng tách của cái quạt chìm đi, rồi tàu qua rồi thì nó lại có.
 
 Ở đầu kia khu chờ có một nhà bốn người trải bìa các tông ra nền gạch và nằm. Họ mang bìa theo. Hai tấm to, gấp đôi lại, và một cái khăn cuộn làm gối.
 
@@ -1327,7 +1327,7 @@ Chị Liên hỏi quanh, và hôm sau dẫn về một cô gái tầm tuổi Eli
 
 Hai người làm việc với nhau trong hai ngày và đi ba nơi.
 
-Nơi thứ nhất là uỷ ban xã, lấy danh sách hộ có ruộng bỏ. Danh sách in trên giấy, lập năm 2054, và người đưa nói thẳng là từ đó tới nay chưa cập nhật lần nào vì không có kinh phí. Trong danh sách có hai mươi ba hộ. Ông cán bộ địa chính bảo bây giờ phải hơn.
+Nơi thứ nhất là ủy ban xã, lấy danh sách hộ có ruộng bỏ. Danh sách in trên giấy, lập năm 2054, và người đưa nói thẳng là từ đó tới nay chưa cập nhật lần nào vì không có kinh phí. Trong danh sách có hai mươi ba hộ. Ông cán bộ địa chính bảo bây giờ phải hơn.
 
 "Hơn bao nhiêu ạ?" Elin hỏi qua Bảo Thư.
 
@@ -1349,7 +1349,7 @@ Elin nhìn cái biểu mẫu. Nó có mười một ô và không ô nào chứa
 
 Nơi thứ ba là chỗ Elin nhớ lâu nhất.
 
-Một mảnh ruộng gần một con hói, chủ là một ông cụ tám mươi tư tuổi, người xóm gọi là ông Hoè. Ông đi ra bờ cùng hai người, chống gậy, đi chậm nhưng không cần ai đỡ.
+Một mảnh ruộng gần một con hói, chủ là một ông cụ tám mươi tư tuổi, người xóm gọi là ông Hòe. Ông đi ra bờ cùng hai người, chống gậy, đi chậm nhưng không cần ai đỡ.
 
 Ông dừng lại ở khoảng một phần ba mảnh ruộng tính từ đầu bờ, gõ gậy xuống đất hai cái.
 
@@ -1361,7 +1361,7 @@ Elin lấy mẫu ở sáu điểm dọc theo mảnh ruộng đó, ba điểm tr�
 
 Ba điểm trên: 2,1 rồi 2,4 rồi 3,0 đêxi siemen trên mét. Ba điểm dưới: 7,8 rồi 8,6 rồi 8,9.
 
-Chỗ đứt gãy nằm trong khoảng mười một mét so với chỗ ông Hoè gõ gậy.
+Chỗ đứt gãy nằm trong khoảng mười một mét so với chỗ ông Hòe gõ gậy.
 
 Hôm sau Elin quay lại hỏi ông làm sao ông biết.
 
@@ -1369,7 +1369,7 @@ Câu trả lời mất bốn phút để dịch và chán ngắt. Có một th�
 
 "Ông có ghi lại không ạ?" Elin hỏi.
 
-Bảo Thư dịch. Ông Hoè cười.
+Bảo Thư dịch. Ông Hòe cười.
 
 Ông nói ghi làm chi, ruộng của ông thì ông biết.
 
@@ -1875,7 +1875,7 @@ Cô lấy cuốn sổ ra, ghi giờ ăn tối là mười chín giờ mười, c
 
 Cô nằm xuống lúc gần một giờ.
 
-Trong giấc mơ cô đang đứng ở mảnh ruộng của ông Hoè.
+Trong giấc mơ cô đang đứng ở mảnh ruộng của ông Hòe.
 
 Cô biết đó là mảnh ruộng ấy vì có con hói, vì có cái bờ, và vì có đám cỏ. Nhưng đám cỏ đã nhích lên quá chỗ ông gõ gậy, quá xa, gần hết mảnh trên, và cô biết nó quá xa, như cách người ta nhận ra một con số sai trước khi kịp tính.
 
@@ -1895,7 +1895,7 @@ Không có ai đếm. Suốt giấc mơ ấy không có một tiếng đếm nà
 
 Hai giờ hai mươi sáu.
 
-Cô bật đèn, lần này thì cô bật đèn, và cô ghi vào cột giờ tỉnh: 2:26. Rồi cô ghi vào cột từ khóa ba từ: ruộng ông Hoè, sáu ống, quay lại. Rồi cô ghi thêm một dòng bên dưới, ngoài cột: *không có tiếng đếm. lần đầu.*
+Cô bật đèn, lần này thì cô bật đèn, và cô ghi vào cột giờ tỉnh: 2:26. Rồi cô ghi vào cột từ khóa ba từ: ruộng ông Hòe, sáu ống, quay lại. Rồi cô ghi thêm một dòng bên dưới, ngoài cột: *không có tiếng đếm. lần đầu.*
 
 Rồi cô ngồi bác lại chính mình, vì đó là việc phải làm trước khi tin bất cứ cái gì.
 
@@ -3521,7 +3521,7 @@ Mười chín điểm quan trắc bây giờ còn mười một điểm tới đ
 
 Mỗi tuần cô vẫn lập bảng. Bảng lập xong thì cho vào một cái bìa các tông buộc dây, và cái bìa ấy bây giờ dày bằng hai đốt ngón tay, và không có ai để gửi.
 
-Điểm mười một là mảnh ruộng ông Hoè, và cái đám cỏ ông nhìn suốt năm mươi năm thì năm nay đã lên quá chỗ ông gõ gậy bốn mươi hai mét.
+Điểm mười một là mảnh ruộng ông Hòe, và cái đám cỏ ông nhìn suốt năm mươi năm thì năm nay đã lên quá chỗ ông gõ gậy bốn mươi hai mét.
 
 Giấy tạm trú của Elin gia hạn ở công an xã sáu tháng một lần. Ô nghề nghiệp trên tờ khai cô ghi là chuyên viên môi trường, và người ta vẫn đóng dấu.
 
@@ -3547,9 +3547,9 @@ Diễm vẫn gõ tay. Trong sổ cô, cái lớp ghi người ta chờ con số 
 
 Luật của nhóm có một câu, và câu ấy là của Elin. Không đi vì một giấc mơ. Đi vì một giấc mơ cộng thêm một lý do khác.
 
-Giấc mơ thì cô ghi vào cuốn sổ chín cột như đã ghi từ năm 2058. Ba từ khoá ở cột cuối thì cô đưa cho Toản, và Toản đi tìm cái lý do thứ hai trong những chỗ chán ngắt của cậu. Nếu không có lý do thứ hai thì không đi.
+Giấc mơ thì cô ghi vào cuốn sổ chín cột như đã ghi từ năm 2058. Ba từ khóa ở cột cuối thì cô đưa cho Toản, và Toản đi tìm cái lý do thứ hai trong những chỗ chán ngắt của cậu. Nếu không có lý do thứ hai thì không đi.
 
-Giấc đêm mồng chín tháng giêng có ba từ khoá: dốc, bao xi măng, mùi cao su cháy. Toản tìm được lý do thứ hai trong bảng sản lượng hàng qua cảng: hai tuần liền có xi măng rời cảng, mà trong tỉnh thì không công trình nào xin cấp phép. Họ đi ngày mười bốn. Cái họ tìm được là một đoạn đường mới mở dài hai cây rưỡi, không có trong bản đồ nào, và ở đầu đoạn ấy có một cái dốc.
+Giấc đêm mồng chín tháng giêng có ba từ khóa: dốc, bao xi măng, mùi cao su cháy. Toản tìm được lý do thứ hai trong bảng sản lượng hàng qua cảng: hai tuần liền có xi măng rời cảng, mà trong tỉnh thì không công trình nào xin cấp phép. Họ đi ngày mười bốn. Cái họ tìm được là một đoạn đường mới mở dài hai cây rưỡi, không có trong bản đồ nào, và ở đầu đoạn ấy có một cái dốc.
 
 Từ tháng tám năm ngoái tới nay cô ghi được hai mươi sáu giấc. Bảy giấc có lý do thứ hai. Trong bảy lần đi thì năm lần có cái để làm hồ sơ.
 
@@ -3561,7 +3561,7 @@ Cái hồ sơ gần nhất là xóm Bàu Sanh.
 
 Báo cáo di dời của xã ghi hoàn thành ngày 12 tháng 8 năm 2059. Ô đánh dấu đã hoàn thành, ba chữ ký, một con dấu. Ở Bàu Sanh còn chín hộ, ba mươi tư khẩu. Chín hộ ấy không có tên trong danh sách nhận gạo cứu trợ, vì danh sách lập theo báo cáo, và theo báo cáo thì ở đó không còn ai.
 
-Ở Bàu Sanh, nhà thứ tư từ đầu xóm là nhà một bà cụ với hai đứa cháu. Bà có giấy tờ đủ cả, bà đưa ra nguyên một tập buộc dây chun, và bà hỏi Bảo Thư một câu. Câu ấy là cái xóm ni xoá đi rồi thì mấy đứa nhỏ đi học ở mô.
+Ở Bàu Sanh, nhà thứ tư từ đầu xóm là nhà một bà cụ với hai đứa cháu. Bà có giấy tờ đủ cả, bà đưa ra nguyên một tập buộc dây chun, và bà hỏi Bảo Thư một câu. Câu ấy là cái xóm ni xóa đi rồi thì mấy đứa nhỏ đi học ở mô.
 
 Elin không đưa câu ấy vào hồ sơ. Hồ sơ nhận số hộ, số khẩu, số hiệu tài liệu. Bảo Thư ghi nó vào sổ của cô, nguyên văn, kèm giờ.
 
@@ -3767,7 +3767,7 @@ Người đếm không nhìn thấy cái cấu trúc. Họ nhìn một dải đ�
 
 Trạm đếm số hai là một cái nhà lắp ghép dài chín mét, hai lớp vách, một cửa, và một dãy sáu ô kính chịu nhiệt nhìn ra dải đất. Bên trong có hai cái ghế, một cái bàn dài, một cái đồng hồ treo tường, và cái lò sưởi điện chạy bằng dòng của máy phát riêng. Hai người đếm ngồi cách nhau một mét rưỡi và không được nói với nhau về số. Cứ sáu phút họ đổi ô kính cho nhau, vì nhìn một chỗ quá sáu phút thì mắt bắt đầu tự bù.
 
-Phiếu đếm là một tờ giấy in sẵn, chia thành sáu ô mười phút cho mỗi giờ, và cuối ca thì cộng lại ở dòng dưới cùng. Cộng bằng tay. Người đếm ký, người kia ký, rồi bỏ vào cái hộp có khoá, và chìa khoá thì ở chỗ ca trưởng.
+Phiếu đếm là một tờ giấy in sẵn, chia thành sáu ô mười phút cho mỗi giờ, và cuối ca thì cộng lại ở dòng dưới cùng. Cộng bằng tay. Người đếm ký, người kia ký, rồi bỏ vào cái hộp có khóa, và chìa khóa thì ở chỗ ca trưởng.
 
 Ba con số lệch nhau quá ba thì cả ca đếm lại từ đầu ca. Đếm lại thì ca ấy ở lại thêm sáu tiếng, và ca sau bị đẩy lùi, và cả bốn ca trong ngày hôm ấy đều muộn.
 
@@ -3903,7 +3903,7 @@ Ngày mười bốn tháng chín năm 2062 ở dưới này là một ngày khô
 
 Cũng hôm ấy, ô ở cột thứ sáu trong bảng của Diễm để trống.
 
-Cô kiểm lại trước khi kết luận, vì cô vẫn kiểm lại trước khi kết luận. Cô mở ba nguồn. Cả ba đều dẫn về cùng một biểu mẫu tình hình ngày, và ở biểu mẫu ấy mục 2.1 không có số. Ô không bị xoá. Ô không có chữ nào. Ô trắng, và đường kẻ của nó thì vẫn còn, vì biểu mẫu in sẵn.
+Cô kiểm lại trước khi kết luận, vì cô vẫn kiểm lại trước khi kết luận. Cô mở ba nguồn. Cả ba đều dẫn về cùng một biểu mẫu tình hình ngày, và ở biểu mẫu ấy mục 2.1 không có số. Ô không bị xóa. Ô không có chữ nào. Ô trắng, và đường kẻ của nó thì vẫn còn, vì biểu mẫu in sẵn.
 
 Ngày mười lăm cũng vậy. Mười sáu, mười bảy cũng vậy.
 
@@ -4003,7 +4003,7 @@ Quy định mới trong tuần: giấy chứng tử cấp ở tuyến huyện tr
 
 Bệnh viện dã chiến số 4 dựng trong trường tiểu học hai dãy, từ tháng năm.
 
-Dãy A sáu phòng, tháo hết vách ngăn giữa phòng hai và phòng ba để lấy chỗ mổ. Dãy B bốn phòng, để nằm. Sân giữa hai dãy lợp bạt, và dưới bạt là chỗ nhận cáng. Phòng hồ sơ là cái kho cũ ở đầu hồi, có một cửa sổ chấn song, và người ta chọn nó vì nó là phòng duy nhất khoá được.
+Dãy A sáu phòng, tháo hết vách ngăn giữa phòng hai và phòng ba để lấy chỗ mổ. Dãy B bốn phòng, để nằm. Sân giữa hai dãy lợp bạt, và dưới bạt là chỗ nhận cáng. Phòng hồ sơ là cái kho cũ ở đầu hồi, có một cửa sổ chấn song, và người ta chọn nó vì nó là phòng duy nhất khóa được.
 
 Từ tháng năm đến ngày 12 tháng 11, viện nhận hai nghìn một trăm bốn mươi người. Trung bình mười một người một ngày. Hai ngày đông nhất là mồng bảy tháng tám với chín mươi tư người, và mười chín tháng mười với sáu mươi tám người.
 
@@ -4193,7 +4193,7 @@ Hai giờ chiều, phiếu kê tư trang của tờ 2062-B-4417 xuống tới ph
 
 Ba giờ chiều Mai ngồi xuống ghi sổ tư trang.
 
-Theo phiếu kê, người của tờ 2062-B-4417 có bốn món: một đôi dép, một cái lược, một mảnh giấy gấp tư đã nhoè hết không đọc được, và một cái bật lửa còn ga.
+Theo phiếu kê, người của tờ 2062-B-4417 có bốn món: một đôi dép, một cái lược, một mảnh giấy gấp tư đã nhòe hết không đọc được, và một cái bật lửa còn ga.
 
 Cô ghi ba món. Cô bỏ cái bật lửa ra.
 
@@ -4365,7 +4365,7 @@ Lối thứ hai: có thể là anh. Có thể trong người anh có hai kiểu 
 
 Lối thứ ba là cái loại được lối thứ hai, và nó tới muộn, và nó tới từ mười một tờ giấy.
 
-Anh đếm ba mươi hai lần đổi ấy bằng cách vạch lên mặt trong bao thuốc lá của thầy Tịnh Không cũ, cái bao anh vẫn để trong túi áo mà không ai hỏi vì sao. Sáng ra anh chép ba mươi hai cái vạch vào vở, và anh chép cả cái chỗ bốn vạch cuối bị nhoè vì tay anh ướt.
+Anh đếm ba mươi hai lần đổi ấy bằng cách vạch lên mặt trong bao thuốc lá của thầy Tịnh Không cũ, cái bao anh vẫn để trong túi áo mà không ai hỏi vì sao. Sáng ra anh chép ba mươi hai cái vạch vào vở, và anh chép cả cái chỗ bốn vạch cuối bị nhòe vì tay anh ướt.
 
 Anh nói với Mai chuyện ấy vào một buổi sáng, lúc cô đang vo gạo.
 
@@ -4673,7 +4673,7 @@ Mục một: đường kính cấu trúc 541,7 mét.
 
 Mục ba: từ ngày 1 tháng 5, đơn đề nghị cấp thuốc theo diện bệnh mạn tính nộp một lần cho sáu tháng thay cho ba tháng, kèm bản sao hồ sơ bệnh án có xác nhận trong vòng ba mươi ngày.
 
-Tướng Marcus Webb trình bày trong hai mươi hai phút và ông không dùng chữ nào để doạ ai.
+Tướng Marcus Webb trình bày trong hai mươi hai phút và ông không dùng chữ nào để dọa ai.
 
 Ông bắt đầu bằng một điều mà mọi người trong phòng đều đã biết và chưa ai nói ra ở đây: cấu trúc ấy không đóng lại được. Mười ba năm, mười một đại lượng đo được, ba đại lượng ứng xử như biên của một vật thể và tám đại lượng thì không, và mọi thiết bị đưa vào đều chết ở chín mươi mét. Ông nói ông không phải nhà vật lý và ông không định trở thành nhà vật lý.
 
@@ -4681,7 +4681,7 @@ Rồi ông đặt bài toán ở dạng ông làm được.
 
 Nếu không đóng được cái cửa, thì cái còn lại là cái ngưỡng. Một vành đai không phải để chặn. Một vành đai để làm cho việc đi qua cái ngưỡng ấy trở thành việc không ai đi qua mà còn nguyên.
 
-Hoả lực duy trì, không gián đoạn, không theo ca chiến đấu mà theo lịch bảo dưỡng, đặt ở khoảng cách một nghìn tám trăm mét, phủ trọn chu vi. Ông đọc bảng: số nòng, chu kỳ thay nòng, định mức tiêu hao trên một ki lô mét chu vi trên một tuần, và số người cần cho một ca. Ông đọc luôn cả chi phí năm thứ nhất và chi phí trung bình từ năm thứ hai trở đi, và chi phí từ năm thứ hai thấp hơn năm thứ nhất, vì năm thứ nhất phải xây.
+Hỏa lực duy trì, không gián đoạn, không theo ca chiến đấu mà theo lịch bảo dưỡng, đặt ở khoảng cách một nghìn tám trăm mét, phủ trọn chu vi. Ông đọc bảng: số nòng, chu kỳ thay nòng, định mức tiêu hao trên một ki lô mét chu vi trên một tuần, và số người cần cho một ca. Ông đọc luôn cả chi phí năm thứ nhất và chi phí trung bình từ năm thứ hai trở đi, và chi phí từ năm thứ hai thấp hơn năm thứ nhất, vì năm thứ nhất phải xây.
 
 Không phân biệt. Ông nói rõ chữ ấy và ông nói nó một lần.
 
@@ -4835,7 +4835,7 @@ Cửa thứ ba là ủy ban phường. Người ở đó xác nhận được n�
 
 Ba người ấy đều nói đúng. Không ai trong ba người ấy làm sai một chữ nào so với văn bản, và cả ba đều có nói câu chúc cậu may mắn ở cuối.
 
-Cái người tìm cậu thì tìm đúng lúc, và người ấy không doạ cậu câu nào, và không nói tới tiền.
+Cái người tìm cậu thì tìm đúng lúc, và người ấy không dọa cậu câu nào, và không nói tới tiền.
 
 Người ấy đưa ra một tờ giấy phép cấp thuốc, in sẵn, có số hiệu, có dấu, có tên người thụ hưởng đánh máy sẵn và đúng chính tả, thời hạn hai mươi bốn tháng. Người ấy để tờ giấy trên bàn và không đẩy nó về phía Việt.
 
@@ -4843,7 +4843,7 @@ Cái người ấy hỏi là lịch trình và vị trí của nhóm trong hai t
 
 Không hỏi hồ sơ. Không hỏi nguồn. Không hỏi tên ai.
 
-Người ấy nói thêm một câu, và câu ấy cũng không phải doạ.
+Người ấy nói thêm một câu, và câu ấy cũng không phải dọa.
 
 "Cái này tôi ký được hôm nay. Tuần sau thì tôi không chắc, vì tuần sau tôi không còn ngồi ở chỗ này."
 
@@ -4925,7 +4925,7 @@ Bà nêu ba điểm về thủ tục. Thứ nhất, một biện pháp không c�
 
 Điểm thứ hai được đưa ra lấy ý kiến, và số người yêu cầu là năm trên mười bảy.
 
-Điểm thứ ba bị bác, vì phiên họp đã được tuyên bố là phiên khẩn cấp từ đầu tháng ba. Cái tuyên bố ấy do chủ toạ luân phiên ký; nó có thật, và nó đúng quy chế.
+Điểm thứ ba bị bác, vì phiên họp đã được tuyên bố là phiên khẩn cấp từ đầu tháng ba. Cái tuyên bố ấy do chủ tọa luân phiên ký; nó có thật, và nó đúng quy chế.
 
 Bà Osei đề nghị ghi cả ba điểm và cách xử lý của cả ba vào biên bản. Nó được ghi.
 
@@ -4973,13 +4973,13 @@ Toản ngồi trước cái kho lưu trữ của cậu tối 19 tháng 4.
 
 Ba trăm bốn mươi mốt trang. Sáu năm. Bốn địa chỉ.
 
-Cậu ngồi trước nó và cậu nghĩ tới việc xoá.
+Cậu ngồi trước nó và cậu nghĩ tới việc xóa.
 
-Cậu nghĩ thẳng vào từng việc cụ thể: xoá thì mất bao lâu, phải xoá ở mấy chỗ, và ở hai trong bốn chỗ thì cậu không xoá được vì cậu không tới được.
+Cậu nghĩ thẳng vào từng việc cụ thể: xóa thì mất bao lâu, phải xóa ở mấy chỗ, và ở hai trong bốn chỗ thì cậu không xóa được vì cậu không tới được.
 
-Rồi cậu nghĩ tới cái khác. Nếu xoá thì ba trăm bốn mươi mốt trang ấy thành ra chưa từng có, cái xóm Bàu Sanh thành ra chưa từng có chín hộ, và cái danh sách thương vong tháng mười năm 2059 thành ra đúng là hai mươi chín tên.
+Rồi cậu nghĩ tới cái khác. Nếu xóa thì ba trăm bốn mươi mốt trang ấy thành ra chưa từng có, cái xóm Bàu Sanh thành ra chưa từng có chín hộ, và cái danh sách thương vong tháng mười năm 2059 thành ra đúng là hai mươi chín tên.
 
-Cậu không xoá cái gì cả.
+Cậu không xóa cái gì cả.
 
 Cậu chỉ ngừng gửi đi.
 
@@ -5043,7 +5043,7 @@ Bây giờ thì nó là một khả năng và nó đã xảy ra rồi.
 
 Sáu trăm chín mươi mét sẽ là sáu trăm chín mươi mét vào năm 2100, và vào năm 2300. Loài người sẽ sống cạnh nó cho tới hết phần lịch sử còn lại của mình, và cái vành đai chạy quanh nó thì đã được biểu quyết là vĩnh viễn từ tháng tư năm ngoái, và hai chữ vĩnh viễn ấy có trong biên bản, do chính bà Osei đề nghị ghi.
 
-Ông bảy mươi hai tuổi. Ông đi lại bằng gậy từ năm 2063 và từ tháng 6 năm nay thì ở toà nhà này ông đi thang máy, vì cầu thang bộ ông đi được nhưng đi xong thì ông không nói được ngay, và ông cần nói được ngay.
+Ông bảy mươi hai tuổi. Ông đi lại bằng gậy từ năm 2063 và từ tháng 6 năm nay thì ở tòa nhà này ông đi thang máy, vì cầu thang bộ ông đi được nhưng đi xong thì ông không nói được ngay, và ông cần nói được ngay.
 
 Buổi chiều ông có mười hai phút ở phiên họp thứ 214, và ông dùng chúng để nói về ngân sách bảo dưỡng vành đai giai đoạn hai.
 
@@ -5069,9 +5069,9 @@ Nhân về nhà ngày 3 tháng 9 năm 2065.
 
 Cậu không báo trước. Cậu về lúc gần trưa, đi bộ từ ngã ba vào, và cậu về khi mọi chuyện đã xong.
 
-Tóc đã cắt. Giấy tờ đã đủ, bốn tờ, nằm trong một cái túi ni lông gấp làm đôi bỏ ở túi quần. Bốn tờ ấy là giấy gọi, giấy khám sức khoẻ, giấy xác nhận cư trú, và một tờ ghi ngày tập trung. Ngày tập trung là mồng chín.
+Tóc đã cắt. Giấy tờ đã đủ, bốn tờ, nằm trong một cái túi ni lông gấp làm đôi bỏ ở túi quần. Bốn tờ ấy là giấy gọi, giấy khám sức khỏe, giấy xác nhận cư trú, và một tờ ghi ngày tập trung. Ngày tập trung là mồng chín.
 
-Danh sách nam giới dán ở uỷ ban xã từ cuối năm 2058 là danh sách sinh từ 2038 đến 2040, dán để đối chiếu chứ chưa để làm gì. Năm 2063 dán lại, 2040 đến 2044. Tháng 6 năm 2065 dán lần nữa, 2045 đến 2047.
+Danh sách nam giới dán ở ủy ban xã từ cuối năm 2058 là danh sách sinh từ 2038 đến 2040, dán để đối chiếu chứ chưa để làm gì. Năm 2063 dán lại, 2040 đến 2044. Tháng 6 năm 2065 dán lần nữa, 2045 đến 2047.
 
 Nhân sinh năm 2047.
 
@@ -5336,19 +5336,19 @@ Từ năm 2059 tới đêm nay là sáu năm. Ba nghìn một trăm trang. Ba ng
 
 Lịch bảo dưỡng phân khu bảy, bảng dán ở nhà ca số hai, dòng thứ mười một.
 
-Ngày 4 tháng 2 năm 2066 · cụm hoả lực 7-C · thay nòng, lượt thứ mười một trong tháng · đường kính cấu trúc theo bản tin tuần: 690,0 mét · người ký nhận: bỏ trống.
+Ngày 4 tháng 2 năm 2066 · cụm hỏa lực 7-C · thay nòng, lượt thứ mười một trong tháng · đường kính cấu trúc theo bản tin tuần: 690,0 mét · người ký nhận: bỏ trống.
 
 Vành đai dài mười ba cây số rưỡi.
 
 Con số ấy tính từ mép cấu trúc ra một nghìn tám trăm mét rồi khép vòng, và nó là con số duy nhất trong toàn bộ giao thức mà ai cũng thuộc, vì nó nằm ở dòng đầu của mọi biểu mẫu.
 
-Trên mười ba cây số rưỡi ấy có bốn mươi bốn cụm hoả lực, cách nhau ba trăm lẻ sáu mét. Mỗi cụm bốn nòng. Mỗi cụm bắn một loạt bốn phát, chu trình bốn mươi giây, và bốn nòng luân phiên nhau nên không nòng nào phải chịu quá một phần tư số phát.
+Trên mười ba cây số rưỡi ấy có bốn mươi bốn cụm hỏa lực, cách nhau ba trăm lẻ sáu mét. Mỗi cụm bốn nòng. Mỗi cụm bắn một loạt bốn phát, chu trình bốn mươi giây, và bốn nòng luân phiên nhau nên không nòng nào phải chịu quá một phần tư số phát.
 
 Không ai ngắm.
 
 Chúng đi qua ở chỗ nào thì giao thức không hỏi, vì giao thức phủ trọn chu vi và một cái phủ trọn chu vi thì không cần biết chỗ nào.
 
-Giao thức không hỏi ngoài kia có gì. Giao thức chỉ hỏi nòng đã bắn được bao nhiêu phát, và khi con số ấy tới mười hai nghìn, hoặc khi giờ bắn tích luỹ tới chín mươi giờ, tuỳ cái nào tới trước, thì nòng ấy được thay.
+Giao thức không hỏi ngoài kia có gì. Giao thức chỉ hỏi nòng đã bắn được bao nhiêu phát, và khi con số ấy tới mười hai nghìn, hoặc khi giờ bắn tích lũy tới chín mươi giờ, tùy cái nào tới trước, thì nòng ấy được thay.
 
 Một tổ bảo dưỡng bốn người phụ trách sáu cụm. Ba ca một ngày. Ca tám tiếng, và tám tiếng là tám tiếng thật, vì từ tháng 5 năm 2064 phân khu bảy không thiếu người nữa.
 
@@ -5362,7 +5362,7 @@ Biểu mẫu tình hình ngày của phân khu bảy có mười bốn mục.
 
 Mục 2.1 vẫn còn trên giấy, vì biểu mẫu in sẵn và người ta in một lần cho cả năm. Ô của nó bỏ trống từ tháng 9 năm 2062, và bây giờ, sau ba năm rưỡi, không còn ai ở nhà ca biết mục 2.1 vốn là mục ghi cái gì.
 
-Mục 7 là mục nòng. Nó có bốn cột: số hiệu cụm, số phát tích luỹ, giờ bắn tích luỹ, và ngày thay gần nhất. Cột thứ tư là cột hay bị ghi sai nhất, vì người ta hay ghi ngày lập biểu mẫu thay vì ngày thay, và bản hướng dẫn có một đoạn dài chín dòng nói về chuyện đó.
+Mục 7 là mục nòng. Nó có bốn cột: số hiệu cụm, số phát tích lũy, giờ bắn tích lũy, và ngày thay gần nhất. Cột thứ tư là cột hay bị ghi sai nhất, vì người ta hay ghi ngày lập biểu mẫu thay vì ngày thay, và bản hướng dẫn có một đoạn dài chín dòng nói về chuyện đó.
 
 Một nòng chịu được năm ngày rưỡi. Một cụm bốn nòng thì cứ chừng ba mươi tư tiếng lại phải thay một cái.
 
@@ -5370,7 +5370,7 @@ Trong quý bốn năm 2065, phân khu bảy thay hai nghìn chín trăm mười 
 
 Trong mười bốn mục của biểu mẫu ấy không có mục nào hỏi bao nhiêu.
 
-Chuyện đó không phải là giấu. Nó là thiết kế. Một biện pháp không phân biệt thì không cần đếm cái nó vô hiệu hoá, vì con số ấy không dùng vào việc gì trong vận hành. Điều đó được viết rõ ở trang bảy của bản hướng dẫn, mục ba, và bản hướng dẫn ấy công bố đầy đủ.
+Chuyện đó không phải là giấu. Nó là thiết kế. Một biện pháp không phân biệt thì không cần đếm cái nó vô hiệu hóa, vì con số ấy không dùng vào việc gì trong vận hành. Điều đó được viết rõ ở trang bảy của bản hướng dẫn, mục ba, và bản hướng dẫn ấy công bố đầy đủ.
 
 Từ tháng 6 năm 2064 tới tháng 2 năm 2066 là hai mươi tháng, và trong hai mươi tháng ấy vành đai không ngừng bắn một giờ nào, kể cả trong hai đợt bão tuyết phải rút người khỏi bốn cụm, vì bốn cụm ấy chuyển sang chế độ tự động và chế độ tự động là một phần của thiết kế.
 
@@ -5380,7 +5380,7 @@ Nó không có nhịp.
 
 Bốn mươi bốn cụm cùng chạy chu trình bốn mươi giây, và bốn mươi bốn cái chu trình ấy chưa bao giờ được đặt cho khớp nhau, vì không có lý do gì để đặt cho khớp. Cho nên ở một chỗ bất kỳ trên vành đai, cứ chừng một giây lại có một loạt ở đâu đó, và cái thứ tự thì không lặp lại.
 
-Tổ bảo dưỡng ngủ trong tiếng ấy. Người mới xuống thì mất chừng ba tuần, có người mất hai tháng. Một người ở tổ số năm không quen được, tháng 8 năm 2065 được chuyển đi theo diện sức khoẻ; trong hồ sơ ghi là rối loạn giấc ngủ, và cái đó đúng.
+Tổ bảo dưỡng ngủ trong tiếng ấy. Người mới xuống thì mất chừng ba tuần, có người mất hai tháng. Một người ở tổ số năm không quen được, tháng 8 năm 2065 được chuyển đi theo diện sức khỏe; trong hồ sơ ghi là rối loạn giấc ngủ, và cái đó đúng.
 
 Ban đêm, mỗi loạt làm sáng một quãng tuyết trước mặt cụm, sáng chừng một phần mười giây, đủ để thấy mặt tuyết và không đủ để thấy cái gì trên mặt tuyết. Tháng đầu người ta còn nhìn. Sang tháng thứ hai thì không ai nhìn nữa, và chuyện thôi nhìn ấy không ai bảo ai, nó tự đến, giống như chuyện thôi nghe.
 
@@ -5404,7 +5404,7 @@ Anh không biết tiếng động nào ở trong đầu và tiếng động nào
 
 Cái này là cái khó nhất, vì nó không cho anh cách nào để tự kiểm.
 
-Hai người thoả thuận chuyện ấy vào một tối tháng 9 năm 2064, ngoài hiên, bằng bốn câu.
+Hai người thỏa thuận chuyện ấy vào một tối tháng 9 năm 2064, ngoài hiên, bằng bốn câu.
 
 "Anh hỏi thì em nói thiệt hè." Anh nói.
 
@@ -5510,7 +5510,7 @@ Cái tới sau, cái đầy lên, cái không bao giờ mang ba nhịp ấy ở 
 
 Anh có thử ba lối bác.
 
-Lối thứ nhất là tai anh. Có thể ba nhịp ấy vẫn tới đủ và anh thôi nghe ra nó, vì cái gì cũng dồn lên bậc cao thì cái nhỏ chìm mất. Anh không loại được lối này bằng lý lẽ, nên anh làm cách khác: anh lấy hai mươi bốn mục cũ trong đó ba nhịp nằm lẫn giữa một đêm nặng, và anh nhận ra là ở cả hai mươi bốn mục ấy anh vẫn ghi được nó, kể cả những đêm bậc năm. Cái tới trước thì tới trước, và cái đến sau không xoá được cái đến trước.
+Lối thứ nhất là tai anh. Có thể ba nhịp ấy vẫn tới đủ và anh thôi nghe ra nó, vì cái gì cũng dồn lên bậc cao thì cái nhỏ chìm mất. Anh không loại được lối này bằng lý lẽ, nên anh làm cách khác: anh lấy hai mươi bốn mục cũ trong đó ba nhịp nằm lẫn giữa một đêm nặng, và anh nhận ra là ở cả hai mươi bốn mục ấy anh vẫn ghi được nó, kể cả những đêm bậc năm. Cái tới trước thì tới trước, và cái đến sau không xóa được cái đến trước.
 
 Lối thứ hai là số mục. Anh ghi ít mục hơn trước, nên chuyện gì cũng ít đi. Anh chia: năm 2062 anh ghi bảy mươi mốt mục và có mười hai lần ba nhịp. Năm 2066 anh ghi ba mươi tám mục và có bốn lần. Tỉ lệ tụt từ một phần sáu xuống một phần chín rưỡi. Anh viết cả hai con số ra lề và anh ghi thêm một dòng là mẫu nhỏ.
 
@@ -5600,7 +5600,7 @@ Ngày 19 tháng 11 năm 2066, Nhân nộp đơn xin chuyển công tác.
 
 Mẫu đơn có số hiệu, in hai mặt, mặt trước là phần khai và mặt sau là phần xác nhận của ba cấp.
 
-Nơi xin chuyển tới: tổ kiểm soát trung chuyển K-9, cách vành đai bốn mươi hai cây về phía bắc, làm nhiệm vụ kiểm tra giấy tờ và hàng hoá qua lại giữa vùng vành đai và tuyến hậu cần. Ba ca. Không có súng ở cụm nào. Việc chính là ghi và ký.
+Nơi xin chuyển tới: tổ kiểm soát trung chuyển K-9, cách vành đai bốn mươi hai cây về phía bắc, làm nhiệm vụ kiểm tra giấy tờ và hàng hóa qua lại giữa vùng vành đai và tuyến hậu cần. Ba ca. Không có súng ở cụm nào. Việc chính là ghi và ký.
 
 Cái làm cậu nộp đơn xảy ra ngày 6 tháng 11, và nó không có gì để kể.
 
@@ -5633,7 +5633,7 @@ Tôi biết ghi sổ.
 
 Cuốn vở hết chỗ ngày 11 tháng giêng năm 2067.
 
-Nó là vở học sinh một trăm trang, bìa xanh, mua năm 2057 ở quán tạp hoá ngoài ngã ba, cùng lúc với hai quyển nữa mà hai quyển kia đã dùng vào việc khác từ lâu. Mai ghi dòng đầu tiên vào tháng 3 năm 2057. Dòng cuối cùng nằm ở nửa dưới trang một trăm, và ở dưới dòng ấy còn chừng ba đốt ngón tay giấy trắng, và cô không dùng chỗ ấy vì cô cần chỗ ấy để biết là đã hết.
+Nó là vở học sinh một trăm trang, bìa xanh, mua năm 2057 ở quán tạp hóa ngoài ngã ba, cùng lúc với hai quyển nữa mà hai quyển kia đã dùng vào việc khác từ lâu. Mai ghi dòng đầu tiên vào tháng 3 năm 2057. Dòng cuối cùng nằm ở nửa dưới trang một trăm, và ở dưới dòng ấy còn chừng ba đốt ngón tay giấy trắng, và cô không dùng chỗ ấy vì cô cần chỗ ấy để biết là đã hết.
 
 Cô không mua vở mới.
 
@@ -5673,7 +5673,7 @@ Kaito hiểu nó bây giờ, và anh hiểu nó theo lối một người hiểu
 
 Ông thầy dựng một cái vách để bên kia dò không ra. Anh thì đã hỏng hết vách từ ba năm nay, nên bên kia dò ra anh trước cả khi anh biết là có ai đang dò.
 
-Cái ông làm được cả một đêm thì anh làm được mười một giây, và anh làm được nó không phải vì anh khoẻ, mà vì anh đã mòn tới chỗ không còn gì để giữ.
+Cái ông làm được cả một đêm thì anh làm được mười một giây, và anh làm được nó không phải vì anh khỏe, mà vì anh đã mòn tới chỗ không còn gì để giữ.
 
 Hai người đều bị đốt bằng cùng một thứ lửa. Ông cháy hết trong một đêm. Anh cháy hết trong chín năm.
 
@@ -5755,7 +5755,7 @@ Cái thứ hai ấy anh chưa từng ghi được ở bất cứ đâu, và nó 
 
 Anh mất sáu tuần rồi anh mới ghi cái anh nghĩ về nó, và anh ghi nó ở mép trang sáu mươi, ba chữ: *của bên ni.*
 
-Cái bốn mươi giây là một đơn vị bên kia bị xoá sổ vào đêm 11 tháng 11 năm 2058, và loài người là bên xoá nó.
+Cái bốn mươi giây là một đơn vị bên kia bị xóa sổ vào đêm 11 tháng 11 năm 2058, và loài người là bên xóa nó.
 
 Cái chín giây thì loài người không có mặt.
 
@@ -5829,7 +5829,7 @@ Một cái đã xảy ra rồi thì không ai sửa được nó. Hai bên chia 
 
 Cái chất của bên phía tây bắc thì anh ghi được, và anh ghi nó bằng bốn chữ ở mép trang tám mươi mốt: *lạnh, chờ, không vội.*
 
-Nó không hằn học. Nó không doạ. Trong bốn phút ấy nó không làm một việc gì mà anh gọi được là một việc.
+Nó không hằn học. Nó không dọa. Trong bốn phút ấy nó không làm một việc gì mà anh gọi được là một việc.
 
 Nó chỉ ở đó, ở phía tây bắc, chếch lên, đã ở đó từ lâu, và nó cho anh biết là nó biết anh vừa hỏi ai.
 
@@ -5839,7 +5839,7 @@ Nó đợi.
 
 Nó đứng ở chỗ ấy bốn phút. Trong bốn phút ấy anh có bốn lần làm được một chỗ hụt nhưng anh không làm; nó biết là anh không làm, và nó không thúc.
 
-Một cái doạ thì phải doạ cho xong rồi mới đi. Cái này không doạ và cũng không đi. Nó ở lại đúng bốn phút rồi nó tự thôi, và cái giờ nó thôi là chín giờ hai mươi bảy tối, và anh biết giờ ấy vì Mai ở trong bếp và cái đài đang đọc bản tin giá cả.
+Một cái dọa thì phải dọa cho xong rồi mới đi. Cái này không dọa và cũng không đi. Nó ở lại đúng bốn phút rồi nó tự thôi, và cái giờ nó thôi là chín giờ hai mươi bảy tối, và anh biết giờ ấy vì Mai ở trong bếp và cái đài đang đọc bản tin giá cả.
 
 Trong bảy tháng sau đó nó tới thêm hai lần nữa, mỗi lần bốn phút, mỗi lần không nhích, mỗi lần đúng phía tây bắc.
 
@@ -5865,7 +5865,7 @@ Và anh biết chỗ hẹn, vì bên kia đếm cho anh khoảng cách theo lố
 
 Anh dùng nó và nó chạy. Anh không gọi tên nó. Anh chỉ nhân và chia.
 
-Tấm bìa các tông Diễm ghim lên tường trạm thực địa từ tháng 2 năm 2059 vẫn còn ở đó, hai dòng, và hai dòng ấy là hai yêu cầu bất khả mà một uỷ ban đã đưa ra cho cô tám năm trước.
+Tấm bìa các tông Diễm ghim lên tường trạm thực địa từ tháng 2 năm 2059 vẫn còn ở đó, hai dòng, và hai dòng ấy là hai yêu cầu bất khả mà một ủy ban đã đưa ra cho cô tám năm trước.
 
 Dòng thứ nhất đòi một nguồn công khai kiểm chứng được. Dòng thứ hai đòi một chuỗi đo độc lập không do cơ quan quân sự công bố.
 
@@ -6033,7 +6033,7 @@ Thư tới K-9 ngày 19 tháng 9.
 
 Trong bốn ngày ấy Elin làm việc của cô.
 
-Cô lấy mười một mẫu ở bốn chỗ dọc tuyến hậu cần, ghi toạ độ, ghi giờ, dán nhãn, và cô lập một bảng và cô nộp bảng ấy cho người phụ trách của tổ chức cứu trợ đúng thứ Sáu, vì hợp đồng đòi một bảng tuần.
+Cô lấy mười một mẫu ở bốn chỗ dọc tuyến hậu cần, ghi tọa độ, ghi giờ, dán nhãn, và cô lập một bảng và cô nộp bảng ấy cho người phụ trách của tổ chức cứu trợ đúng thứ Sáu, vì hợp đồng đòi một bảng tuần.
 
 Mười một mẫu ấy về sau có người dùng thật, và người dùng chúng là một tổ nghiên cứu ở Christchurch, và họ dẫn số liệu ấy trong hai bài, và cả hai bài không liên quan gì tới đêm ấy.
 
@@ -6083,13 +6083,13 @@ Elin mở cái hòm nhôm của cô ra ở nhà chờ chốt K-9 lúc gần bả
 
 Trong hòm có: một cân đĩa và bộ quả cân, hai cái thước lá, một cái thước dây, máy ảnh và bốn cuộn phim, mười bốn cái túi niêm phong có số, một tập biểu mẫu bàn giao ba mươi tờ in sẵn ba liên, và một cuốn sổ bìa cứng giấy kẻ ô, gáy khâu chỉ, chưa viết dòng nào.
 
-Cô đóng hòm lại và cô khoá nó.
+Cô đóng hòm lại và cô khóa nó.
 
 Cô không mở nó ra lần nữa.
 
 Trước khi đi, ở trạm, ngày 12 tháng 8, cô có làm một việc.
 
-Cô lấy cuốn sổ giấc mơ ra và cô ghi ba từ khoá vào cột cuối, và ba từ khoá ấy không phải của một giấc mơ, vì tháng ấy cô không mơ gì cả. Cô ghi chúng vì cô cần một chỗ để đặt ba chữ ấy xuống.
+Cô lấy cuốn sổ giấc mơ ra và cô ghi ba từ khóa vào cột cuối, và ba từ khóa ấy không phải của một giấc mơ, vì tháng ấy cô không mơ gì cả. Cô ghi chúng vì cô cần một chỗ để đặt ba chữ ấy xuống.
 
 Rồi cô đưa cột ấy cho Toản, đúng như chín năm nay.
 
@@ -6115,7 +6115,7 @@ Cậu ở tổ kiểm soát trung chuyển K-9 từ ngày 2 tháng chạp năm 2
 
 K-9 kiểm hai chiều. Chiều vào thì kiểm giấy đi đường, mã thông hành, và bản kê hàng. Chiều ra thì kiểm bản kê và niêm phong. Một ngày qua chốt chừng ba chục lượt xe, và trong ba chục lượt ấy có hai lượt là xe của chính K-9.
 
-Lượt thứ nhất là xe chở biểu mẫu, phụ tùng lẻ và bưu kiện vào sáu cụm hoả lực phía đông, đi lúc hai giờ sáng, về trước sáu giờ. Nó đi hai người, một lái và một ghi.
+Lượt thứ nhất là xe chở biểu mẫu, phụ tùng lẻ và bưu kiện vào sáu cụm hỏa lực phía đông, đi lúc hai giờ sáng, về trước sáu giờ. Nó đi hai người, một lái và một ghi.
 
 Người ghi có nhiệm vụ nhận lại tờ mục 7 của từng cụm, đối chiếu cột thứ hai với sổ, và ký.
 
@@ -6123,7 +6123,7 @@ Từ tháng 4 năm 2067, người ghi trong lượt ấy là Nhân, vì cậu l�
 
 Mười tháng ấy của cậu thì không có gì để kể.
 
-Cậu dậy lúc năm giờ hoặc lúc một giờ chiều hoặc lúc chín giờ tối tuỳ ca. Cậu ăn ở nhà ăn số hai. Cậu ghi. Ở K-9 không có tiếng bắn, vì K-9 cách vành đai bốn mươi hai cây về phía bắc, và bốn mươi hai cây thì cái tiếng ấy không tới, kể cả qua nền đất.
+Cậu dậy lúc năm giờ hoặc lúc một giờ chiều hoặc lúc chín giờ tối tùy ca. Cậu ăn ở nhà ăn số hai. Cậu ghi. Ở K-9 không có tiếng bắn, vì K-9 cách vành đai bốn mươi hai cây về phía bắc, và bốn mươi hai cây thì cái tiếng ấy không tới, kể cả qua nền đất.
 
 Ba tuần đầu cậu không ngủ được vì im.
 
@@ -6221,7 +6221,7 @@ Họ không biết ai đi. Họ không biết có ai đi hay không. Cái họ b
 
 Tổ bảo dưỡng của cụm 7-D thay xong bốn nòng trong hai mươi ba phút thay vì năm mươi phút, vì nòng thứ hai vào trơn và vì tổ ấy đã thay hai trăm mấy chục cái nòng trong hai năm và họ làm việc ấy tốt.
 
-Mục 5 của bản hướng dẫn nói khôi phục hoả lực ngay khi hoàn tất, không chờ hết khung giờ đã đăng ký.
+Mục 5 của bản hướng dẫn nói khôi phục hỏa lực ngay khi hoàn tất, không chờ hết khung giờ đã đăng ký.
 
 Tổ trưởng ký lúc 03:31 và cụm lên lúc 03:33.
 
@@ -6299,7 +6299,7 @@ Sổ tư trang của đơn vị có ba ô.
 
 Ô thứ nhất: một cái đồng hồ đeo tay, dây vải, mặt nứt góc dưới.
 
-Ô thứ hai: một cái ví, trong có ba tờ giấy tờ tuỳ thân và một tờ giấy gấp làm tư.
+Ô thứ hai: một cái ví, trong có ba tờ giấy tờ tùy thân và một tờ giấy gấp làm tư.
 
 Ô thứ ba: một con dao con.
 
@@ -6339,7 +6339,7 @@ Diễm nhận, và cô đọc cái bì thư trước khi mở, và cô ngồi im
 
 Rồi cô làm cái việc cô làm được: nói cho chị Liên biết những giấy tờ nào sẽ tới và tới theo thứ tự nào. Giấy báo tử trước, rồi biên bản, rồi quyết định trợ cấp; ba thứ ấy đi ba đường khác nhau, không đến cùng lúc, cái thứ ba có thể mất nửa năm.
 
-Cô nói cả chuyện ô người thân trong hồ sơ, và cô nói rằng nếu ô ấy không đúng thì phải làm một cái đơn đính chính, và cái đơn ấy phải có xác nhận của uỷ ban xã.
+Cô nói cả chuyện ô người thân trong hồ sơ, và cô nói rằng nếu ô ấy không đúng thì phải làm một cái đơn đính chính, và cái đơn ấy phải có xác nhận của ủy ban xã.
 
 Cô nói những chuyện đó bằng giọng đều, và cô biết hết, từng bước một, không phải vì cô đọc quy định.
 
@@ -6445,7 +6445,7 @@ Rồi ông nói thêm ba câu nữa, và ba câu ấy là ba câu ông đã sử
 
 Rồi ông làm một việc mà quy chế cho phép và trong mười ba năm chưa ai làm ở căn phòng ấy: ông xin nhường phần thời gian còn lại của mình cho một thành viên có ghế.
 
-Chủ toạ hỏi cho ai. Ông nói cho bà Osei.
+Chủ tọa hỏi cho ai. Ông nói cho bà Osei.
 
 Bà Osei nhận hai mươi giây và bà dùng hết hai mươi giây.
 
@@ -6473,17 +6473,17 @@ Bà Osei tới gặp bà Bhattacharya ngày 14 tháng 11 năm 2067 và hai ngư�
 
 Hai người nói về cơ chế rà soát.
 
-Bà Osei đưa ra một bản thảo bốn trang. Trong bốn trang ấy, cơ chế rà soát của năm 2069 được nâng thành một uỷ ban thường trực về hành lang trung chuyển, có nhiệm kỳ bốn năm, có ngân sách riêng lấy từ mục chi chung, có ban thư ký chín người, và có quyền yêu cầu số liệu từ mọi phân khu mà không cần qua ban thư ký của Hội Đồng.
+Bà Osei đưa ra một bản thảo bốn trang. Trong bốn trang ấy, cơ chế rà soát của năm 2069 được nâng thành một ủy ban thường trực về hành lang trung chuyển, có nhiệm kỳ bốn năm, có ngân sách riêng lấy từ mục chi chung, có ban thư ký chín người, và có quyền yêu cầu số liệu từ mọi phân khu mà không cần qua ban thư ký của Hội Đồng.
 
 Ghế chủ trì nhiệm kỳ thứ nhất, theo bản thảo, thuộc về một thành viên không nằm trong nhóm bốn ghế đông nhất.
 
-Trong mười bảy ghế thì có mười một ghế thoả điều kiện ấy. Bà Bhattacharya đọc bản thảo và bà đếm ra mười một, và bà cũng đếm ra rằng trong mười một ghế ấy chỉ có hai ghế đã bỏ phiếu trắng hai lần và vì thế không mắc nợ bên nào.
+Trong mười bảy ghế thì có mười một ghế thỏa điều kiện ấy. Bà Bhattacharya đọc bản thảo và bà đếm ra mười một, và bà cũng đếm ra rằng trong mười một ghế ấy chỉ có hai ghế đã bỏ phiếu trắng hai lần và vì thế không mắc nợ bên nào.
 
 Bà hỏi bà Osei một câu, và câu ấy là bà Osei có định ngồi vào cái ghế đó không.
 
 Bà Osei nói không.
 
-Bà nói không vì bà đã tính rằng nếu bà ngồi vào đó thì cả cái uỷ ban ấy sẽ bị đọc thành một chuyện khác, và bà nói câu đó ra thành lời, và đó là câu thành thật nhất trong bốn mươi phút.
+Bà nói không vì bà đã tính rằng nếu bà ngồi vào đó thì cả cái ủy ban ấy sẽ bị đọc thành một chuyện khác, và bà nói câu đó ra thành lời, và đó là câu thành thật nhất trong bốn mươi phút.
 
 Ngày 2 tháng chạp năm 2067, phái đoàn Ấn Độ cho ban thư ký biết họ sẽ không bỏ phiếu trắng ở kỳ họp tới.
 
@@ -6583,7 +6583,7 @@ Chín năm trước, ở Trạm Quan Sát Số 3, chính bà là người điề
 
 Bà không nhìn cái khay men trắng lấy một lần.
 
-Rourke xin phát biểu một phút sau khi có kết quả, và chủ toạ cho.
+Rourke xin phát biểu một phút sau khi có kết quả, và chủ tọa cho.
 
 Ông vẫn ngồi.
 
@@ -6687,13 +6687,13 @@ Bản đồ phân định in ngày 4 tháng 7 năm 2068, khổ lớn, tỉ lệ 
 
 Đường kẻ liền là hành lang trung chuyển. Nó rộng bốn trăm mét, dài mười một cây, chạy từ mép cấu trúc ra tới đầu tuyến hậu cần cũ, và nó nằm đúng chỗ con đường công vụ đông từng nằm.
 
-Đường kẻ đứt là vành đai cũ. Bốn mươi bốn cụm hoả lực. Ba mươi mốt cụm đã tháo tính tới tháng 10, mười ba cụm còn nguyên vì tháo một cụm mất chín ngày và ngân sách tháo nằm ở một mục chi khác với ngân sách vận hành.
+Đường kẻ đứt là vành đai cũ. Bốn mươi bốn cụm hỏa lực. Ba mươi mốt cụm đã tháo tính tới tháng 10, mười ba cụm còn nguyên vì tháo một cụm mất chín ngày và ngân sách tháo nằm ở một mục chi khác với ngân sách vận hành.
 
 Đường kẻ chấm là ranh giới khu vực hạn chế đi lại, và nó trùng với ranh giới cũ, vì chưa ai làm cái quyết định để đổi nó.
 
 Phần bỏ trống nằm ở góc trên bên phải, một hình chữ nhật rộng bằng bàn tay, không có đường kẻ nào bên trong, và ở giữa nó có bốn chữ in nghiêng: khu vực chưa xác định.
 
-Chú giải của bản đồ có mười bảy mục. Mục thứ mười bảy giải thích hình chữ nhật ấy bằng hai dòng, và hai dòng ấy nói rằng vị trí khu vực định cư sẽ do một uỷ ban thường trực đề xuất và Hội Đồng quyết định, và không nêu thời hạn.
+Chú giải của bản đồ có mười bảy mục. Mục thứ mười bảy giải thích hình chữ nhật ấy bằng hai dòng, và hai dòng ấy nói rằng vị trí khu vực định cư sẽ do một ủy ban thường trực đề xuất và Hội Đồng quyết định, và không nêu thời hạn.
 
 Hiệp định có hai mươi bốn điều và cái làm ra hai mươi bốn điều ấy chạy được là một cái thứ hai mươi lăm không nằm trong hiệp định.
 
@@ -6733,7 +6733,7 @@ Chuyện thứ nhất là vị trí khu vực định cư.
 
 Chuyện thứ hai là nếu một người bên kia chết ở đây thì lập giấy gì, và nếu một người bên này bị một người bên kia làm chết thì xử ở đâu, theo luật nào, và ai là bị hại.
 
-Chuyện thứ hai được đưa ra uỷ ban ngày 6 tháng 8 và nó ở đó tới hết năm.
+Chuyện thứ hai được đưa ra ủy ban ngày 6 tháng 8 và nó ở đó tới hết năm.
 
 Nó không phải là một câu hỏi triết học. Nó là một câu hỏi về biểu mẫu. Một người chết thì phải có một tờ giấy, và tờ giấy ấy phải có ô họ tên, ô ngày sinh, ô nơi cư trú, và ô nguyên nhân, và bên kia không có ô nào trong bốn ô ấy điền được.
 
@@ -6759,7 +6759,7 @@ Biên bản ấy được đóng vào tập hồ sơ gốc của hiệp định,
 
 Chuyện thứ tư là ai đếm.
 
-Chương trình cải tạo Sao Hoả công bố ngày 8 tháng 6 năm 2068, tám mươi bảy ngày sau cuộc biểu quyết.
+Chương trình cải tạo Sao Hỏa công bố ngày 8 tháng 6 năm 2068, tám mươi bảy ngày sau cuộc biểu quyết.
 
 Nó không phải là một chương trình mới. Ba trong bốn cơ quan tham gia đã có hồ sơ từ những năm 2040, và các hồ sơ ấy nằm im từ năm 2054, vì trong mười bốn năm ấy không ai có tiền cho một chuyện xa như thế.
 
@@ -6767,7 +6767,7 @@ Bây giờ thì có, vì ngân sách vận hành giao thức chuyển sang mục
 
 Chương trình được công bố như một tương lai chung, và trong bản công bố có một câu nói rằng loài người sẽ không còn phải tranh nhau chỗ đứng trên một hành tinh, và câu ấy do một người viết thật lòng.
 
-Trong sáu tuần sau đó, năm phái đoàn dẫn chương trình Sao Hoả trong phần phát biểu của mình ở uỷ ban thường trực, và cả năm đều dẫn nó ở chỗ nói về Điều 9.
+Trong sáu tuần sau đó, năm phái đoàn dẫn chương trình Sao Hỏa trong phần phát biểu của mình ở ủy ban thường trực, và cả năm đều dẫn nó ở chỗ nói về Điều 9.
 
 Lập luận có ba bước và cả ba bước đều đúng: khu vực định cư là một giải pháp tạm; giải pháp lâu dài là một hành tinh khác; nếu giải pháp lâu dài tới trong hai mươi năm thì việc nhượng đất bây giờ nên tính ở quy mô nhỏ hơn.
 
@@ -6775,7 +6775,7 @@ Bước thứ ba không sai về logic. Nó chỉ đứng trên một cái nếu
 
 Bà Osei ghi cả ba bước ấy vào biên bản, nguyên văn, và bà không phản đối, vì phản đối một lập luận đúng thì thua, và vì bà cần cái biên bản ấy còn nguyên chữ vào năm 2071.
 
-Trong bản công bố chương trình Sao Hoả có một cái mốc, và cái mốc ấy là chuyến người có mặt đầu tiên vào năm 2091.
+Trong bản công bố chương trình Sao Hỏa có một cái mốc, và cái mốc ấy là chuyến người có mặt đầu tiên vào năm 2091.
 
 Hai mươi ba năm.
 
@@ -6785,13 +6785,13 @@ Bà Osei có tra chuyện đó và bà tra nó trong một buổi chiều, và b
 
 Elin ba mươi tuổi.
 
-Tháng 8 năm 2068, ban thư ký uỷ ban thường trực mời cô ra trình bày trước phiên họp mở, ba mươi phút, về công việc của một tổ khảo sát dân sự trong vùng chiến sự.
+Tháng 8 năm 2068, ban thư ký ủy ban thường trực mời cô ra trình bày trước phiên họp mở, ba mươi phút, về công việc của một tổ khảo sát dân sự trong vùng chiến sự.
 
 Thư mời có ba dòng lý do và dòng thứ hai nói rằng tiếng nói của những người đã ở đó có giá trị đặc biệt.
 
 Cô đọc thư hai lần rồi cô viết thư từ chối.
 
-Thư từ chối của cô dài bốn dòng và trong bốn dòng ấy không có một chữ nào về lý do. Cô viết rằng cô không nhận lời, cô cảm ơn, cô đề nghị nếu uỷ ban cần số liệu thì uỷ ban gửi văn bản yêu cầu số liệu, và cô ký.
+Thư từ chối của cô dài bốn dòng và trong bốn dòng ấy không có một chữ nào về lý do. Cô viết rằng cô không nhận lời, cô cảm ơn, cô đề nghị nếu ủy ban cần số liệu thì ủy ban gửi văn bản yêu cầu số liệu, và cô ký.
 
 Toản có hỏi cô vì sao.
 
@@ -6819,13 +6819,13 @@ Cái cô làm thay vào đó thì mất mười một tuần và không ai nhìn
 
 Cô lập một bộ hồ sơ bàn giao cho mười chín điểm quan trắc.
 
-Bộ ấy dày hai trăm mười sáu trang. Nó gồm: toạ độ kèm mô tả đường tới từng điểm, có ảnh chụp chỗ cắm cọc mốc; quy trình lấy mẫu theo đúng cách cô vẫn làm từ năm 2058, có cả bước tráng điện cực lẫn lý do vì sao phải tráng; toàn bộ chuỗi số liệu mười năm chép tay, kèm ba chỗ đứt cùng lý do của cả ba. Cuối cùng là một danh mục những gì cô đã làm sai trong mười năm ấy, mười bốn mục, kể cả cái tuần cô cộng nhầm một cột và cái tháng cô để mẫu quá lâu trước khi đo.
+Bộ ấy dày hai trăm mười sáu trang. Nó gồm: tọa độ kèm mô tả đường tới từng điểm, có ảnh chụp chỗ cắm cọc mốc; quy trình lấy mẫu theo đúng cách cô vẫn làm từ năm 2058, có cả bước tráng điện cực lẫn lý do vì sao phải tráng; toàn bộ chuỗi số liệu mười năm chép tay, kèm ba chỗ đứt cùng lý do của cả ba. Cuối cùng là một danh mục những gì cô đã làm sai trong mười năm ấy, mười bốn mục, kể cả cái tuần cô cộng nhầm một cột và cái tháng cô để mẫu quá lâu trước khi đo.
 
 Cô lập nó vì cô sẽ không ở đây mãi, và vì một chuỗi số liệu chỉ dùng được nếu người sau đọc được nó mà không phải hỏi người trước.
 
 Ở cuối bộ hồ sơ có một trang không đánh số.
 
-Trang ấy nói về một người đàn ông tên Hoè, tám mươi bốn tuổi năm 2058, có một mảnh ruộng gần một con hói, và ông biết ranh giới đất mặn bằng cách nhìn một loại cỏ trong năm mươi năm, và chỗ đứt gãy đo bằng máy nằm trong khoảng mười một mét so với chỗ ông gõ gậy.
+Trang ấy nói về một người đàn ông tên Hòe, tám mươi bốn tuổi năm 2058, có một mảnh ruộng gần một con hói, và ông biết ranh giới đất mặn bằng cách nhìn một loại cỏ trong năm mươi năm, và chỗ đứt gãy đo bằng máy nằm trong khoảng mười một mét so với chỗ ông gõ gậy.
 
 Trên trang ấy có tên loại cỏ theo cách gọi ở xã, phiên âm theo cách Elin nghe được năm 2058, và một dòng ghi rằng cô chưa xác định được nó là loài nào.
 
@@ -6833,7 +6833,7 @@ Có bốn con số: chỗ ông gõ gậy năm 2058, và ba lần đo lại sau �
 
 Đám cỏ ấy bây giờ ở trên chỗ ông gõ gậy sáu mươi mốt mét.
 
-Ông Hoè mất năm 2061, tám mươi bảy tuổi. Từ năm 2061 tới nay, người đo đám cỏ ấy là Elin.
+Ông Hòe mất năm 2061, tám mươi bảy tuổi. Từ năm 2061 tới nay, người đo đám cỏ ấy là Elin.
 
 Trang ấy không đánh số vì nó không thuộc bộ số liệu, và cô để nó ở đó vì nếu bỏ nó ra thì hai trăm mười sáu trang kia không nói được cái gì đã có ở đây trước khi có chúng.
 
@@ -6889,7 +6889,7 @@ Lượt ngày 2 tháng 11 là lượt đầu tiên có người đi hết mườ
 
 Trời hôm ấy tốt. Âm mười chín độ, không gió, và người ta nói đó là một ngày đẹp so với tháng 11.
 
-Có bốn mươi mấy người đứng ở hai bên cuối hành lang. Trong bốn mươi mấy người ấy có mười một người của ba hãng tin, ba người của uỷ ban thường trực, tổ trực trạm kỹ thuật số hai, hai người của trạm y tế, và một số người không có nhiệm vụ gì ở đó.
+Có bốn mươi mấy người đứng ở hai bên cuối hành lang. Trong bốn mươi mấy người ấy có mười một người của ba hãng tin, ba người của ủy ban thường trực, tổ trực trạm kỹ thuật số hai, hai người của trạm y tế, và một số người không có nhiệm vụ gì ở đó.
 
 Người ta có dựng một cái khung để đặt máy quay, và cái khung ấy dựng lệch, và trong hai đoạn phim phát lại về sau thì chân trời nghiêng.
 
@@ -6899,7 +6899,7 @@ Mười một cây trong ba tiếng hai mươi chín phút. Người ta có tín
 
 Họ đi thành hàng, hàng cách hàng đều.
 
-Giãn cách hàng là chín mét bốn, và con số ấy có người đo, và người đo là một người của uỷ ban thường trực, đo bằng cách đếm cọc mốc bên đường vì cọc mốc cắm cách nhau năm mươi mét.
+Giãn cách hàng là chín mét bốn, và con số ấy có người đo, và người đo là một người của ủy ban thường trực, đo bằng cách đếm cọc mốc bên đường vì cọc mốc cắm cách nhau năm mươi mét.
 
 Ở chỗ mặt đường có băng, hai bên cùng hạ thấp rồi cùng nâng lên.
 
@@ -6935,7 +6935,7 @@ Ba người đếm, và ba người ấy đếm vì đếm là việc con ngư�
 
 Người thứ nhất là một hạ sĩ quan của tổ trực, và anh ta đếm ra bốn mươi sáu.
 
-Người thứ hai là một người của uỷ ban thường trực, đếm ra bốn mươi tư.
+Người thứ hai là một người của ủy ban thường trực, đếm ra bốn mươi tư.
 
 Người thứ ba là một y tá của trạm y tế, đếm ra năm mươi mốt, và chị đếm cả những cái được khiêng.
 
@@ -6969,13 +6969,13 @@ Sổ trực của trạm kỹ thuật số hai có bốn cột: giờ, nội dun
 
 Anh ta ghi con số ấy ra lề, bên phải cột thứ tư, bằng bút chì.
 
-Ba hôm sau, ngày 5 tháng 11, mười ba cụm hoả lực còn lại của vành đai vẫn còn nguyên ở chỗ cũ, vì ngân sách tháo nằm ở một mục chi khác.
+Ba hôm sau, ngày 5 tháng 11, mười ba cụm hỏa lực còn lại của vành đai vẫn còn nguyên ở chỗ cũ, vì ngân sách tháo nằm ở một mục chi khác.
 
 Lệnh cấm đi lại ban đêm trên bảy tuyến quốc lộ ở một tỉnh miền Trung vẫn chưa bỏ, vì cái lệnh ấy do quân khu ban hành năm 2062 và bỏ nó thì phải có một quyết định của quân khu.
 
 Giấy đi đường liên huyện vẫn bảy ngày.
 
-Khu vực định cư vẫn là một hình chữ nhật rỗng ở góc trên bên phải một tấm bản đồ in ngày 4 tháng 7, và tính tới ngày 5 tháng 11 thì uỷ ban thường trực đã họp về nó bốn lần và chưa có một đề xuất nào được đưa ra bỏ phiếu.
+Khu vực định cư vẫn là một hình chữ nhật rỗng ở góc trên bên phải một tấm bản đồ in ngày 4 tháng 7, và tính tới ngày 5 tháng 11 thì ủy ban thường trực đã họp về nó bốn lần và chưa có một đề xuất nào được đưa ra bỏ phiếu.
 
 Cái đổi thì có một cái.
 
@@ -7005,7 +7005,7 @@ Dòng cuối cùng của mục bốn: 690,0 mét.
 
 Chị Liên tỉnh dậy lúc ba giờ sáng ngày 14 tháng 11 và chị nằm im chừng một phút để tìm xem có chuyện gì.
 
-Chị làm cái việc chị vẫn làm khi có chuyện, tức là chị đi qua trong đầu từng thứ một theo thứ tự. Cửa phòng mẫu chị khoá lúc chín giờ. Cái tủ lạnh mẫu chị có coi lại. Nồi nước chị tắt bếp rồi. Ngoài sân không có tiếng chi. Trong nhà không có tiếng chi.
+Chị làm cái việc chị vẫn làm khi có chuyện, tức là chị đi qua trong đầu từng thứ một theo thứ tự. Cửa phòng mẫu chị khóa lúc chín giờ. Cái tủ lạnh mẫu chị có coi lại. Nồi nước chị tắt bếp rồi. Ngoài sân không có tiếng chi. Trong nhà không có tiếng chi.
 
 Trong nhà không có tiếng chi.
 
@@ -7129,7 +7129,7 @@ Elin ba mươi tuổi. Cô đi điểm 11 ngày 26 tháng 11 và cô đi vì cô
 
 Hôm ấy cô làm cả quy trình, đủ, không bỏ bước nào.
 
-Cô pha lại dung dịch chuẩn từ đầu, vì lô mua cuối cùng hết hạn từ tháng 7. Sấy kali clorua ở một trăm lẻ năm độ hai tiếng bằng cái tủ sấy của trạm, để nguội trong bình hút ẩm, cân, hoà bằng nước khử ion vừa đun sôi để nguội. Hiệu chuẩn ra 1,412 mS/cm ở hai mươi lăm độ, và giá trị chuẩn là 1,413.
+Cô pha lại dung dịch chuẩn từ đầu, vì lô mua cuối cùng hết hạn từ tháng 7. Sấy kali clorua ở một trăm lẻ năm độ hai tiếng bằng cái tủ sấy của trạm, để nguội trong bình hút ẩm, cân, hòa bằng nước khử ion vừa đun sôi để nguội. Hiệu chuẩn ra 1,412 mS/cm ở hai mươi lăm độ, và giá trị chuẩn là 1,413.
 
 Cô lấy sáu ống nguyên dạng, ba tầng, hai chỗ. Cô tráng điện cực giữa mỗi mẫu và cô ghi từng lần tráng vào cột bên phải, vì bản quy trình của chính cô nói phải ghi.
 
@@ -7191,13 +7191,13 @@ Elin nghe hết cả bốn phút.
 
 #### Chương 25: Hai mươi hai mét ống
 
-Biểu mẫu B-4, uỷ ban thường trực về hành lang trung chuyển, bản in lần thứ hai, tháng 3 năm 2069.
+Biểu mẫu B-4, ủy ban thường trực về hành lang trung chuyển, bản in lần thứ hai, tháng 3 năm 2069.
 
 Dòng đầu trang, in sẵn: Ngày ...... · Cấu trúc 690,0 m · Trạm ......
 
 Dòng chữ nhỏ ở góc dưới bên trái: bản in lần thứ nhất vẫn có giá trị cho tới khi dùng hết.
 
-Uỷ ban thường trực về hành lang trung chuyển họp phiên thứ nhất ngày 4 tháng 9 năm 2068, và tính tới cuối năm 2070 thì nó đã họp một trăm hai mươi sáu phiên.
+Ủy ban thường trực về hành lang trung chuyển họp phiên thứ nhất ngày 4 tháng 9 năm 2068, và tính tới cuối năm 2070 thì nó đã họp một trăm hai mươi sáu phiên.
 
 Ghế chủ trì nhiệm kỳ thứ nhất thuộc về bà Bhattacharya. Bà chủ trì tốt, đúng giờ, và bà đọc hết tài liệu trước mỗi phiên, và trong hai năm bà không bỏ phiên nào.
 
@@ -7205,7 +7205,7 @@ Bà Amara Osei là thành viên. Bà không ngồi ghế chủ trì và bà đã
 
 Cái bà làm thì không có tên trong bất cứ chức danh nào. Bà đọc dự thảo. Bà tìm ra chỗ hở. Bà viết lại hai dòng ở chỗ hở ấy rồi bà đưa cho ban thư ký kỹ thuật, và ban thư ký kỹ thuật đưa nó vào bản sau, và trong biên bản thì hai dòng ấy là của ban thư ký kỹ thuật.
 
-Tháng 2 năm 2069, phạm vi của uỷ ban được mở rộng từ hành lang sang cả khu vực định cư, vì hai chuyện ấy không tách ra được, vì nước của khu định cư đi qua hành lang và người của khu định cư đi qua hành lang. Cái quyết định mở rộng ấy dài hai dòng.
+Tháng 2 năm 2069, phạm vi của ủy ban được mở rộng từ hành lang sang cả khu vực định cư, vì hai chuyện ấy không tách ra được, vì nước của khu định cư đi qua hành lang và người của khu định cư đi qua hành lang. Cái quyết định mở rộng ấy dài hai dòng.
 
 Bà Osei viết hai dòng ấy.
 
@@ -7239,7 +7239,7 @@ Bà thử ba đường và cả ba đường đều dẫn về đúng cái bàn 
 
 Đường thứ tư không phải là bồi thường.
 
-Ngày 3 tháng 12 năm 2069, uỷ ban thường trực thông qua một quyết định về tổ chức lực lượng vận hành và bảo dưỡng tuyến cấp nước. Trong quyết định ấy có một mục chia tuyến thành bảy đoạn, mỗi đoạn gồm một người phụ trách tuần tra và một người dự bị; cả hai được tuyển tại chỗ, ưu tiên người đã cư trú trong khu vực.
+Ngày 3 tháng 12 năm 2069, ủy ban thường trực thông qua một quyết định về tổ chức lực lượng vận hành và bảo dưỡng tuyến cấp nước. Trong quyết định ấy có một mục chia tuyến thành bảy đoạn, mỗi đoạn gồm một người phụ trách tuần tra và một người dự bị; cả hai được tuyển tại chỗ, ưu tiên người đã cư trú trong khu vực.
 
 Mười bốn hộ ấy không được đền một đồng nào cho cái họ mất.
 
@@ -7295,7 +7295,7 @@ Trong bốn tuần sau đó có ba cơ quan vào cuộc.
 
 Người ta đi theo hướng chính trị. Người ta xem lại danh sách những người đã lên tiếng phản đối trong vùng, và danh sách ấy có hai mươi sáu tên, và người ta gặp mười chín trong hai mươi sáu người ấy. Người ta có một giả thuyết và giả thuyết ấy chặt chẽ và nó viết ra được thành bốn trang.
 
-Ngày 11 tháng 7, một người ở trạm cân sắt vụn cách đó bảy chục cây báo lên rằng tháng trước có người bán cho trạm bảy tạ mấy ống thép cùng loại, cắt khúc. Trạm có sổ; trong sổ có tên và số giấy tờ tuỳ thân.
+Ngày 11 tháng 7, một người ở trạm cân sắt vụn cách đó bảy chục cây báo lên rằng tháng trước có người bán cho trạm bảy tạ mấy ống thép cùng loại, cắt khúc. Trạm có sổ; trong sổ có tên và số giấy tờ tùy thân.
 
 Người bán là hai anh em, hai mươi tư và hai mươi bảy tuổi, ở cách tuyến ống chín cây.
 
@@ -7303,7 +7303,7 @@ Hai người ấy khai rằng họ biết đó là ống của tuyến nước, 
 
 Cả hai lời khai ấy đều được ghi nguyên văn.
 
-Bốn trang giả thuyết kia không bị huỷ. Nó nằm trong hồ sơ, ở phần các hướng đã kiểm tra, và về sau có hai bài báo dẫn lại nó, và cả hai bài đều dẫn phần giả thuyết chứ không dẫn phần sổ trạm cân.
+Bốn trang giả thuyết kia không bị hủy. Nó nằm trong hồ sơ, ở phần các hướng đã kiểm tra, và về sau có hai bài báo dẫn lại nó, và cả hai bài đều dẫn phần giả thuyết chứ không dẫn phần sổ trạm cân.
 
 Ivo Perak nghe chuyện ấy ở chỗ đổ dầu.
 
@@ -7335,7 +7335,7 @@ Cái xác được đưa về trạm kỹ thuật số hai lúc 15:40.
 
 Rồi tới phần chưa ai quyết được.
 
-Luật áp dụng trong hành lang là luật của quốc gia đăng ký phương tiện, và ở đây không có phương tiện nào. Trạm kỹ thuật số hai thuộc quyền quản lý của uỷ ban thường trực, và uỷ ban thường trực không phải là một cơ quan tư pháp và trong quy chế thành lập của nó không có một chữ nào về việc ấy. Người công nhân ấy mang quốc tịch của một nước. Nước ấy trả lời rằng thẩm quyền tài phán ngoài lãnh thổ của họ chỉ áp dụng cho một danh mục tội danh xác định trước; ở đây thì chưa xác định được bị hại.
+Luật áp dụng trong hành lang là luật của quốc gia đăng ký phương tiện, và ở đây không có phương tiện nào. Trạm kỹ thuật số hai thuộc quyền quản lý của ủy ban thường trực, và ủy ban thường trực không phải là một cơ quan tư pháp và trong quy chế thành lập của nó không có một chữ nào về việc ấy. Người công nhân ấy mang quốc tịch của một nước. Nước ấy trả lời rằng thẩm quyền tài phán ngoài lãnh thổ của họ chỉ áp dụng cho một danh mục tội danh xác định trước; ở đây thì chưa xác định được bị hại.
 
 Hồ sơ đi qua bốn nơi trong bảy tháng.
 
@@ -7373,7 +7373,7 @@ Người mở van là một kỹ thuật viên hai mươi chín tuổi. Ông ta 
 
 Giáo sư Elias Rourke có mặt ở buồng van hôm ấy.
 
-Ông bảy mươi bảy tuổi. Ông tới vì ban thư ký uỷ ban có mời, và bà Osei có nhắn một câu. Ông đi hai chặng bay với một chặng xe, mất bốn ngày cho một việc kéo dài bốn mươi giây.
+Ông bảy mươi bảy tuổi. Ông tới vì ban thư ký ủy ban có mời, và bà Osei có nhắn một câu. Ông đi hai chặng bay với một chặng xe, mất bốn ngày cho một việc kéo dài bốn mươi giây.
 
 Ông đứng được chừng sáu phút thì người ta đưa cho ông một cái ghế và ông ngồi xuống.
 
@@ -7597,7 +7597,7 @@ Trong mười bốn mục ấy có mục khối lượng, mục kích thước, 
 
 Không có mục nào hỏi bao nhiêu.
 
-Ngày 3 tháng 10 năm 2070, ban thư ký kỹ thuật gửi lên uỷ ban thường trực một văn bản ba trang.
+Ngày 3 tháng 10 năm 2070, ban thư ký kỹ thuật gửi lên ủy ban thường trực một văn bản ba trang.
 
 Văn bản ấy nói rằng theo vốn chín thứ đã xác lập, cái chuỗi bốn nhịp mà ba người của trạm nhận được ngày 14 tháng 4 năm 2068 đọc ra được, và nó đọc ra là dấu bắt đầu, một, dấu hết, và cái vừa rồi đúng.
 
@@ -7715,11 +7715,11 @@ Hai cái kia thì chị ghi vào cột ghi chú là không tìm thấy, và ch�
 
 Anh Thịnh tháo cái bảng gỗ ghi lịch ca ở sân giữa. Anh tháo bốn con vít; chỗ bốn con vít để lại bốn cái lỗ trên tường, anh trát lại bằng vữa trộn sẵn trong xô, miết cho phẳng.
 
-Bốn giờ chiều, người ta giao chìa khoá cho ông hiệu trưởng.
+Bốn giờ chiều, người ta giao chìa khóa cho ông hiệu trưởng.
 
 Ông hiệu trưởng năm mươi tư tuổi và ông là hiệu trưởng của trường ấy từ năm 2054, và trong bảy năm qua ông vẫn tới đây mỗi năm hai lần để ký các giấy tờ liên quan tới cái nhà.
 
-Ông nhận chìa khoá, đếm bốn cái, và ký.
+Ông nhận chìa khóa, đếm bốn cái, và ký.
 
 Rồi ông đi một vòng qua sáu phòng dãy A, và ở phòng thứ ba ông đứng lại chừng mười giây, và ông không nói gì cả, và chuyện ông đứng lại ở đó thì chỉ có Sarah nhìn thấy, vì chị đi sau ông chừng bốn bước.
 
@@ -7793,7 +7793,7 @@ Tờ cũ chị không bỏ. Nó nằm dưới tờ mới, gấp cùng nếp, và
 
 Từ hôm chép lại chị không mở tờ mới ra lần nào.
 
-Bảy năm rưỡi. Bảy năm rưỡi trong một túi áo blouse, và một cái túi áo blouse thì mỗi ngày có mồ hôi, có nước rửa tay, có cái nóng của một cái phòng mổ không có điều hoà, và mỗi tuần có hai lần giặt.
+Bảy năm rưỡi. Bảy năm rưỡi trong một túi áo blouse, và một cái túi áo blouse thì mỗi ngày có mồ hôi, có nước rửa tay, có cái nóng của một cái phòng mổ không có điều hòa, và mỗi tuần có hai lần giặt.
 
 Chị mở nó ra ở phòng trực, buổi tối, dưới cái đèn bàn.
 
@@ -7825,9 +7825,9 @@ Xe chạy được hai tiếng thì dừng bốn mươi phút ở một quán c�
 
 Ở quán có một cái đài đang mở. Chị nghe được ba phút cuối của bản tin và ba phút ấy nói về giá phân bón.
 
-Chị tới thị trấn lúc gần một giờ chiều. Chị hỏi ở bến, và người ở bến chỉ chị ra chợ. Chị hỏi ở chợ, và hai người ở chợ nói không biết, và người thứ ba nói bà lên uỷ ban mà hỏi.
+Chị tới thị trấn lúc gần một giờ chiều. Chị hỏi ở bến, và người ở bến chỉ chị ra chợ. Chị hỏi ở chợ, và hai người ở chợ nói không biết, và người thứ ba nói bà lên ủy ban mà hỏi.
 
-Người ở uỷ ban tra sổ hộ khẩu và tìm ra trong mười lăm phút, vì thị trấn ấy nhỏ và vì cái tên ấy không phải cái tên phổ biến.
+Người ở ủy ban tra sổ hộ khẩu và tìm ra trong mười lăm phút, vì thị trấn ấy nhỏ và vì cái tên ấy không phải cái tên phổ biến.
 
 Người ấy nói địa chỉ và nói thêm một câu, và câu ấy là bà đi ra đó thì hỏi nhà bên cạnh.
 
@@ -7951,7 +7951,7 @@ Dòng thứ năm: viết bằng tay phải. Từ tháng 8 năm 2066. Cách: đ�
 
 Cột thứ ba của dòng thứ năm có một nét gạch mờ ở dưới, và cái nét ấy Mai gạch ngay hôm cô viết dòng ấy, vì cuốn vở đã hết chỗ từ tháng giêng và cái cách kia đã thôi dùng được từ trước khi cô viết nó ra.
 
-Cô không xoá dòng ấy đi. Cái nét ấy chỉ có cô hiểu.
+Cô không xóa dòng ấy đi. Cái nét ấy chỉ có cô hiểu.
 
 Dòng thứ mười: ngủ quá bốn tiếng liền. Cô biết chuyện này từ 2064 và cô viết nó xuống tháng 5 năm 2068.
 
@@ -8125,7 +8125,7 @@ Sửa nó thì phải có hai người. Một người ở trên tháo mối cũ
 
 Thiên trèo lên.
 
-Nó trèo lên vì nó nhẹ, và vì nó mười hai tuổi và tay nó khoẻ, và vì có một dòng trên vách buồng trong ghi từ tháng 5 năm 2066.
+Nó trèo lên vì nó nhẹ, và vì nó mười hai tuổi và tay nó khỏe, và vì có một dòng trên vách buồng trong ghi từ tháng 5 năm 2066.
 
 Không ai trong nhà nói ra chuyện ấy hôm nay và cũng chưa ai nói ra chuyện ấy lần nào.
 
@@ -8201,7 +8201,7 @@ Rồi anh buông chân thang ra, và hai cha con khiêng cái thang vòng ra sau
 
 #### Chương 29: Vết dao cuối cùng
 
-Bảng tin uỷ ban xã, tường phía đông, dưới mái che.
+Bảng tin ủy ban xã, tường phía đông, dưới mái che.
 
 Từ tháng 8 năm 2069, người dán thôi dán bản tin. Bó về thì cất vào cặp. Ở góc phải tấm bảng có một tờ giấy kẻ tay, và trên tờ giấy ấy có ba dòng viết bằng bút mực.
 
@@ -8399,7 +8399,7 @@ Cô đong gạo, vo, chắt, và bắc lên. Cô làm cả bốn việc ấy đ�
 
 Trong ngăn kéo cái bàn ở gian ngoài có một tờ đơn.
 
-Nó là mẫu đơn đề nghị đính chính thông tin trong hồ sơ, một tờ, hai mặt, lấy ở uỷ ban xã ngày 19 tháng 11 năm 2067.
+Nó là mẫu đơn đề nghị đính chính thông tin trong hồ sơ, một tờ, hai mặt, lấy ở ủy ban xã ngày 19 tháng 11 năm 2067.
 
 Mặt trước có mười một ô.
 
@@ -8589,7 +8589,7 @@ Từ tháng chạp năm 2062, mọi chuyến bay dân dụng qua hành lang phí
 
 Cô hỏi ba nơi trong mười ngày.
 
-Nơi thứ nhất trả lời rằng việc riêng có một thủ tục riêng, và thủ tục ấy đòi giấy xác nhận thân nhân hợp pháp hoá lãnh sự, và hợp pháp hoá mất bốn đến sáu tuần. Nơi thứ hai trả lời rằng họ cấp được giấy đi đường tuyến nội địa. Nơi thứ ba là tổ chức cứu trợ, và tổ chức cứu trợ chỉ mua vé cho người có tên trong danh sách nhân sự của một chương trình đang chạy.
+Nơi thứ nhất trả lời rằng việc riêng có một thủ tục riêng, và thủ tục ấy đòi giấy xác nhận thân nhân hợp pháp hóa lãnh sự, và hợp pháp hóa mất bốn đến sáu tuần. Nơi thứ hai trả lời rằng họ cấp được giấy đi đường tuyến nội địa. Nơi thứ ba là tổ chức cứu trợ, và tổ chức cứu trợ chỉ mua vé cho người có tên trong danh sách nhân sự của một chương trình đang chạy.
 
 Tiền thì Diễm có cách xoay và Diễm đã nói ra cách ấy vào ngày thứ tư. Chỗ đắt là bốn đến sáu tuần, cộng chặng bay vòng, cộng chuyện quay lại, vì mã thông hành ra một chiều thì không tự có chiều ngược lại.
 
@@ -8617,7 +8617,7 @@ Cô viết thư trả lời ngay chiều hôm ấy, và cô viết bốn dòng, 
 
 Ông để nó lên bàn và đẩy sang phía cô.
 
-Tờ ấy viết tay, một mặt, mười bốn dòng. Dòng thứ nhất là tên và số điện thoại của một người ở nhà tang lễ, và bên cạnh có ghi trong ngoặc là đã trả tiền năm 2055. Dòng thứ hai là chỗ để hồ sơ bảo hiểm. Dòng thứ tư là chỗ khoá van nước chính, và ông vẽ cả một cái hình vuông nhỏ ở lề để chỉ chỗ. Dòng cuối cùng nói cái tủ lạnh phải rút điện trước khi khoá cửa, nếu không thì mùa hè nó chảy nước.
+Tờ ấy viết tay, một mặt, mười bốn dòng. Dòng thứ nhất là tên và số điện thoại của một người ở nhà tang lễ, và bên cạnh có ghi trong ngoặc là đã trả tiền năm 2055. Dòng thứ hai là chỗ để hồ sơ bảo hiểm. Dòng thứ tư là chỗ khóa van nước chính, và ông vẽ cả một cái hình vuông nhỏ ở lề để chỉ chỗ. Dòng cuối cùng nói cái tủ lạnh phải rút điện trước khi khóa cửa, nếu không thì mùa hè nó chảy nước.
 
 Ở góc trên bên phải có một cái ngày, và cái ngày ấy là tháng 6 năm 2063.
 
@@ -8645,7 +8645,7 @@ Bà Veenstra sáu mươi ba tuổi và vẫn ở phòng cũ, tầng hai, cửa t
 
 Bà không hỏi mười hai năm ấy như thế nào. Bà hỏi bộ số liệu.
 
-Elin mang theo bộ hồ sơ bàn giao, hai trăm mười sáu trang, bản sao chụp, đóng ba cái kẹp. Hồ sơ gồm toạ độ mười chín điểm quan trắc kèm ảnh chỗ cắm cọc mốc; quy trình lấy mẫu có cả bước tráng điện cực lẫn lý do phải tráng; toàn bộ chuỗi mười năm chép tay với ba chỗ đứt cùng nguyên nhân từng chỗ; và một danh mục mười bốn mục những việc cô đã làm sai trong mười năm ấy.
+Elin mang theo bộ hồ sơ bàn giao, hai trăm mười sáu trang, bản sao chụp, đóng ba cái kẹp. Hồ sơ gồm tọa độ mười chín điểm quan trắc kèm ảnh chỗ cắm cọc mốc; quy trình lấy mẫu có cả bước tráng điện cực lẫn lý do phải tráng; toàn bộ chuỗi mười năm chép tay với ba chỗ đứt cùng nguyên nhân từng chỗ; và một danh mục mười bốn mục những việc cô đã làm sai trong mười năm ấy.
 
 Bà Veenstra đọc phần chuỗi số trước, rồi đọc danh mục mười bốn mục, và bà đọc danh mục ấy lâu hơn.
 
@@ -8657,7 +8657,7 @@ Chữ trong bảng chú thích ở trang một trăm bốn mươi in nhỏ, vì 
 
 Vỏ đồng, gấp mười, xếp lại thì bằng đốt ngón tay cái. Cô mua nó năm thứ hai, hàng cũ, và người bán nói dùng bốn chục năm nữa vẫn được.
 
-Cô mở nó ra và đọc dòng chú thích, và dòng ấy nói con số ở cột thứ năm là con số của dịch chiết bão hoà chứ không phải của huyền phù một phần năm, và hai cái ấy không đổi cho nhau bằng một hệ số.
+Cô mở nó ra và đọc dòng chú thích, và dòng ấy nói con số ở cột thứ năm là con số của dịch chiết bão hòa chứ không phải của huyền phù một phần năm, và hai cái ấy không đổi cho nhau bằng một hệ số.
 
 Cô đọc đúng cả dòng, và cái kính lúp vẫn tốt.
 
@@ -8665,7 +8665,7 @@ Cô xếp nó lại và bỏ vào ngăn trong.
 
 Trong hai trăm mười sáu trang có một trang không đánh số.
 
-Nó nằm ở cuối, sau trang hai trăm mười sáu. Nó nói về một người đàn ông tên Hoè, về tên một loại cỏ theo cách gọi ở xã kèm phiên âm năm 2058, và có một dòng ghi rằng người viết chưa xác định được nó là loài nào. Rồi bốn con số: chỗ ông gõ gậy năm 2058, và ba lần đo lại năm 2060, năm 2065, và tháng 9 năm 2068.
+Nó nằm ở cuối, sau trang hai trăm mười sáu. Nó nói về một người đàn ông tên Hòe, về tên một loại cỏ theo cách gọi ở xã kèm phiên âm năm 2058, và có một dòng ghi rằng người viết chưa xác định được nó là loài nào. Rồi bốn con số: chỗ ông gõ gậy năm 2058, và ba lần đo lại năm 2060, năm 2065, và tháng 9 năm 2068.
 
 Bà Veenstra hỏi trang này có đánh số không.
 
@@ -8827,17 +8827,17 @@ Từ ngày mồng một tháng 11, nhà kho phía đông có một cuốn sổ t
 
 Trong ba tháng đầu, câu hỏi được gửi đi năm nơi.
 
-Nơi thứ nhất là uỷ ban thường trực. Uỷ ban trả lời rằng quy chế thành lập của uỷ ban không có điều khoản nào về giam giữ, và uỷ ban không thể tự cho mình một thẩm quyền mà văn bản thành lập không cho.
+Nơi thứ nhất là ủy ban thường trực. Ủy ban trả lời rằng quy chế thành lập của ủy ban không có điều khoản nào về giam giữ, và ủy ban không thể tự cho mình một thẩm quyền mà văn bản thành lập không cho.
 
 Nơi thứ hai và nơi thứ ba là hai cơ quan tư pháp của hai quốc gia đã trả lời hồ sơ 2069/HL/001 năm trước. Cả hai nói cùng một chuyện: thẩm quyền tài phán của họ áp dụng cho một danh mục tội danh xác định trước, còn ở đây thì chưa xác định được cả tội danh lẫn tư cách của người bị buộc.
 
 Nơi thứ tư là ban thư ký của Hội Đồng. Ban thư ký trả lời rằng việc này cần một quyết định của Hội Đồng, và đưa nó vào chương trình làm việc thì cần một thành viên có ghế đề nghị.
 
-Nơi thứ năm là bộ phận pháp chế của tổ chức cứu trợ. Họ trả lời trong mười ngày, rằng cái loài người có cho trường hợp này là ba thứ, và cả ba đều giả định rằng người ấy đứng trước một cái toà.
+Nơi thứ năm là bộ phận pháp chế của tổ chức cứu trợ. Họ trả lời trong mười ngày, rằng cái loài người có cho trường hợp này là ba thứ, và cả ba đều giả định rằng người ấy đứng trước một cái tòa.
 
 Bà Amara Osei đọc cả năm văn bản trả lời vào tháng 3 năm 2071.
 
-Bà viết một đề nghị dài hai dòng, và hai dòng ấy đề nghị uỷ ban ghi nhận rằng chưa có khung pháp lý, và ghi nhận rằng tình trạng hiện tại là tình trạng tạm thời không có thời hạn. Đề nghị được thông qua ở phiên 141 và ghi vào biên bản.
+Bà viết một đề nghị dài hai dòng, và hai dòng ấy đề nghị ủy ban ghi nhận rằng chưa có khung pháp lý, và ghi nhận rằng tình trạng hiện tại là tình trạng tạm thời không có thời hạn. Đề nghị được thông qua ở phiên 141 và ghi vào biên bản.
 
 Bà ghi số hiệu biên bản ấy vào trang cuối sổ tay, dưới một số hiệu khác, và ở đó bây giờ có hai dòng.
 
@@ -8873,11 +8873,11 @@ Không có tuyên bố nào. Không có một câu nào để chép lại, khôn
 
 Ông Sund có vào nhà kho ấy ba lần trong mười bốn tuần, mỗi lần chừng một phút, và ông vào vì bản hướng dẫn nói người chỉ huy phải trực tiếp kiểm tra chỗ ít nhất một lần mỗi tháng, và bản hướng dẫn ấy là bản hướng dẫn về kho vật tư.
 
-Lần thứ hai ông vào là buổi trưa ngày 21 tháng giêng. Ông kiểm bốn thứ theo mẫu: cửa, khoá, chỗ dột, và lối thoát. Nhà kho dột một chỗ ở góc phía bắc từ tháng 8 năm ngoái; ông ghi vào sổ là dột, sang tháng 2 tổ hậu cần vá nó, vì có phiếu và vì vá một chỗ dột mất hai tiếng.
+Lần thứ hai ông vào là buổi trưa ngày 21 tháng giêng. Ông kiểm bốn thứ theo mẫu: cửa, khóa, chỗ dột, và lối thoát. Nhà kho dột một chỗ ở góc phía bắc từ tháng 8 năm ngoái; ông ghi vào sổ là dột, sang tháng 2 tổ hậu cần vá nó, vì có phiếu và vì vá một chỗ dột mất hai tiếng.
 
 Trong một phút ấy, cái ở trong nhà kho không đổi gì cả. Con số ở từ kế lúc ông vào và lúc ông ra là một con số.
 
-Ông ra, đóng cửa, khoá, và ghi giờ.
+Ông ra, đóng cửa, khóa, và ghi giờ.
 
 Từ tháng 3 năm 2071, số của từ kế bắt đầu xuống.
 
@@ -8935,11 +8935,11 @@ Người thư ký soạn công văn hỏi ý kiến vào ngày 18 tháng 9 năm 
 
 Anh ta tra danh sách, đọc cả hai dòng, và đọc luôn cả cột ghi chú.
 
-Anh ta không in công văn ấy ra. Anh ta để nó trong tệp dự thảo, và cuối tháng thì tệp dự thảo được dọn theo lệ, và anh ta xoá nó cùng với mười bảy tệp khác.
+Anh ta không in công văn ấy ra. Anh ta để nó trong tệp dự thảo, và cuối tháng thì tệp dự thảo được dọn theo lệ, và anh ta xóa nó cùng với mười bảy tệp khác.
 
 Anh ta hai mươi chín tuổi. Anh ta không biết dòng thứ hai ấy là ai và anh ta không phải biết, vì cột ghi chú đã trả lời rồi.
 
-Cái danh sách ấy không bị xoá. Nó vẫn có hai dòng, và cả hai dòng vẫn nằm đó, và ai mở nó ra cũng đọc được cả hai.
+Cái danh sách ấy không bị xóa. Nó vẫn có hai dòng, và cả hai dòng vẫn nằm đó, và ai mở nó ra cũng đọc được cả hai.
 
 Ngày 4 tháng 10 năm 2071, tổ gỡ hai cái từ kế ở hai góc nhà kho phía đông.
 
@@ -8957,7 +8957,7 @@ Trong lịch ấy, nhà kho phía đông có một dòng. Cột thứ nhất ghi
 
 #### Chương 32: Nói ra cũng chẳng để làm gì
 
-Triển lãm ảnh Mười Lăm Năm, nhà văn hoá huyện, mở cửa từ ngày 2 tháng 8 năm 2070, vào cửa tự do.
+Triển lãm ảnh Mười Lăm Năm, nhà văn hóa huyện, mở cửa từ ngày 2 tháng 8 năm 2070, vào cửa tự do.
 
 Bốn mươi bảy ảnh treo trên tường, chú thích in trên giấy dán vào góc dưới khung.
 
@@ -8977,7 +8977,7 @@ Hồ sơ cuối cùng cậu lập xong tháng 5 năm 2067. Từ đó tới nay c
 
 Cậu chưa công bố một hồ sơ nào.
 
-Ngày mồng hai tháng 8, cậu đi coi cái triển lãm ở nhà văn hoá huyện, vì hôm ấy cậu lên huyện lấy giấy gia hạn cho trạm và triển lãm thì ở ngay bên cạnh.
+Ngày mồng hai tháng 8, cậu đi coi cái triển lãm ở nhà văn hóa huyện, vì hôm ấy cậu lên huyện lấy giấy gia hạn cho trạm và triển lãm thì ở ngay bên cạnh.
 
 Bốn mươi bảy ảnh. Cậu đi hết một vòng trong mười tám phút.
 
@@ -9219,7 +9219,7 @@ Từ tháng chạp năm 2068 ông làm ở một đội xây dựng trên thị 
 
 Cái ông làm không phải rà phá. Rà phá là việc của hai tổ, mười bốn người, tuổi từ hai mươi sáu tới bốn mươi mốt, và họ đi trước.
 
-Ở vành đai cũ có bốn mươi bốn cụm hoả lực. Tính tới tháng 9 năm 2070 thì ba mươi chín cụm đã tháo. Năm cụm còn lại thì tháo một cụm mất chín ngày, và ngân sách tháo nằm ở một mục chi khác, và mục chi ấy hết tiền từ quý hai.
+Ở vành đai cũ có bốn mươi bốn cụm hỏa lực. Tính tới tháng 9 năm 2070 thì ba mươi chín cụm đã tháo. Năm cụm còn lại thì tháo một cụm mất chín ngày, và ngân sách tháo nằm ở một mục chi khác, và mục chi ấy hết tiền từ quý hai.
 
 Quanh mỗi chỗ cụm đã tháo còn lại một vùng bán kính hai trăm mét, và trong vùng ấy có đạn chưa nổ, có cáp chôn, có bồn dầu, có móng bê tông, và có mười hai năm đồ thừa của người ở.
 
@@ -9279,7 +9279,7 @@ Quy trình vào vùng chưa xong có bốn bước, và bước thứ hai là b�
 
 Máy dò thì kêu cả với cái kim loại người ta mang trên người, nên trước khi vào thì mỗi người bỏ hết kim loại vào một cái khay nhôm ở nhà ca, và người trực ghi vào sổ: tên, giờ ra, giờ vào.
 
-Trong khay bỏ chìa khoá, tiền xu, khoá thắt lưng, đồng hồ, và bút.
+Trong khay bỏ chìa khóa, tiền xu, khóa thắt lưng, đồng hồ, và bút.
 
 Sổ khay có bốn cột. Cột thứ tư là cột ghi chú, và trong chín tháng nó có ba dòng, và cả ba dòng đều về thời tiết.
 
@@ -9291,17 +9291,17 @@ Kỹ sư của phần đường là một người tên Alex, năm mươi mốt 
 
 Tay trái ông ta yếu. Ông ta cầm đèn bằng tay phải và kẹp cái bảng vào giữa cánh tay trái với người, và ông ta làm việc ấy nhanh và gọn nên người mới tới thì hai ba tuần mới nhận ra.
 
-Ngày thứ nhất ông ta bỏ vào khay: một chùm chìa khoá, một cái đồng hồ, một cái bút bi có vỏ kim loại, và một cái nhẫn.
+Ngày thứ nhất ông ta bỏ vào khay: một chùm chìa khóa, một cái đồng hồ, một cái bút bi có vỏ kim loại, và một cái nhẫn.
 
 Cái nhẫn ấy ông ta lấy từ túi áo trong bên phải chứ không phải từ ngón tay.
 
 Nó bằng bạc, trơn, và nó nhỏ. Nó không phải cỡ tay ông ta.
 
-Ra khỏi vùng thì ông ta lấy lại bốn thứ. Chìa khoá vào túi quần, đồng hồ vào cổ tay, bút vào túi ngực, và cái nhẫn vào túi áo trong bên phải.
+Ra khỏi vùng thì ông ta lấy lại bốn thứ. Chìa khóa vào túi quần, đồng hồ vào cổ tay, bút vào túi ngực, và cái nhẫn vào túi áo trong bên phải.
 
 Ông Đô thấy chuyện đó ngày thứ nhất và thấy lại ngày thứ tư, và ông không hỏi.
 
-Ông cũng bỏ khay. Ông bỏ một cái đồng hồ, một cái bật lửa, và một chùm chìa khoá.
+Ông cũng bỏ khay. Ông bỏ một cái đồng hồ, một cái bật lửa, và một chùm chìa khóa.
 
 Trong túi áo trong bên trái của ông có một tờ giấy, và giấy thì máy dò không kêu, nên ông không phải bỏ nó ra.
 
@@ -9329,7 +9329,7 @@ Trong hai trang có một bảng. Ở dòng ống thép, cột số lượng d�
 
 Con số thứ nhất là nhiệt độ âm mà tuyến chịu được không phải sấy. Con số thứ hai là chín ngày, tức là thời gian thay một đoạn hỏng nếu có ống ở kho.
 
-Ở chân trang có một chú thích dẫn số hiệu một văn bản một trang, nộp cho ban thư ký uỷ ban tháng 7 năm 2070 bởi một cố vấn thường trực.
+Ở chân trang có một chú thích dẫn số hiệu một văn bản một trang, nộp cho ban thư ký ủy ban tháng 7 năm 2070 bởi một cố vấn thường trực.
 
 Ông Đô đọc cái định mức ấy vì ông phải ký nhận. Ông đọc cả bảng, và ông thấy con số chín ngày là con số của người biết việc, và ông nói với người hậu cần một câu là cái ni ai làm mà làm đúng hè.
 
@@ -9620,7 +9620,7 @@ Năm 2071, ở cột thứ ba của mục số 402, Bảo Thư ghi lại đúng 
 
 *Chưa xảy ra.*
 
-Cô sống bằng việc khâu vá. Cô nhận vá và may lại quần áo cho người trong xóm từ năm 2060, chừng hai chục cái một tháng, và tiền công thì lấy bằng gạo hoặc bằng tiền tuỳ nhà. Việc ấy làm ở gian ngoài, cạnh cái bàn có chồng vở, và cô làm nó vào ban ngày.
+Cô sống bằng việc khâu vá. Cô nhận vá và may lại quần áo cho người trong xóm từ năm 2060, chừng hai chục cái một tháng, và tiền công thì lấy bằng gạo hoặc bằng tiền tùy nhà. Việc ấy làm ở gian ngoài, cạnh cái bàn có chồng vở, và cô làm nó vào ban ngày.
 
 Ba mươi mốt quyển vở chép tay hồi 2058 nay đã thành một trăm mấy chục quyển, nằm trong hai cái thùng riêng, không phải năm cái thùng kia.
 
