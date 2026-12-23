@@ -248,8 +248,13 @@
   text-decoration: none;
   transition: border-color var(--dur-short) ease, background-color var(--dur-short) ease;
 }
-.haunt__icon--discord { width: 1.05rem; height: 1.05rem; background: currentColor; -webkit-mask: url("discord.svg") center / contain no-repeat; mask: url("discord.svg") center / contain no-repeat; }
-button.haunt { color: inherit; cursor: pointer; }
+.haunt__icon--discord, .haunt__icon--youtube { width: 1.05rem; height: 1.05rem; background: currentColor; -webkit-mask: var(--logo) center / contain no-repeat; mask: var(--logo) center / contain no-repeat; }
+.haunt__icon--discord { --logo: url("discord.svg"); }
+.haunt__icon--youtube { --logo: url("youtube.svg"); }
+button.haunt { color: var(--color-accent); cursor: pointer; }
+.haunt__go--copy svg { display: block; width: .72rem; height: .72rem; }
+.haunt__status:not(:empty) { color: var(--color-ink-soft); font-size: .71rem; }
+.haunt.is-copied .haunt__go--copy { display: none; }
 .haunt:hover {
   border-color: var(--color-accent-border);
   background: var(--amber-soft-bg);
@@ -260,6 +265,8 @@ button.haunt { color: inherit; cursor: pointer; }
 @media (max-width: 36rem) {
   .hero h1 { font-size: clamp(2.4rem, 10vw, 3.45rem); }
   .contact-find__list { display: grid; }
+  .contact-find__list .haunt { width: 100%; }
+  .contact-find__list .haunt__go, .contact-find__list .haunt__status:not(:empty) { margin-inline-start: auto; }
 }
 
 /* ===== TRANG CHỦ CHÍNH VÀ CÁC TRANG CHỦ CON ===== */
