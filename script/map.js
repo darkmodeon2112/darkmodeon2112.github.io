@@ -39,7 +39,7 @@
     children: [
       {
         path: 'theworldofninecontinents/',
-        vi: 'The World of Nine Continents', en: 'The World of Nine Continents',
+        vi: 'Nine Continents', en: 'Nine Continents',
         noteVi: 'Biên niên sử chín đại lục, bảy chủng tộc và hơi thở tuần hoàn của đất trời.',
         noteEn: 'Chronicle of nine continents, seven races, and the breathing cycle of earth and sky.',
         children: [

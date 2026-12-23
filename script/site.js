@@ -51,7 +51,7 @@
   };
 
   var MUSIC_GROUPS = {
-    // Trang chủ và trang Chín Đại Lục dùng chung một bảng nhạc.
+    // Trang chủ và trang Nine Continents dùng chung một bảng nhạc.
     main: {
       labelVi: 'Tuyển tập',
       labelEn: 'Collection',

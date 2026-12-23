@@ -16,6 +16,16 @@
   line-height: 1;
   letter-spacing: -.03em;
 }
+.world-alias {
+  margin: 0 auto .9rem;
+  color: var(--color-ink-soft);
+  font: 500 .86rem/1.45 var(--font-body);
+  letter-spacing: .03em;
+}
+.world-alias__name {
+  color: var(--color-ink);
+  font-weight: 600;
+}
 .tagline {
   max-width: 41ch;
   margin: 0 auto 1.4rem;
