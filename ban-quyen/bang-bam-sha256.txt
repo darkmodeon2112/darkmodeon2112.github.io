@@ -9,6 +9,7 @@
 # Cập nhật 22/12/2026 (4): gộp trang Tác giả vào trang chủ và cập nhật bảng băm SHA-256 (tác phẩm và âm thanh giữ nguyên).
 # Cập nhật 22/12/2026 (5): tinh gọn trang chủ, bỏ hai trang mục lục rời (chuyển hướng thẳng sang phòng đọc), bổ sung thông tin Quyển I & II của Vòng Tuần Hoàn Người Gieo Hạt và cập nhật bảng băm SHA-256 (tác phẩm và âm thanh giữ nguyên).
 # Cập nhật 22/12/2026 (6): dọn dẹp tệp/thư mục thừa (gitattributes.txt, tac-gia/), loại bỏ mã CSS/JS/HTML không còn sử dụng và cập nhật bảng băm SHA-256 (tác phẩm và âm thanh giữ nguyên).
+# Cập nhật 23/12/2026: thiết kế lại đoạn dẫn giữa hai quyển của Vòng Tuần Hoàn Người Gieo Hạt và cập nhật bảng băm SHA-256 (tác phẩm và âm thanh giữ nguyên).
 #
 # PHẦN A: băm của 3 bản nhạc ở trạng thái GỐC (trước khi bổ sung thẻ ID3, commit 503b1b0).
 # 423895c500406002a6ae857c749f4f0e411ab0236991c875a4af7676592656d0  audio/beyond-the-pale-horizon.mp3  (gốc / original)
@@ -80,9 +81,9 @@ f3081473ac2ab90d33aa36ca2dbbdfd345c0b6bf9415629eac51337079dece04  style/music.cs
 1856e004cb6b08c1e237b88c6e840a303fdcfd2020f9d874594dae9a0e715737  style/ornament.css
 d314aa9a72092319f4d79ae7f75feca7e16f999ced3fd50b4043e1f941a8586f  style/reader.css
 c28b02846a3fffd34d50e1f3eb0f1441dbf8cb572be581b915f02f9a5ca39759  style/site.css
-6e8480327d9d52cd0feadfde4f88b190da5e0ad62541d754c94b4699d5981dfa  style/sowers.css
+9ad2157b03a9f35b53841e47046c25f0101155607809cc70bea53bc6865d56f5  style/sowers.css
 7e312d933e8f5297e7647e0c7f79d74b141517e2daca48b18e166332ee8a10b8  style/world.css
-6fc113dd76c7206e65b5a03cfef697f9dafab12108536950708c8b9375a2c8b5  thesowerscycle/index.html
+ae1b3b3f38d482a3b42130debe8663e1cd5ee3b365f6cc23d755844428cf5297  thesowerscycle/index.html
 b1f05450104a05cb6fe2079e1c2e42c0fb230f56601ed64c785b0a2c8cf89bed  thesowerscycle/khuc-ai-ca-cho-nhung-ke-vo-danh/doc/index.html
 e8b1c490269dd0a89e3858d6e4ed86611b33d5756e02ab721d2748891177ff47  thesowerscycle/khuc-ai-ca-cho-nhung-ke-vo-danh/doc/khuc-ai-ca-cho-nhung-ke-vo-danh-offline.js
 b19aaf8fd7cbb0e053c4b92343f39da076e57956cc0050114710e2243929839f  thesowerscycle/khuc-ai-ca-cho-nhung-ke-vo-danh/doc/khuc-ai-ca-cho-nhung-ke-vo-danh.md
