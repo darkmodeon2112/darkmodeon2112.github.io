@@ -25,7 +25,7 @@
 <link rel="stylesheet" href="style/fonts.css?v=20261206-4">
 <link rel="stylesheet" href="tokens.css?v=20261206-10">
 <link rel="stylesheet" href="style/site.css?v=20261222-2">
-<link rel="stylesheet" href="style/home.css?v=20261222-7">
+<link rel="stylesheet" href="style/home.css?v=20261223-2">
 <link rel="stylesheet" href="style/ornament.css?v=20261222-2">
 <link rel="stylesheet" href="style/map.css?v=20261222-1">
 <script type="application/ld+json">
@@ -259,6 +259,13 @@
               <span class="haunt__go" aria-hidden="true">↗</span>
             </a>
           </li>
+          <li>
+            <button class="haunt" type="button" id="copyDiscordBtn" data-copy="darkmodeon2112">
+              <span class="haunt__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-8 8H4l2-3.200A8 8 0 1 1 21 12z"/><path d="M9 12h.01M13 12h.01M17 12h.01"/></svg></span>
+              <span class="haunt__text"><span class="haunt__name">Discord</span><span class="haunt__handle">@darkmodeon2112</span></span>
+              <span class="haunt__go" aria-live="polite" data-i18n data-vi="Sao chép" data-en="Copy">Sao chép</span>
+            </button>
+          </li>
         </ul>
       </div>
     </div>
@@ -364,6 +371,22 @@
       onLanguageChange: function (lang) { renderResume(lang); }
     };
     renderResume();
+  })();
+</script>
+<script>
+  (function () {
+    var btn = document.getElementById('copyDiscordBtn');
+    if (!btn || !navigator.clipboard) return;
+    var label = btn.querySelector('.haunt__go');
+    var timer = null;
+    function say(vi, en) { label.textContent = document.documentElement.lang === 'en' ? en : vi; }
+    btn.addEventListener('click', function () {
+      navigator.clipboard.writeText(btn.getAttribute('data-copy')).then(function () {
+        say('Đã sao chép', 'Copied');
+        clearTimeout(timer);
+        timer = setTimeout(function () { say('Sao chép', 'Copy'); }, 1800);
+      }, function () {});
+    });
   })();
 </script>
 <script src="script/map.js?v=20261222-5"></script>

@@ -248,6 +248,7 @@
   text-decoration: none;
   transition: border-color var(--dur-short) ease, background-color var(--dur-short) ease;
 }
+button.haunt { color: inherit; cursor: pointer; }
 .haunt:hover {
   border-color: var(--color-accent-border);
   background: var(--amber-soft-bg);
