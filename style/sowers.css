@@ -104,6 +104,234 @@
 }
 
 /* ================= NHỊP CẦU BIÊN TẬP (QUYỂN I -> QUYỂN II) ================= */
+.duet {
+  --duet-ash: #525d63;
+  --duet-ledger-bg: #f6f3ec;
+  --duet-ledger-ink: #343c40;
+  --duet-ledger-border: #cfc9bc;
+  --duet-ledger-margin: rgb(148 76 62 / .28);
+  max-width: var(--reading-width);
+  margin-inline: auto;
+}
+
+:root[data-theme="sepia"] .duet {
+  --duet-ash: #525956;
+  --duet-ledger-bg: #ece3cf;
+  --duet-ledger-ink: #363a37;
+  --duet-ledger-border: #c4bba6;
+  --duet-ledger-margin: rgb(140 72 56 / .26);
+}
+
+:root[data-theme="dark"] .duet {
+  --duet-ash: #9faeb5;
+  --duet-ledger-bg: #1f2122;
+  --duet-ledger-ink: #d4dce0;
+  --duet-ledger-border: #3a3f42;
+  --duet-ledger-margin: rgb(186 112 96 / .26);
+}
+
+.duet__head {
+  text-align: center;
+  margin-block-end: clamp(1.45rem, 3.5vw, 2rem);
+}
+
+.duet__head h2 {
+  max-width: 24ch;
+  margin: 0 auto .7rem;
+  font: 600 clamp(1.75rem, 4.4vw, 2.45rem)/1.16 var(--font-display);
+  color: var(--color-ink);
+  text-wrap: balance;
+}
+
+.duet__head p {
+  max-width: 56ch;
+  margin: 0 auto;
+  color: var(--color-ink-soft);
+  font: italic 400 .96em/1.68 var(--font-text);
+  text-wrap: balance;
+}
+
+.duet__voice {
+  position: relative;
+  padding: clamp(1.25rem, 3vw, 1.7rem) clamp(1.35rem, 3.4vw, 2rem);
+  border-radius: .65rem;
+  contain: layout style;
+}
+
+.duet__bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: .2rem 1rem;
+  padding-block-end: .68rem;
+  margin-block-end: .85rem;
+}
+
+.duet__voice h3 {
+  margin: 0;
+  font: 600 clamp(1.5rem, 3.2vw, 1.88rem)/1.18 var(--font-display);
+}
+
+.duet__year {
+  margin: 0;
+  font: 600 clamp(1.42rem, 3.3vw, 1.92rem)/1 var(--font-display);
+  font-variant-numeric: lining-nums tabular-nums;
+  letter-spacing: .02em;
+}
+
+.duet__prose {
+  margin: 0;
+  font-size: .95em;
+  line-height: 1.74;
+  text-wrap: pretty;
+}
+
+/* Quyển I: giọng sử thi ấm sáng, giữ hoa văn góc lá và ánh than dịu của cả trang */
+.duet__voice--anthem {
+  border: 1px solid var(--amber-soft-border);
+  background-color: var(--paper-raised);
+  background-image:
+    var(--orn-c-tl, none),
+    var(--orn-c-tr, none),
+    var(--orn-c-bl, none),
+    var(--orn-c-br, none),
+    radial-gradient(95% 80% at 50% 108%, var(--amber-soft-bg), transparent 72%);
+  background-repeat: no-repeat;
+  background-size: 18px 18px, 18px 18px, 18px 18px, 18px 18px, 100% 100%;
+  background-position:
+    left 7px top 7px,
+    right 7px top 7px,
+    left 7px bottom 7px,
+    right 7px bottom 7px,
+    0 0;
+  box-shadow:
+    inset 0 0 0 4px var(--paper-raised),
+    inset 0 0 0 5px color-mix(in srgb, var(--orn-line, var(--color-accent-border)) 34%, transparent),
+    var(--orn-card-shadow, none);
+  color: var(--color-ink);
+}
+
+.duet__voice--anthem .duet__bar {
+  border-block-end: 1px dashed color-mix(in srgb, var(--color-accent-gold-border) 68%, transparent);
+}
+
+.duet__voice--anthem h3 {
+  font-style: italic;
+  color: var(--color-accent);
+}
+
+.duet__voice--anthem .duet__year {
+  color: var(--color-accent);
+  opacity: .88;
+}
+
+/* Trục thời gian: sợi chỉ mảnh nối hai mùa, ba dấu thoi chuyển ấm sang nguội */
+.duet__hinge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: .52rem;
+  padding: .75rem 0;
+  background: linear-gradient(
+    to bottom,
+    var(--color-accent-gold-border),
+    var(--color-ink-soft) 50%,
+    var(--duet-ledger-border)
+  ) center / 1px 100% no-repeat;
+}
+
+.duet__hinge i {
+  width: 5px;
+  height: 5px;
+  transform: rotate(45deg);
+  background: var(--color-accent);
+  box-shadow: 0 0 0 3px var(--color-paper);
+}
+
+.duet__hinge i:nth-child(2) {
+  width: 4px;
+  height: 4px;
+  background: var(--color-ink-soft);
+}
+
+.duet__hinge i:nth-child(3) {
+  background: var(--duet-ash);
+}
+
+/* Quyển II: trang sổ trực trầm lạnh, đường kẻ đầu trang đôi và lề chỉ mảnh */
+.duet__voice--ledger {
+  padding-inline-start: clamp(2.15rem, 4.6vw, 2.85rem);
+  border: 1px solid var(--duet-ledger-border);
+  background-color: var(--duet-ledger-bg);
+  color: var(--duet-ledger-ink);
+  box-shadow:
+    inset 0 3px 0 0 var(--duet-ledger-bg),
+    inset 0 4px 0 0 color-mix(in srgb, var(--duet-ash) 30%, transparent),
+    inset 0 -3px 0 0 var(--duet-ledger-bg),
+    inset 0 -4px 0 0 color-mix(in srgb, var(--duet-ash) 18%, transparent),
+    var(--orn-card-shadow, none);
+}
+
+.duet__voice--ledger::before {
+  content: "";
+  position: absolute;
+  inset-block: .85rem;
+  inset-inline-start: clamp(1.05rem, 2.4vw, 1.45rem);
+  width: 1px;
+  background: var(--duet-ledger-margin);
+}
+
+.duet__voice--ledger .duet__bar {
+  border-block-end: 1px solid color-mix(in srgb, var(--duet-ash) 24%, transparent);
+}
+
+.duet__voice--ledger h3 {
+  letter-spacing: .01em;
+  color: var(--duet-ash);
+}
+
+.duet__voice--ledger .duet__year {
+  color: var(--duet-ash);
+  opacity: .86;
+}
+
+/* Quyển III: sợi chỉ lắng xuống hạt giống chờ mùa */
+.duet__seed {
+  position: relative;
+  text-align: center;
+  padding-block-start: 2.1rem;
+}
+
+.duet__seed::before {
+  content: "";
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline-start: 50%;
+  width: 1px;
+  height: 1.5rem;
+  transform: translateX(-50%);
+  background: linear-gradient(to bottom, var(--duet-ledger-border), var(--color-accent-gold-border));
+}
+
+.duet__seed span {
+  display: block;
+  width: 16px;
+  height: 22px;
+  margin: 0 auto .62rem;
+  background: var(--color-accent-gold);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 22'%3E%3Cpath d='M8 2C11.4 6.2 13.4 9.9 13.4 13.3C13.4 17 11 19.8 8 19.8C5 19.8 2.6 17 2.6 13.3C2.6 9.9 4.6 6.2 8 2Z' fill='none' stroke='%23000' stroke-width='1.2' stroke-dasharray='2.2 2' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='8' cy='13.6' r='1.35' fill='%23000'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 22'%3E%3Cpath d='M8 2C11.4 6.2 13.4 9.9 13.4 13.3C13.4 17 11 19.8 8 19.8C5 19.8 2.6 17 2.6 13.3C2.6 9.9 4.6 6.2 8 2Z' fill='none' stroke='%23000' stroke-width='1.2' stroke-dasharray='2.2 2' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='8' cy='13.6' r='1.35' fill='%23000'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+.duet__seed p {
+  margin: 0;
+  color: var(--color-ink-soft);
+  font: italic 600 clamp(1.12rem, 2.5vw, 1.32rem)/1.45 var(--font-display);
+  text-wrap: balance;
+}
+
 /* ================= DANH SÁCH BA QUYỂN (HUB) ================= */
 .volume-stack {
   display: grid;
@@ -485,33 +713,3 @@
     transition: none;
   }
 }
-
-/* Nhịp cầu: hai giọng trên một trục thời gian */
-.duet{max-width:44rem;margin-inline:auto;--ember:#a34e00;--ledger:#3d5361;--ledger-bg:#edf0ee;--ledger-ink:#2c3a43}
-:root[data-theme="sepia"] .duet{--ledger-bg:#e6e1cf}
-:root[data-theme="dark"] .duet{--ember:#f39c34;--ledger:#9db8c8;--ledger-bg:#182025;--ledger-ink:#cbd8df}
-.duet__head{text-align:center;margin-bottom:2.25rem}
-.duet__head h2{font:600 clamp(1.8rem,6.5vw,2.6rem)/1.18 var(--font-display);text-wrap:balance;margin:0 0 1rem}
-.duet__head p{font:italic 1.02rem/1.75 var(--font-text);color:var(--color-ink-soft);margin:0}
-.duet__voice{padding:1.5rem 1.35rem 1.75rem}
-.duet__year{font:500 clamp(2.8rem,15vw,4.8rem)/1 var(--font-display);margin:0;font-variant-numeric:lining-nums}
-.duet__voice h3{font:600 1.5rem/1.3 var(--font-display);margin:.15rem 0 .8rem}
-.duet__voice h3+p{font:1rem/1.85 var(--font-text);margin:0}
-/* Quyển I: vòm sáng, than hồng dâng từ chân trang */
-.duet__voice--anthem{text-align:center;border:1px solid var(--color-accent-gold-border);border-radius:10rem 10rem 4px 4px;padding-top:3rem;background:radial-gradient(120% 70% at 50% 108%,rgb(224 123 22/.34),transparent 70%),var(--paper-raised);color:var(--color-ink)}
-.duet__voice--anthem .duet__year,.duet__voice--anthem h3{color:var(--ember)}
-.duet__voice--anthem h3{font-style:italic}
-/* Trục thời gian: ba hạt, ấm dần sang lạnh */
-.duet__hinge{display:flex;flex-direction:column;align-items:center;gap:.7rem;padding:.8rem 0;background:linear-gradient(var(--ember),var(--ledger)) center/1px 100% no-repeat}
-.duet__hinge i{width:7px;height:11px;border-radius:50%;background:var(--ember)}
-.duet__hinge i:nth-child(2){background:var(--color-ink-soft)}
-.duet__hinge i:nth-child(3){background:var(--ledger)}
-/* Quyển II: trang sổ trực kẻ dòng, lề đỏ */
-.duet__voice--ledger{position:relative;padding-left:3rem;background:var(--ledger-bg);color:var(--ledger-ink);border-top:3px double var(--ledger)}
-.duet__voice--ledger::before{content:"";position:absolute;inset:0 auto 0 2rem;width:1px;background:rgb(176 62 48/.55)}
-.duet__voice--ledger .duet__year,.duet__voice--ledger h3{color:var(--ledger)}
-.duet__voice--ledger h3+p{line-height:2rem;background:repeating-linear-gradient(transparent 0 calc(2rem - 1px),rgb(100 125 140/.28) 0 2rem)}
-/* Quyển III: hạt còn nằm dưới đất */
-.duet__seed{text-align:center;padding-top:1.5rem}
-.duet__seed span{display:block;width:12px;height:18px;margin:0 auto .9rem;border:1.5px dashed var(--color-accent-gold);border-radius:50%;transform:rotate(18deg)}
-.duet__seed p{font:italic 600 1.3rem/1.5 var(--font-display);color:var(--color-ink-soft);margin:0}
