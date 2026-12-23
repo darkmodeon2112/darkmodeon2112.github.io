@@ -5572,7 +5572,7 @@ Cậu nghe câu ấy năm 2059, trong một cái bếp, từ một người khô
 
 Cậu nói với một thằng lính mười chín tuổi tên Chuẩn, người cùng tổ, trong lúc hai đứa ngồi chờ nòng nguội. Cậu nói vụng. Cậu bắt đầu bằng một câu về chuyện có người nói là bên đó cũng có đứa không muốn qua, rồi cậu thấy câu ấy nghe ngu nên cậu nói lại từ đầu.
 
-"Tao có nghe một bà nói," cậu nói. "Bà nói chúng nó cũng biết sợ. Bà nói y như rứa. Tao nhớ tới chừ."
+"Tao có nghe một bà nói." Cậu nói. "Bà nói chúng nó cũng biết sợ. Bà nói y như rứa. Tao nhớ tới chừ."
 
 Thằng Chuẩn cười.
 
