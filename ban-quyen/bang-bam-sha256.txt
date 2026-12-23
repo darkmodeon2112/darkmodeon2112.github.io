@@ -14,6 +14,7 @@
 # Cập nhật 23/12/2026 (3): sửa lỗi chính tả, thống nhất cách đặt dấu thanh (Quyển II) và dấu ba chấm (Hành Trình Của Lyra), đồng bộ chính tả tiếng Anh trên giao diện và cập nhật bảng băm SHA-256 (âm thanh giữ nguyên).
 # Cập nhật 23/12/2026 (4): dùng dấu ba chấm cho các câu thoại giọng trầm, kéo dài, thở dài hoặc ngưng bặt và cập nhật bảng băm SHA-256.
 # Cập nhật 23/12/2026 (5): câu thoại đã trọn ý kết bằng dấu chấm thay cho dấu phẩy và cập nhật bảng băm SHA-256.
+# Cập nhật 23/12/2026 (6): bỏ dấu phẩy trước ngoặc kép ở các câu thoại bị lời dẫn chen ngang và cập nhật bảng băm SHA-256.
 #
 # PHẦN A: băm của 3 bản nhạc ở trạng thái GỐC (trước khi bổ sung thẻ ID3, commit 503b1b0).
 # 423895c500406002a6ae857c749f4f0e411ab0236991c875a4af7676592656d0  audio/beyond-the-pale-horizon.mp3  (gốc / original)
@@ -93,8 +94,8 @@ a046e8bb42be6cad6c024fd3d2a2b591fe6e9ed6d516adf01a20c31986dd7d98  thesowerscycle
 bbbbaa2270ad948a6d98f2d1f0d8993fdf8baf42120da8f585ab9d437ee757e2  thesowerscycle/khuc-ai-ca-cho-nhung-ke-vo-danh/doc/khuc-ai-ca-cho-nhung-ke-vo-danh.md
 37ba2435620ee95632f20c99819fc8cde4631711bc29d7f827906d0ea8557575  thesowerscycle/khuc-ai-ca-cho-nhung-ke-vo-danh/index.html
 3f38e4ec3889083bb40c74961690009d310f622d54a3b987066c44a5bbb48d86  thesowerscycle/khuc-ca-hy-vong/doc/index.html
-0cb644ef89f5f3691ea428cfa36717ffe4832b19ef63b1c24ed2b01abe4975a4  thesowerscycle/khuc-ca-hy-vong/doc/khuc-ca-hy-vong-offline.js
-5aed0d0ac98dbdef1fd0973f2ceb77fc95502b7f893ea00dd59a55040c974070  thesowerscycle/khuc-ca-hy-vong/doc/khuc-ca-hy-vong.md
+075c677e0af1fdd4755c2bc25fca23e99de490ce8dfdd998805336c35faa6851  thesowerscycle/khuc-ca-hy-vong/doc/khuc-ca-hy-vong-offline.js
+0a77ccc55d7cca0209c689b4739b82687d124bba1b90c18c69c25d63ae2b7d74  thesowerscycle/khuc-ca-hy-vong/doc/khuc-ca-hy-vong.md
 073dd1951d4726bf3a50369d63bf638d720f354af5b7f579650b37806d800a0a  thesowerscycle/khuc-ca-hy-vong/index.html
 1ef983d559aa998020d4376cb1a06ce0933e3f0f830b1cc1bfbb61e98a018794  theworldofninecontinents/hanh-trinh-cua-lyra/doc/index.html
 abe9d6d6b5b2dd7d480b1b3dcc399140dde6e38e1a84faa49e7fed039cbb62f9  theworldofninecontinents/hanh-trinh-cua-lyra/doc/lyra-offline.js
