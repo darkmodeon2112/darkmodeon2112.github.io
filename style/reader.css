@@ -1201,8 +1201,7 @@ button { font-family: inherit; }
 @media (max-width: 36rem) {
   .reader-topbar__inner { gap: 0.3rem; }
   #tocToggleBtn { min-width: 0; padding-inline: 0.48rem; gap: 0.25rem; }
-  .reader-toc-badge { min-width: auto; }
-  #tocToggleBtn > span:not(.reader-toc-badge) { display: none; }
+  .reader-toc-badge { display: none; }
   .reader-topbar__actions { gap: 0.25rem; }
   #displayToggleBtn { min-width: 2.35rem; padding-inline: 0.35rem; }
   .music-fab { width: 2.35rem; min-width: 2.35rem; padding-inline: 0; }
