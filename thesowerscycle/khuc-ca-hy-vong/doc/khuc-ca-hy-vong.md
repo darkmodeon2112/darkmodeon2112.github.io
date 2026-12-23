@@ -99,7 +99,7 @@ Mai rời làng Gò Sen vào lúc sớm tinh mơ. Sương trắng giăng là là
 
 Bà Lành đứng tiễn cháu ngay đầu ngõ. Bà không khóc. Dáng người nhỏ thó đứng im giữa màn sương sớm, một tay giơ lên vẫy chậm rãi cho đến khi khúc quanh con đường đất đỏ che khuất hẳn bóng Mai.
 
-Mai không thể biết rằng đó là lần cuối cùng cô được nhìn thấy bà ngoại nguyên vẹn như thế, chưa bị tang thương phủ bóng. Trước khi rẽ vào vạt rừng thưa, cô ngoái lại nhìn đầu ngõ lần chót. Cổ họng cô thắt chặt vì buồn, nhưng sâu dưới lồng ngực lại cựa quậy một cảm giác khó gọi tên - hệt như hạt mầm lần đầu cảm thấy lớp đất nẻ phía trên vừa rạn ra, hé lối cho mình đội đất đi lên.
+Mai không thể biết rằng đó là lần cuối cùng cô được nhìn thấy bà ngoại nguyên vẹn như thế. Trước khi rẽ vào vạt rừng thưa, cô ngoái lại nhìn đầu ngõ lần chót. Cổ họng cô thắt chặt vì buồn, nhưng sâu dưới lồng ngực lại cựa quậy một cảm giác khó gọi tên - hệt như hạt mầm lần đầu cảm thấy lớp đất nẻ phía trên vừa rạn ra, hé lối cho mình đội đất đi lên.
 
 Con đường phía trước còn mờ mịt, chẳng ai biết sẽ dẫn về đâu. Nhưng trong ngực cô gái nhỏ, một đốm lửa âm ỉ đã bén rễ, bé nhỏ mà gan lì, giống vệt sáng đầu tiên rạng lên ở chân trời rất xa.
 
