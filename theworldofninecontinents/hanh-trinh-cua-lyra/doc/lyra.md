@@ -180,7 +180,7 @@ Cả gian lò bánh bỗng rơi vào khoảng lặng. Chỉ còn tiếng khúc c
 
 “Chắc tại sương sớm nay dày quá nên chúng lười dậy thôi ạ.” Lyra cố giữ giọng thật nhẹ nhàng, nở một nụ cười tươi rói.
 
-“Ừ, chắc vậy.” Ông Bram gật đầu, cúi xuống tiếp tục nhào khối bột trên bàn. Nhưng Lyra để ý thấy nhịp tay ấn bột của ông chậm hơn hẳn mọi ngày, và đôi lông mày rậm vẫn khẽ nhíu lại.
+“Ừ, chắc vậy…” Ông Bram gật đầu, cúi xuống tiếp tục nhào khối bột trên bàn. Nhưng Lyra để ý thấy nhịp tay ấn bột của ông chậm hơn hẳn mọi ngày, và đôi lông mày rậm vẫn khẽ nhíu lại.
 
 Rời khỏi lò bánh, Lyra men theo những con ngõ lát đá cuội đã mòn nhẵn qua hàng trăm năm để đi giao từng ổ bánh. Ở nhà trưởng làng Odric, bà vợ trưởng làng như thường lệ lại dúi thêm vào túi cô hai quả táo đỏ mọng, và Lyra lại phải từ chối lấy lệ đúng hai lần trước khi ngoan ngoãn nhận lấy. Đến xưởng rèn, bác Garon đang đứng càu nhàu bên bễ lửa vì thanh sắt nung mãi không chịu mềm, còn ở quán trọ đầu làng, bàn ghế vẫn xếp gọn gàng vì suốt từ đầu tháng tới giờ chưa có thêm đoàn lữ khách nào ghé qua.
 
@@ -378,7 +378,7 @@ Phải mất gần một giờ đồng hồ vừa kéo vừa đẩy với sự t
 
 Chưa đầy nửa tiếng sau, tin tức đã lan khắp ngôi làng nhỏ. Bà Hesta là người đầu tiên bước qua cửa, theo sau là ông Bram tay xách nồi súp nóng, bác thợ rèn Garon và cuối cùng là trưởng làng Odric cùng vài thanh niên trai tráng. Căn phòng khách chật hẹp của Lyra lập tức trở nên ngột ngạt.
 
-“Cháu không thể giữ người của Tháp Bạch Ngân ở đây được, Lyra.” Giọng ông Odric trầm xuống đầy lo âu. “Cháu không biết anh ta đang trốn chạy khỏi điều gì, hay đã mang thứ tai họa nào vào làng đâu.”
+“Cháu không thể giữ người của Tháp Bạch Ngân ở đây được, Lyra…” Giọng ông Odric trầm xuống đầy lo âu. “Cháu không biết anh ta đang trốn chạy khỏi điều gì, hay đã mang thứ tai họa nào vào làng đâu…”
 
 “Anh ấy bị thương nặng lắm, bác không thể đẩy anh ấy ra ngoài lúc này được.” Lyra đứng chắn trước giường, hai tay nắm chặt.
 
@@ -444,13 +444,13 @@ Một nhịp rung khẽ truyền qua lòng bàn tay cô. Hạt cát tro đang b�
 
 Cô lấy hơi. Một lần, rồi lần nữa. Cô nhớ cái muôi chạm thành nồi vào phách nào, nhớ cả lúc phải ngừng khuấy để lấy hơi cho câu cuối. Chỉ có lời và điệu là tìm mãi chẳng ra.
 
-“À… hóa ra là như vậy.” Lyra thì thầm, lòng chợt se lại một chút. Nhưng khi nhìn thấy chiếc đồng hồ nằm im và sương trên cửa kính đã tan, cô lại nhẹ nhàng xoa đầu Pippi đang run rẩy rúc sát vào đầu gối mình. “Không sao đâu, chỉ là một bài hát thôi mà. Tớ vẫn còn nhớ cậu và mọi người ở đây.”
+“À… hóa ra là như vậy…” Lyra thì thầm, lòng chợt se lại một chút. Nhưng khi nhìn thấy chiếc đồng hồ nằm im và sương trên cửa kính đã tan, cô lại nhẹ nhàng xoa đầu Pippi đang run rẩy rúc sát vào đầu gối mình. “Không sao đâu, chỉ là một bài hát thôi mà. Tớ vẫn còn nhớ cậu và mọi người ở đây.”
 
 Đêm đó, Lyra quyết định thu dọn hành trang. Cả căn nhà gỗ nhỏ bé chỉ gói gọn lại trong vài bộ quần áo vải thô, cuốn sổ bìa da khâu chỉ đỏ, sổ ghi chép ma pháp, vài lọ thảo dược sấy khô và cuộn dây gai. Sáng sớm hôm sau, khi sương mù còn giăng kín lối mòn, trưởng làng Odric đã tìm đến trước khi cô kịp mở cửa.
 
 Ông không nói nhiều, chỉ lặng lẽ đặt lên mặt bàn một mẩu vải lanh trắng ngà đã ngả màu thời gian, giống hệt dải ruy băng Lyra đang buộc trên mái tóc hạt dẻ.
 
-“Hai mươi mốt năm trước, vào một đêm rừng Rễ Bạc bỗng phát sáng rực rỡ đến tận hừng đông, bác đã tìm thấy cháu nằm dưới chân cột đá phía đông.” Ông Odric nói, giọng trầm ấm nhưng ẩn chứa nỗi nghẹn ngào. “Cháu khi ấy còn đỏ hỏn, quấn trong mảnh vải này cùng dải ruy băng kia. Bác chưa từng kể với ai, vì bác luôn mong cháu có thể lớn lên bình yên như bao đứa trẻ khác ở Oakhaven. Nhưng giờ đây, có lẽ số phận đã gọi tên cháu rồi.”
+“Hai mươi mốt năm trước, vào một đêm rừng Rễ Bạc bỗng phát sáng rực rỡ đến tận hừng đông, bác đã tìm thấy cháu nằm dưới chân cột đá phía đông…” Ông Odric nói, giọng trầm ấm nhưng ẩn chứa nỗi nghẹn ngào. “Cháu khi ấy còn đỏ hỏn, quấn trong mảnh vải này cùng dải ruy băng kia. Bác chưa từng kể với ai, vì bác luôn mong cháu có thể lớn lên bình yên như bao đứa trẻ khác ở Oakhaven. Nhưng giờ đây, có lẽ số phận đã gọi tên cháu rồi…”
 
 Lyra đưa tay chạm lên dải ruy băng trên tóc, sống mũi cay xè. Cô bước tới ôm chầm lấy ông lão gầy gò đã âm thầm che chở cho mình suốt bao năm qua.
 
@@ -542,7 +542,7 @@ Cael rút thanh kiếm cùn ra khỏi vỏ, đứng chắn ngay trước mặt L
 
 “Thưa Thanh tra, tôi sẽ không giao cổ vật cho ngài. Ngài biết rõ thứ gì sẽ xảy ra với vùng biên giới nếu ngài mang nó ra chiến trường.”
 
-“Ta biết rõ hơn cậu nhiều, Cael ạ.” Verel đáp, nụ cười trên môi ông ta tắt dần, nhường chỗ cho vẻ mỏi mệt sâu thẳm của một kẻ mang nặng toan tính. “Quân đội Eisenreich đang áp sát biên giới từng ngày. Nếu không có thứ gì đủ sức răn đe, hàng vạn thanh niên Clairmont sẽ bỏ mạng trên chiến trường mùa đông này. Ta chỉ đang làm điều cần thiết để bảo vệ vương quốc.”
+“Ta biết rõ hơn cậu nhiều, Cael ạ…” Verel đáp, nụ cười trên môi ông ta tắt dần, nhường chỗ cho vẻ mỏi mệt sâu thẳm của một kẻ mang nặng toan tính. “Quân đội Eisenreich đang áp sát biên giới từng ngày. Nếu không có thứ gì đủ sức răn đe, hàng vạn thanh niên Clairmont sẽ bỏ mạng trên chiến trường mùa đông này. Ta chỉ đang làm điều cần thiết để bảo vệ vương quốc.”
 
 Ánh mắt sắc bén của Verel rời khỏi Cael, dừng lại trên gương mặt nhỏ nhắn của Lyra.
 
@@ -724,7 +724,7 @@ Pippi khẽ hé một mắt nhìn cô chủ, phát ra một tiếng ư ử đầ
 
 Chiều hôm ấy, khi mặt trời nhuộm đỏ cả mặt biển như một tấm lụa đào rực rỡ, Lyra ngồi ở mũi tàu cùng Tilda. Cô bé mười bốn tuổi vẫn đang miệt mài cầm một chiếc lá khô bị rách đôi, nhíu chặt mày cố gắng dẫn Phong lực vào lòng bàn tay theo cách Lyra chỉ dẫn, nhưng chiếc lá vẫn nằm im bất động.
 
-“Em không làm được.” Tilda thở dài thườn thượt, vai xụ xuống. “Ở học viện, em chỉ cần vẽ đúng vòng niệm rồi ra lệnh cho Mana Tụ dồn lại là xong ngay. Sao giờ bỏ vòng niệm đi lại khó thế này?”
+“Em không làm được…” Tilda thở dài thườn thượt, vai xụ xuống. “Ở học viện, em chỉ cần vẽ đúng vòng niệm rồi ra lệnh cho Mana Tụ dồn lại là xong ngay. Sao giờ bỏ vòng niệm đi lại khó thế này?”
 
 “Tại em vẫn đang cố nắm chặt nó quá đấy.” Lyra dịu dàng đặt bàn tay mình lên đôi tay đang gồng cứng của cô bé. “Em thử nhắm mắt lại xem. Gió biển đang thổi qua mặt em, nước biển đang nâng đỡ con tàu này. Mana Tụ ở khắp mọi nơi quanh chúng ta không phải là nô lệ để mình sai khiến. Em hãy coi nó như một người bạn, nhẹ nhàng kể cho nó nghe em đang cần giúp đỡ.”
 
@@ -846,7 +846,7 @@ Ngay khoảnh khắc lời cầu xin tha thiết ấy chạm vào dòng chảy t
 
 Lyra mở bừng mắt, nhận ra hai gò má mình đã ướt đẫm từ bao giờ. Pippi đã lặng lẽ ngồi sát bên chân cô, đôi mắt đen láy cụp xuống đầy xót xa.
 
-“Hóa ra nó chưa từng là một lời nguyền độc ác…” Lyra khẽ nói, giọng nghẹn lại. “Nó chỉ là lời cầu xin của một người mẹ không muốn mất con. Nó đã lắng nghe, và suốt hàng trăm năm qua nó vẫn chưa bao giờ ngừng tìm kiếm một người chịu ở lại bên mình.”
+“Hóa ra nó chưa từng là một lời nguyền độc ác…” Lyra khẽ nói, giọng nghẹn lại. “Nó chỉ là lời cầu xin của một người mẹ không muốn mất con. Nó đã lắng nghe, và suốt hàng trăm năm qua nó vẫn chưa bao giờ ngừng tìm kiếm một người chịu ở lại bên mình…”
 
 Trong lòng bàn tay cô, chiếc Đồng Hồ Cát Tro ấm lên thêm một chút, dịu dàng như cái nắm tay của một đứa trẻ vừa tìm thấy chốn nương tựa.
 
@@ -872,7 +872,7 @@ Orsolya dẫn họ đi sâu xuống một cầu thang xoắn ốc hẹp đục t
 
 Lyra bước tới gần, hơi thở chợt nghẹn lại. Trong bức tranh là một người phụ nữ trẻ mặc áo choàng vải thô màu nâu, mái tóc buộc gọn bằng dải ruy băng vải lanh trắng ngà đang ngồi mỉm cười dưới tán một cây cổ thụ lá bạc rực rỡ. Và nằm cuộn tròn dưới chân bà là một chú cún chân ngắn, lông xù màu kem với đôi tai cụp mềm mại, giống hệt Pippi không sai một nét.
 
-“Đó là Maren, người đã gieo mầm cho rừng Rễ Bạc hàng trăm năm trước.” Pháp sư Orsolya cất giọng trầm lắng. “Còn sinh vật bên cạnh bà, theo những trang sách cổ nhất về hệ sinh thái chín đại lục, là một Linh thú cổ đại mang huyết mạch thuần khiết từng thoát ra khỏi đại lục cấm Sachamayu. Một thực thể có thể đứng vững trước sức ép của cổ vật Redivia.” Bà quay sang Pippi, hơi cúi đầu đầy kính trọng. “Ta đã dành cả đời đọc sử sách mà chưa từng dám mơ có ngày được diện kiến ngài.”
+“Đó là Maren, người đã gieo mầm cho rừng Rễ Bạc hàng trăm năm trước…” Pháp sư Orsolya cất giọng trầm lắng. “Còn sinh vật bên cạnh bà, theo những trang sách cổ nhất về hệ sinh thái chín đại lục, là một Linh thú cổ đại mang huyết mạch thuần khiết từng thoát ra khỏi đại lục cấm Sachamayu. Một thực thể có thể đứng vững trước sức ép của cổ vật Redivia.” Bà quay sang Pippi, hơi cúi đầu đầy kính trọng. “Ta đã dành cả đời đọc sử sách mà chưa từng dám mơ có ngày được diện kiến ngài.”
 
 Lyra quay đầu nhìn xuống người bạn đồng hành nhỏ bé bên chân mình. Bao nhiêu mảnh ghép mơ hồ suốt từ ngày rời làng Oakhaven bỗng chốc khớp lại với nhau. Thế nhưng cô chưa kịp thốt nên lời nào thì tiếng bước chân rầm rập cùng tiếng mở cửa mạnh bạo đã dội xuống từ phía trên cầu thang.
 

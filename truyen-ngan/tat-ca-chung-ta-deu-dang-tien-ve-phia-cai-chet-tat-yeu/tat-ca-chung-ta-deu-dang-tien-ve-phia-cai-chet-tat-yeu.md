@@ -320,7 +320,7 @@ Gió *mistral* từ Địa Trung Hải thổi lồng lộng dọc khu cảng cũ
 
 Trong phòng xử hòa giải số 3 của tòa án dân sự địa phương, thẩm phán Moreau, một ông già hói đầu đã mệt mỏi đến tận xương tủy, đang day thái dương nhìn tập hồ sơ dày cộp trước mặt. Đứng hai bên bục là hai kẻ thù truyền kiếp của con phố Rue des Consuls: bà Colette sáu mươi tám tuổi, chủ tiệm tạp hóa khó tính nổi tiếng khắp khu phố, và Karim bốn mươi tuổi, thợ làm bánh gốc Algeria mới mở lò nướng ngay đối diện nhà bà bảy năm trước.
 
-"Tôi nhắc lại lần cuối, thưa bà Colette." Thẩm phán thở dài. "Đây là đơn kiện thứ mười một của bà trong vòng năm năm qua."
+"Tôi nhắc lại lần cuối, thưa bà Colette..." Thẩm phán thở dài. "Đây là đơn kiện thứ mười một của bà trong vòng năm năm qua..."
 
 "Vì hắn vẫn cố tình chĩa cái ống khói chết tiệt ấy thẳng vào cửa sổ phòng ngủ nhà tôi!" Bà Colette đập chiếc túi xách da xuống bục gỗ cái *rầm*, mái tóc bạc uốn xoăn rung lên bần bật. "Ngày nào cũng bốn giờ sáng, cái mùi bột cháy với mùi dầu ô liu rẻ tiền của hắn xộc thẳng vào phổi tôi! Hắn muốn giết tôi để mua lại mặt bằng nhà tôi phải không?"
 
@@ -558,7 +558,7 @@ Tiếng dép cao su mềm rất khẽ dừng lại ngay sau lưng chị.
 
 Hạnh đứng đó tự bao giờ, một tay ôm tấm bảng kẹp giấy màu gỗ, tay kia đặt hờ lên miệng cốc nước ấm quen thuộc. Dưới ánh đèn hành lang nhợt nhạt, đôi mắt cô gái trẻ thâm quầng vì thức đêm, nhưng vẫn giữ nguyên cái nhìn lặng lẽ, không thương hại mà cũng chẳng giục giã.
 
-"Danh sách của em có mười tám." Hạnh nói khẽ, giọng chùng xuống như sợ làm rách khoảng không yên tĩnh.
+"Danh sách của em có mười tám..." Hạnh nói khẽ, giọng chùng xuống như sợ làm rách khoảng không yên tĩnh.
 
 "Mười bảy..." Chị Diệp buột miệng, theo thói quen cũ rích, nhưng ngay chữ cuối cùng giọng chị đã lạc hẳn đi, yếu ớt như hơi gió lọt qua khe cửa.
 
@@ -592,7 +592,7 @@ Quân quay đầu lại, chạm phải ánh mắt chị qua ô kính cửa. Cậ
 
 Chị dừng cây truyền dịch ngay ngưỡng cửa phòng bốn, nhìn chàng trai ba mươi mốt tuổi bằng đúng cái tuổi chị lần đầu bước chân lên toa tàu đêm. Dưới ánh đèn ngủ vàng vọt, gò má Quân hóp lại, nhưng ánh nhìn vẫn tỉnh táo đến gai người.
 
-"Tôi tìm thấy người ở ghế mười tám rồi." Chị cất tiếng, giọng khàn đục mà nhẹ tênh.
+"Tôi tìm thấy người ở ghế mười tám rồi..." Chị cất tiếng, giọng khàn đục mà nhẹ tênh.
 
 Quân nhìn từ khuôn mặt già nua của chị xuống chiếc vòng nhựa trên cổ tay gầy, rồi ngước lên túi dịch truyền đang nhỏ từng giọt trong suốt trên đỉnh cọc inox. Cậu không tỏ vẻ ngạc nhiên, cũng chẳng buông một câu thương hại sáo rỗng nào. Mất vài giây, cậu mới thở hắt ra một hơi ngắn, khóe môi nhếch lên thành một nụ cười mỏi mệt.
 

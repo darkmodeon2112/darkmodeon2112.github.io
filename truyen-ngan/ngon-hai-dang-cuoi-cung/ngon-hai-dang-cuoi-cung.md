@@ -118,7 +118,7 @@ Chiếc SUV dừng hẳn trên khoảng sân đầy vỏ sò vụn trước th�
 
 "Mới tới hả con?" Giọng ông khàn mà gọn. Rồi ông quay sang nhìn Linh đang đứng nép bên hông xe. "Con là Linh đó hả? Hồi bồng trên tay còn chút xíu mà nay lớn bổng lên vậy rồi."
 
-"Dạ... con chào ông nội." Linh lí nhí, hai tay túm chặt quai ba lô vải, mắt liếc xuống đôi dép tổ ong bám đầy vôi trắng của ông.
+"Dạ... con chào ông nội..." Linh lí nhí, hai tay túm chặt quai ba lô vải, mắt liếc xuống đôi dép tổ ong bám đầy vôi trắng của ông.
 
 Cảnh hai cha con Sơn gặp nhau còn gượng gạo hơn. Sơn bước tới đưa tay phải định bắt, ông Tư khựng lại nửa giây nhìn xuống bàn tay trắng trẻo đeo đồng hồ thép của con trai rồi mới đưa tay chạm nhanh một cái, lòng bàn tay thô ráp như chạm vào vỏ cây khô. Không ai ôm ai. Không ai hỏi thăm đường sá mệt không. Ông Tư cúi xuống nhấc phắt cái ba lô của Linh mang vào nhà, để mặc Sơn đứng giữa sân nắng gắt với hai túi quà sang trọng chẳng biết đặt đâu cho vừa mắt trong gian nhà vôi tróc.
 
@@ -256,7 +256,7 @@ Ngoài gành đá phía sau hè, mặt biển bỗng phát ra một tiếng ục
 
 Ông Tư đứng im bên cạnh mép bàn rất lâu. Bàn tay gân guốc chống trên vạt gỗ mít buông dần xuống. Khi ông ngồi lại vào ghế, giọng ông không còn vẻ giận dữ nữa, chỉ khô khốc và nứt toác như mảnh gỗ phơi nắng lâu năm:
 
-"Hồi má mày mất, tao bước lên cầu thang thắp đèn không phải vì tao thương cái tháp hơn má mày." Ông nhìn trân trân xuống những vết sẹo chằng chịt trên mu bàn tay mình. "Tại lúc đó dưới cái nhà này không còn một chỗ nào để giữ hai bàn tay tao khỏi run nữa. Còn chuyện mày bỏ đi hai mươi sáu năm... tao chưa bao giờ trách mày về trễ hai ngày đám tang. Tao chỉ giận tao cả đời vụng dại không biết mở miệng nói với con mình một câu cho tử tế, để tới lúc nó quay về thì chỉ biết mang theo tờ giấy đòi ủi nhà tao đi."
+"Hồi má mày mất, tao bước lên cầu thang thắp đèn không phải vì tao thương cái tháp hơn má mày..." Ông nhìn trân trân xuống những vết sẹo chằng chịt trên mu bàn tay mình. "Tại lúc đó dưới cái nhà này không còn một chỗ nào để giữ hai bàn tay tao khỏi run nữa. Còn chuyện mày bỏ đi hai mươi sáu năm... tao chưa bao giờ trách mày về trễ hai ngày đám tang. Tao chỉ giận tao cả đời vụng dại không biết mở miệng nói với con mình một câu cho tử tế, để tới lúc nó quay về thì chỉ biết mang theo tờ giấy đòi ủi nhà tao đi."
 
 Không ai ôm ai. Không ai nói lời tha thứ dễ dãi nào cả. Cuộc đối thoại dừng lại ở một vết nứt hở hoác, chẳng có tờ hồ sơ bồi thường nào vá lại nổi.
 

@@ -12,6 +12,7 @@
 # Cập nhật 23/12/2026: thiết kế lại đoạn dẫn giữa hai quyển của Vòng Tuần Hoàn Người Gieo Hạt và cập nhật bảng băm SHA-256 (tác phẩm và âm thanh giữ nguyên).
 # Cập nhật 23/12/2026 (2): trau chuốt và đồng bộ tông màu, khung thẻ và chi tiết trang trí của đoạn dẫn giữa hai quyển trên trang bộ ba Vòng Tuần Hoàn Người Gieo Hạt và cập nhật bảng băm SHA-256 (tác phẩm và âm thanh giữ nguyên).
 # Cập nhật 23/12/2026 (3): sửa lỗi chính tả, thống nhất cách đặt dấu thanh (Quyển II) và dấu ba chấm (Hành Trình Của Lyra), đồng bộ chính tả tiếng Anh trên giao diện và cập nhật bảng băm SHA-256 (âm thanh giữ nguyên).
+# Cập nhật 23/12/2026 (4): dùng dấu ba chấm cho các câu thoại giọng trầm, kéo dài, thở dài hoặc ngưng bặt và cập nhật bảng băm SHA-256.
 #
 # PHẦN A: băm của 3 bản nhạc ở trạng thái GỐC (trước khi bổ sung thẻ ID3, commit 503b1b0).
 # 423895c500406002a6ae857c749f4f0e411ab0236991c875a4af7676592656d0  audio/beyond-the-pale-horizon.mp3  (gốc / original)
@@ -91,12 +92,12 @@ fb38bb93773ff60f2c2cb56420c4a7e1738fe908b01af370ae769bc69bc6913e  thesowerscycle
 9228a4813f5f3a8d865924c4ba12a0619f92d01f6c6ec41aad5d5c57404b41de  thesowerscycle/khuc-ai-ca-cho-nhung-ke-vo-danh/doc/khuc-ai-ca-cho-nhung-ke-vo-danh.md
 37ba2435620ee95632f20c99819fc8cde4631711bc29d7f827906d0ea8557575  thesowerscycle/khuc-ai-ca-cho-nhung-ke-vo-danh/index.html
 3f38e4ec3889083bb40c74961690009d310f622d54a3b987066c44a5bbb48d86  thesowerscycle/khuc-ca-hy-vong/doc/index.html
-5dad5e9326cb1953f8101cbff4a50b273671c3cbbf8bb164d985f77c70c82439  thesowerscycle/khuc-ca-hy-vong/doc/khuc-ca-hy-vong-offline.js
-0bde6c491c2b30a6bd305c99def2deb290b3b32ba0a89f29c00fa8f787594191  thesowerscycle/khuc-ca-hy-vong/doc/khuc-ca-hy-vong.md
+f1f2aa3baa222c237ceacda865d04df23d4fc5769386bbedf13c456c4b6d588b  thesowerscycle/khuc-ca-hy-vong/doc/khuc-ca-hy-vong-offline.js
+85fdb611b7c879f47482a4ed1df92c3aa73476d184fdd3a002353c32376f3c43  thesowerscycle/khuc-ca-hy-vong/doc/khuc-ca-hy-vong.md
 073dd1951d4726bf3a50369d63bf638d720f354af5b7f579650b37806d800a0a  thesowerscycle/khuc-ca-hy-vong/index.html
 1ef983d559aa998020d4376cb1a06ce0933e3f0f830b1cc1bfbb61e98a018794  theworldofninecontinents/hanh-trinh-cua-lyra/doc/index.html
-4ccd77bf4bd025e9513974996ab52b9e17e0af2b03a4c7b8e45208cf3a0c482c  theworldofninecontinents/hanh-trinh-cua-lyra/doc/lyra-offline.js
-25309e636d9cd152fe7cd02c7e25dd0a800938322b059f68733561afb973a949  theworldofninecontinents/hanh-trinh-cua-lyra/doc/lyra.md
+abe9d6d6b5b2dd7d480b1b3dcc399140dde6e38e1a84faa49e7fed039cbb62f9  theworldofninecontinents/hanh-trinh-cua-lyra/doc/lyra-offline.js
+5b8d992625a9da640fd4453b29c12634e1645d14754039449b2711cad0d0f3de  theworldofninecontinents/hanh-trinh-cua-lyra/doc/lyra.md
 59144cd6d1556b235bd28e62d05ab3b092a9beb39b8133474bb53fa4ff39e972  theworldofninecontinents/hanh-trinh-cua-lyra/index.html
 c548ab31f4fbce3c818632a9fa11bac2061f51ab0f9760fec5106212cace272e  theworldofninecontinents/index.html
 68fff15dbb0f5e56583e76c156f0c2006873fc11064430b361508822d7b99f13  tokens.css
@@ -105,11 +106,11 @@ bbcd685b08e5946827374cdf1bc261855fcbe942b925ae59dee33929b848a465  truyen-ngan/in
 57707b320e8984d211e85f34a56d421d8d5f5ee45216e35629d6ec05e666c7e8  truyen-ngan/ky-nguyen-silicon/ky-nguyen-silicon-offline.js
 174409ba8d1768a1bed006d5e56ec7fb6a9e2f69db063584a3a692b79dcdfaf3  truyen-ngan/ky-nguyen-silicon/ky-nguyen-silicon.md
 aefbefbd49fe9f1f90705be275e058b9bb0f986175d2b49ada42ae7da5d1c64d  truyen-ngan/ngon-hai-dang-cuoi-cung/index.html
-29780184f5f3125ff8342032bf3569b0c19c1bcef10e6198ae826e4bc2b8fe47  truyen-ngan/ngon-hai-dang-cuoi-cung/ngon-hai-dang-cuoi-cung-offline.js
-be19d2c56b0fd77352348896e1e0c00f0e58f402307e6f1f1d21807d6a858d2a  truyen-ngan/ngon-hai-dang-cuoi-cung/ngon-hai-dang-cuoi-cung.md
+aee66733f87b7a3a65c3947431ea9999f540d619f161dcf0a02b2168c25e93c4  truyen-ngan/ngon-hai-dang-cuoi-cung/ngon-hai-dang-cuoi-cung-offline.js
+666377ceafc6a23057b513398fd840eccb8aa452bc6a25dd9b8fef06d37dc03a  truyen-ngan/ngon-hai-dang-cuoi-cung/ngon-hai-dang-cuoi-cung.md
 86af5a3e184e96df33df2681e8fdf95b2774b1a2fc6d8aa921181e27e58ac765  truyen-ngan/nhung-hon-dao-bang-muc-in/index.html
 d3dd4e1c79d4835cd45151248573c7ab1a139b3c9825a56637fcf66965ae929e  truyen-ngan/nhung-hon-dao-bang-muc-in/nhung-hon-dao-bang-muc-in-offline.js
 8819467bc9c72f646a57c4606b2ae58a2c8f656d2a0bfd52a902a2ee65a6a111  truyen-ngan/nhung-hon-dao-bang-muc-in/nhung-hon-dao-bang-muc-in.md
 00e42cad36b201ccbbad9ec26d3bfc7a51c0204988193dd71ff9aa7806856e81  truyen-ngan/tat-ca-chung-ta-deu-dang-tien-ve-phia-cai-chet-tat-yeu/index.html
-c771f13a52f8835ed3de1ef5aac495f83125164cf4c3835f81a135329f7caf47  truyen-ngan/tat-ca-chung-ta-deu-dang-tien-ve-phia-cai-chet-tat-yeu/tat-ca-chung-ta-deu-dang-tien-ve-phia-cai-chet-tat-yeu-offline.js
-17284ef4d264c8c523803fb72ff312eff96e11fe385677b0ec2ee4f464ef9af5  truyen-ngan/tat-ca-chung-ta-deu-dang-tien-ve-phia-cai-chet-tat-yeu/tat-ca-chung-ta-deu-dang-tien-ve-phia-cai-chet-tat-yeu.md
+6c09af0f05d092474e0908e695f0e8767cfd53e7736c5a0098d1e205b9afe1d2  truyen-ngan/tat-ca-chung-ta-deu-dang-tien-ve-phia-cai-chet-tat-yeu/tat-ca-chung-ta-deu-dang-tien-ve-phia-cai-chet-tat-yeu-offline.js
+7cbc2dbf332310ade71710da43d03102701bb1fdbcd9caec38fdaca760ad4074  truyen-ngan/tat-ca-chung-ta-deu-dang-tien-ve-phia-cai-chet-tat-yeu/tat-ca-chung-ta-deu-dang-tien-ve-phia-cai-chet-tat-yeu.md
